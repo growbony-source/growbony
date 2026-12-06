@@ -1,0 +1,56 @@
+name: Update sports broadcast schedule
+
+on:
+  schedule:
+    - cron: "15 0 * * *" # 07:15 Pattaya time (UTC+7)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site-files
+    steps:
+      - name: Check out site files
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check for the TV Guide API key
+        id: api-key
+        env:
+          TVG_KEY: ${{ secrets.TVG_KEY }}
+        run: |
+          if [ -n "$TVG_KEY" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Refresh Thailand live broadcasts
+        if: steps.api-key.outputs.configured == 'true'
+        env:
+          TVG_KEY: ${{ secrets.TVG_KEY }}
+        run: node scripts/update-schedule.mjs
+      - name: Leave current schedule in place until an API key is configured
+        if: steps.api-key.outputs.configured != 'true'
+        run: echo "::notice title=Schedule update skipped::Add the TVG_KEY repository secret to enable daily refreshes."
+      - name: Commit updated schedule
+        if: steps.api-key.outputs.configured == 'true'
+        working-directory: .
+        run: |
+          if git diff --quiet -- site-files/schedule-data.js; then
+            echo "No schedule changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site-files/schedule-data.js
+          git commit -m "Update Thailand sports broadcast schedule"
+          git push
