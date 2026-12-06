@@ -42,11 +42,13 @@ jobs:
         if: steps.api-key.outputs.configured != 'true'
         run: echo "::notice title=Schedule update skipped::Add the TVG_KEY repository secret to enable daily refreshes."
       - name: Commit updated schedule
+        id: commit
         if: steps.api-key.outputs.configured == 'true'
         working-directory: .
         run: |
           if git diff --quiet -- site-files/schedule-data.js; then
             echo "No schedule changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -54,3 +56,14 @@ jobs:
           git add site-files/schedule-data.js
           git commit -m "Update Thailand sports broadcast schedule"
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Trigger Render deploy for updated schedule
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$RENDER_DEPLOY_HOOK" ]; then
+            echo "::notice title=Render deploy skipped::Add the RENDER_DEPLOY_HOOK repository secret to publish schedule changes automatically."
+            exit 0
+          fi
+          curl --fail --silent --show-error -X POST "$RENDER_DEPLOY_HOOK"
