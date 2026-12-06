@@ -1,0 +1,1479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KING SPORTS BAR — Live Broadcast Schedule</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #070605;
+      --bg-card: #12100d;
+      --bg-card-hover: #191611;
+      --bg-elevated: #1e1a14;
+      --bg-started: #0e1013;
+      --gold-light: #f9e29c;
+      --gold-primary: #d4af37;
+      --gold-rich: #b88628;
+      --gold-dark: #7a5614;
+      --started-accent: #64748b;
+      --started-text: #94a3b8;
+      --text-main: #f8f5ee;
+      --text-muted: #a69c8a;
+      --live-red: #dc2626;
+      --border-gold: rgba(212, 175, 55, 0.28);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(ellipse 80% 45% at 50% -10%, rgba(212, 175, 55, 0.22) 0%, rgba(122, 86, 20, 0.06) 45%, transparent 75%),
+        radial-gradient(circle at 15% 85%, rgba(212, 175, 55, 0.06) 0%, transparent 45%),
+        radial-gradient(circle at 85% 85%, rgba(212, 175, 55, 0.06) 0%, transparent 45%);
+      color: var(--text-main);
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      padding: 20px 16px 16px;
+      line-height: 1.5;
+    }
+
+    body.tv-fullscreen {
+      padding: 16px 28px 14px;
+    }
+
+    body.tv-fullscreen .container {
+      max-width: 1440px;
+    }
+
+    .container {
+      max-width: 1040px;
+      width: 100%;
+      margin: 0 auto;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+
+    .top-fixed {
+      flex-shrink: 0;
+    }
+
+    .brand-hero {
+      position: relative;
+      background: linear-gradient(180deg, #17130d 0%, #0d0b08 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 18px 24px;
+      margin-bottom: 14px;
+      box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.75),
+        inset 0 1px 0 rgba(249, 226, 156, 0.25);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      overflow: hidden;
+    }
+
+    .brand-hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 10%;
+      right: 10%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold-light), var(--gold-primary), transparent);
+    }
+
+    .brand-identity {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .crest-badge {
+      width: 70px;
+      height: 70px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 4px 16px rgba(212, 175, 55, 0.35));
+    }
+
+    .brand-titles {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-kicker {
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .brand-name {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(26px, 4.4vw, 38px);
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      line-height: 1.05;
+      background: linear-gradient(180deg, #fff3c4 0%, #e5be53 48%, #a9781d 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-transform: uppercase;
+    }
+
+    .brand-sub {
+      font-family: 'Oswald', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      color: var(--text-main);
+      margin-top: 2px;
+    }
+
+    .brand-tagline {
+      margin-top: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--gold-light);
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      padding: 3px 11px;
+      border-radius: 999px;
+      width: fit-content;
+    }
+
+    .hero-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-left: auto;
+    }
+
+    .schedule-meta {
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+    }
+
+    .meta-heading {
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      font-weight: 600;
+    }
+
+    .meta-date {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .meta-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .clock-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #090806;
+      border: 1px solid var(--border-gold);
+      padding: 5px 11px;
+      border-radius: 10px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      color: var(--gold-light);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .clock-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold-primary);
+      box-shadow: 0 0 8px var(--gold-primary);
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    .qr-widget {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      background: #090806;
+      border: 1px solid var(--border-gold);
+      border-radius: 14px;
+      padding: 6px;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+      flex-shrink: 0;
+    }
+
+    .qr-widget:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold-light);
+      box-shadow: 0 10px 24px rgba(212, 175, 55, 0.28);
+    }
+
+    .qr-widget img {
+      width: 82px;
+      height: 82px;
+      object-fit: cover;
+      border-radius: 9px;
+      display: block;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+    }
+
+    .qr-caption {
+      font-family: 'Oswald', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      line-height: 1;
+    }
+
+    .qr-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      padding: 20px;
+    }
+
+    .qr-modal.open {
+      display: flex;
+    }
+
+    .qr-modal-card {
+      background: linear-gradient(180deg, #19140c 0%, #0b0907 100%);
+      border: 1px solid var(--gold-primary);
+      border-radius: 22px;
+      padding: 24px;
+      max-width: 380px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.9), 0 0 30px rgba(212, 175, 55, 0.25);
+    }
+
+    .qr-modal-card img {
+      width: 100%;
+      max-width: 300px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 1px solid var(--border-gold);
+      margin: 0 auto 14px;
+      display: block;
+    }
+
+    .qr-modal-title {
+      font-family: 'Cinzel', serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--gold-light);
+      margin-bottom: 4px;
+    }
+
+    .qr-modal-url {
+      font-family: 'Oswald', sans-serif;
+      font-size: 15px;
+      letter-spacing: 0.1em;
+      color: var(--text-main);
+      margin-bottom: 16px;
+    }
+
+    .qr-close-btn {
+      background: linear-gradient(180deg, #f3ce63 0%, #be8b24 100%);
+      color: #120d04;
+      border: 1px solid var(--gold-light);
+      padding: 8px 22px;
+      border-radius: 999px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+
+    @keyframes blinkSoon {
+      0%, 100% {
+        opacity: 1;
+        box-shadow: 0 0 18px rgba(249, 226, 156, 0.45), inset 0 0 14px rgba(212, 175, 55, 0.18);
+      }
+      50% {
+        opacity: 0.38;
+        box-shadow: 0 0 4px rgba(212, 175, 55, 0.1), inset 0 0 4px rgba(212, 175, 55, 0.04);
+      }
+    }
+
+    @keyframes badgeBlink {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.3; transform: scale(0.97); }
+    }
+
+    .location-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(180deg, #f3ce63 0%, #be8b24 100%);
+      color: #120d04;
+      border: 1px solid var(--gold-light);
+      padding: 5px 12px;
+      border-radius: 10px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      text-transform: uppercase;
+      box-shadow: 0 4px 14px rgba(212, 175, 55, 0.3);
+      transition: transform 0.15s ease, filter 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .location-btn:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
+    .promo-banner {
+      background: linear-gradient(90deg, rgba(212, 175, 55, 0.16) 0%, rgba(184, 134, 40, 0.08) 50%, rgba(212, 175, 55, 0.16) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.42);
+      border-radius: 12px;
+      padding: 10px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--text-main);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .promo-badge {
+      background: linear-gradient(180deg, #f5d061 0%, #c69327 100%);
+      color: #140f05;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      padding: 3px 9px;
+      border-radius: 6px;
+      white-space: nowrap;
+      text-transform: uppercase;
+    }
+
+    .filter-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+      font-weight: 600;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .filter-controls-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .control-btn {
+      background: #14110c;
+      color: var(--gold-light);
+      border: 1px solid var(--border-gold);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+
+    .control-btn:hover {
+      background: #211b12;
+      border-color: var(--gold-light);
+    }
+
+    .control-btn.location-pill {
+      background: linear-gradient(180deg, #f3ce63 0%, #be8b24 100%);
+      color: #120d04;
+      border-color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    .control-btn.location-pill:hover {
+      filter: brightness(1.08);
+    }
+
+    .control-btn:focus-visible,
+    .filter-btn:focus-visible,
+    .location-btn:focus-visible,
+    .qr-widget:focus-visible {
+      outline: 2px solid var(--gold-light);
+      outline-offset: 2px;
+      box-shadow: 0 0 12px rgba(249, 226, 156, 0.55);
+    }
+
+    .control-btn.paused {
+      color: var(--text-muted);
+      border-color: var(--border-subtle);
+    }
+
+    .control-btn.is-fullscreen {
+      background: linear-gradient(180deg, #f3ce63 0%, #be8b24 100%);
+      color: #120d04;
+      border-color: var(--gold-light);
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+
+    .filter-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border-subtle);
+      padding: 6px 13px;
+      border-radius: 9px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      text-transform: uppercase;
+    }
+
+    .filter-btn:hover {
+      color: var(--gold-light);
+      border-color: var(--border-gold);
+      background: var(--bg-elevated);
+    }
+
+    .filter-btn.active {
+      background: linear-gradient(180deg, #f3ce63 0%, #be8b24 100%);
+      color: #120d04;
+      border-color: var(--gold-light);
+      box-shadow: 0 4px 16px rgba(212, 175, 55, 0.35);
+    }
+
+    /* 진행 중 / 곧 시작할 경기 상단 고정 패널 */
+    .pinned-matches {
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+      max-height: 36vh;
+      overflow-y: auto;
+    }
+
+    .pinned-matches.has-items {
+      display: flex;
+    }
+
+    .pinned-header {
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .scroll-viewport {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      padding-right: 4px;
+      mask-image: linear-gradient(to bottom, transparent 0%, black 18px, black calc(100% - 22px), transparent 100%);
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 18px, black calc(100% - 22px), transparent 100%);
+    }
+
+    .scroll-viewport::-webkit-scrollbar {
+      width: 5px;
+    }
+
+    .scroll-viewport::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 999px;
+    }
+
+    .scroll-viewport::-webkit-scrollbar-thumb {
+      background: rgba(212, 175, 55, 0.35);
+      border-radius: 999px;
+    }
+
+    .match-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 8px 0 12px;
+    }
+
+    .match-card {
+      position: relative;
+      background: linear-gradient(135deg, var(--bg-card) 0%, #0d0b09 100%);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--gold-rich);
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: grid;
+      grid-template-columns: 118px 1fr auto;
+      align-items: center;
+      gap: 18px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .match-card:hover {
+      background: linear-gradient(135deg, var(--bg-card-hover) 0%, #13100c 100%);
+      border-color: var(--border-gold);
+      border-left-color: var(--gold-light);
+    }
+
+    .match-card.starting-soon {
+      background: linear-gradient(135deg, #241b0c 0%, #140f06 100%);
+      border-color: var(--gold-light);
+      border-left: 4px solid var(--gold-light);
+      animation: blinkSoon 1.15s ease-in-out infinite;
+    }
+
+    .match-card.starting-soon .time-main {
+      color: #fff3c4;
+      animation: badgeBlink 1.15s ease-in-out infinite;
+    }
+
+    .badge-soon {
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      background: linear-gradient(180deg, #fff1b8 0%, #e5b83b 100%);
+      color: #140e03;
+      border: 1px solid var(--gold-light);
+      padding: 2px 9px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      animation: badgeBlink 1.15s ease-in-out infinite;
+    }
+
+    .match-card.started {
+      background: linear-gradient(135deg, var(--bg-started) 0%, #090b0d 100%);
+      border-color: rgba(148, 163, 184, 0.18);
+      border-left-color: var(--started-accent);
+    }
+
+    .match-card.started:hover {
+      background: linear-gradient(135deg, #14181e 0%, #0d1014 100%);
+      border-color: rgba(148, 163, 184, 0.32);
+      border-left-color: var(--started-text);
+    }
+
+    .match-card.started .time-box {
+      border-right-color: rgba(148, 163, 184, 0.2);
+    }
+
+    .match-card.started .time-main {
+      color: var(--started-text);
+    }
+
+    .match-card.started .sport-pill {
+      background: rgba(100, 116, 139, 0.16);
+      border-color: rgba(148, 163, 184, 0.32);
+      color: #cbd5e1;
+    }
+
+    .match-card.started .teams {
+      color: #cbd5e1;
+    }
+
+    .match-card.started .channel-label {
+      background: rgba(100, 116, 139, 0.14);
+      border-color: rgba(148, 163, 184, 0.26);
+      color: #94a3b8;
+    }
+
+    .badge-started {
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      background: rgba(100, 116, 139, 0.2);
+      color: #cbd5e1;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      padding: 2px 8px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+
+    .time-box {
+      border-right: 1px solid rgba(212, 175, 55, 0.18);
+      padding-right: 12px;
+    }
+
+    .time-date {
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--gold-primary);
+      text-transform: uppercase;
+      margin-bottom: 1px;
+    }
+
+    .time-main {
+      font-family: 'Oswald', sans-serif;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--gold-light);
+      line-height: 1.15;
+    }
+
+    .time-sub {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .league-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+
+    .sport-pill {
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 2px 9px;
+      border-radius: 5px;
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: var(--gold-light);
+      text-transform: uppercase;
+    }
+
+    .league-name {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .badge-live {
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      background: rgba(220, 38, 38, 0.22);
+      color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.55);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .badge-replay {
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      background: rgba(255, 255, 255, 0.07);
+      color: #d6cfc2;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .badge-upcoming {
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--gold-primary);
+      opacity: 0.85;
+      text-transform: uppercase;
+    }
+
+    .teams {
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--text-main);
+      letter-spacing: -0.015em;
+    }
+
+    .broadcast-box {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+    }
+
+    .channel-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #1a1610;
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 6px 11px;
+      border-radius: 8px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 44px 16px;
+      color: var(--text-muted);
+      background: var(--bg-card);
+      border-radius: 14px;
+      border: 1px solid var(--border-gold);
+    }
+
+    footer {
+      flex-shrink: 0;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(212, 175, 55, 0.16);
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.03em;
+    }
+
+    footer strong {
+      color: var(--gold-primary);
+      font-weight: 700;
+    }
+
+    @media (max-width: 700px) {
+      body {
+        padding: 12px 12px 10px;
+      }
+      .brand-hero,
+      .promo-banner {
+        display: none !important;
+      }
+      .match-card {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 12px 14px;
+      }
+      .match-card.started .time-box {
+        border-right: none;
+        border-bottom-color: rgba(148, 163, 184, 0.18);
+      }
+      .time-box {
+        border-right: none;
+        border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+        padding-right: 0;
+        padding-bottom: 6px;
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+      }
+      .teams {
+        font-size: 24px;
+      }
+      .broadcast-box {
+        align-items: flex-start;
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-fixed">
+      <header class="brand-hero">
+        <div class="brand-identity">
+          <svg class="crest-badge" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="King Sports Bar Crest">
+            <defs>
+              <linearGradient id="goldGrad" x1="15" y1="10" x2="105" y2="110" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFF2B2"/>
+                <stop offset="45%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="#8C6214"/>
+              </linearGradient>
+              <radialGradient id="shieldBg" cx="50%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="#261F14"/>
+                <stop offset="100%" stop-color="#090806"/>
+              </radialGradient>
+            </defs>
+            <circle cx="60" cy="60" r="56" fill="url(#shieldBg)" stroke="url(#goldGrad)" stroke-width="3"/>
+            <circle cx="60" cy="60" r="50" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="3 2" opacity="0.7"/>
+            <path d="M34 45L39 27L50 38L60 22L70 38L81 27L86 45H34Z" fill="url(#goldGrad)" stroke="#FFF2B2" stroke-width="1"/>
+            <rect x="34" y="47" width="52" height="4" rx="2" fill="url(#goldGrad)"/>
+            <path d="M24 44C18 56 19 72 28 84C33 90 40 94 48 96" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M96 44C102 56 101 72 92 84C87 90 80 94 72 96" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+            <text x="60" y="71" text-anchor="middle" fill="url(#goldGrad)" font-family="Cinzel, Georgia, serif" font-weight="900" font-size="21" letter-spacing="2">KING</text>
+            <text x="60" y="85" text-anchor="middle" fill="#F8F5EE" font-family="Oswald, sans-serif" font-weight="700" font-size="8.5" letter-spacing="2.2">SPORTS BAR</text>
+            <text x="60" y="98" text-anchor="middle" fill="url(#goldGrad)" font-size="8" letter-spacing="2">★★★★★</text>
+          </svg>
+
+          <div class="brand-titles">
+            <span class="brand-kicker">Pattaya's Premier Sports Lounge</span>
+            <h1 class="brand-name">KING</h1>
+            <div class="brand-sub">SPORTS BAR</div>
+            <div class="brand-tagline">GOOD FOOD &bull; COLD BEER &bull; LIVE SPORTS</div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="schedule-meta">
+            <div class="meta-heading">Thailand Live Sports &amp; Broadcast Guide</div>
+            <div class="meta-date" id="scheduleDate"></div>
+            <div class="meta-actions">
+              <div class="clock-pill">
+                <span class="clock-dot"></span>
+                <span id="liveClock">PATTAYA (ICT, UTC+7)</span>
+              </div>
+              <a
+                id="heroLocationLink"
+                class="location-btn"
+                href="https://maps.app.goo.gl/BbZW4JZdYkgLx1k67"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Open King Sports Bar on Google Maps"
+              >
+                &#128205; GOOGLE MAPS
+              </a>
+            </div>
+          </div>
+
+          <button type="button" class="qr-widget" id="qrWidgetBtn" title="Click to Enlarge QR Code">
+            <img id="heroQrImg" src="qr-code.jpg?v=2" alt="kingsportsbar.com QR Code" />
+            <span class="qr-caption">SCAN SCHEDULE</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="promo-banner" id="promoBanner" style="display: none;">
+        <span class="promo-badge">Royal Special</span>
+        <span id="promoText"></span>
+      </div>
+
+      <div class="filter-header">
+        <span>Filter by Sport</span>
+        <div class="filter-controls-right">
+          <span id="matchCount"></span>
+          <a
+            id="barLocationLink"
+            class="control-btn location-pill"
+            href="https://maps.app.goo.gl/BbZW4JZdYkgLx1k67"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Open Location on Google Maps"
+          >
+            &#128205; LOCATION
+          </a>
+          <button type="button" class="control-btn" id="qrToggleBtn" title="Show QR Code">
+            &#9641; QR CODE
+          </button>
+          <button type="button" class="control-btn" id="scrollToggleBtn" title="Toggle Auto-Scroll">
+            &#9654; AUTO-SCROLL: ON
+          </button>
+          <button type="button" class="control-btn" id="fullscreenBtn" title="Toggle Samsung Smart TV Fullscreen">
+            &#9974; FULLSCREEN
+          </button>
+        </div>
+      </div>
+      <div class="filters" id="filterBar"></div>
+
+      <!-- 진행 중 및 곧 시작할 경기 고정 영역 -->
+      <div class="pinned-matches" id="pinnedMatches"></div>
+    </div>
+
+    <div class="scroll-viewport" id="scrollViewport">
+      <div class="match-list" id="matchList"></div>
+    </div>
+
+    <footer>
+      <strong>KING SPORTS BAR</strong> (<span id="footerDomain">kingsportsbar.com</span>) &mdash; Broadcast channels and streams are subject to live availability. Ask our staff for special match requests!
+    </footer>
+  </div>
+
+  <!-- QR 코드 확대 모달 -->
+  <div class="qr-modal" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+    <div class="qr-modal-card">
+      <img id="modalQrImg" src="qr-code.jpg?v=2" alt="kingsportsbar.com QR Code" />
+      <div class="qr-modal-title" id="qrModalTitle">KING SPORTS BAR</div>
+      <div class="qr-modal-url" id="qrModalUrl">kingsportsbar.com</div>
+      <button type="button" class="qr-close-btn" id="qrCloseBtn">CLOSE</button>
+    </div>
+  </div>
+
+  <!-- 매일 수정하는 데이터 파일을 항상 최신 버전으로 로드 -->
+  <script>
+    document.write('<script src="schedule-data.js?v=' + Date.now() + '"><\/script>');
+  </script>
+
+  <script>
+    window.addEventListener("DOMContentLoaded", () => {
+      if (typeof SCHEDULE_CONFIG === "undefined" || typeof SCHEDULE_DATA === "undefined") {
+        document.getElementById("matchList").innerHTML =
+          `<div class="empty-state">Unable to load <strong>schedule-data.js</strong>. Please make sure both files are in the same folder.</div>`;
+        return;
+      }
+
+      const HIDE_AFTER_HOURS = 2;
+      const HIDE_AFTER_MS = HIDE_AFTER_HOURS * 60 * 60 * 1000;
+      const STARTING_SOON_WINDOW_MS = 10 * 60 * 1000;
+
+      const SPORTS = ["ALL", ...new Set(SCHEDULE_DATA.map(item => item.sport))];
+      let selectedSport = "ALL";
+
+      let autoScrollEnabled = true;
+      let isUserInteracting = false;
+      let resumeTimer = null;
+      const SCROLL_SPEED_PX_PER_SEC = 28;
+      let lastFrameTime = null;
+      let virtualScrollTop = 0;
+
+      const viewport = document.getElementById("scrollViewport");
+      const listEl = document.getElementById("matchList");
+      const pinnedEl = document.getElementById("pinnedMatches");
+      const toggleBtn = document.getElementById("scrollToggleBtn");
+      const fullscreenBtn = document.getElementById("fullscreenBtn");
+      const qrWidgetBtn = document.getElementById("qrWidgetBtn");
+      const qrToggleBtn = document.getElementById("qrToggleBtn");
+      const qrModal = document.getElementById("qrModal");
+      const qrCloseBtn = document.getElementById("qrCloseBtn");
+
+      const siteUrl = (SCHEDULE_CONFIG.siteUrl || "https://kingsportsbar.com").trim();
+      const displayDomain = siteUrl.replace(/^https?:\/\//i, "").replace(/\/+$/, "");
+      const qrSrc = (SCHEDULE_CONFIG.qrImagePath || "qr-code.jpg?v=2").trim();
+      const locationUrl = (SCHEDULE_CONFIG.locationUrl || "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67").trim();
+
+      document.getElementById("scheduleDate").textContent = SCHEDULE_CONFIG.dateText || "";
+      document.getElementById("footerDomain").textContent = displayDomain;
+      document.getElementById("qrModalUrl").textContent = displayDomain;
+
+      document.getElementById("heroLocationLink").href = locationUrl;
+      document.getElementById("barLocationLink").href = locationUrl;
+
+      const heroQrImg = document.getElementById("heroQrImg");
+      const modalQrImg = document.getElementById("modalQrImg");
+      heroQrImg.src = qrSrc;
+      modalQrImg.src = qrSrc;
+
+      function applyQrFallback(imgEl) {
+        const encoded = encodeURIComponent(siteUrl);
+        imgEl.src = `https://api.qrserver.com/v1/create-qr-code/?size=300x300&bgcolor=090806&color=f9e29c&margin=1&data=${encoded}`;
+      }
+      heroQrImg.addEventListener("error", () => applyQrFallback(heroQrImg), { once: true });
+      modalQrImg.addEventListener("error", () => applyQrFallback(modalQrImg), { once: true });
+
+      function openQrModal() {
+        qrModal.classList.add("open");
+      }
+      function closeQrModal() {
+        qrModal.classList.remove("open");
+      }
+
+      qrWidgetBtn.addEventListener("click", openQrModal);
+      qrToggleBtn.addEventListener("click", openQrModal);
+      qrCloseBtn.addEventListener("click", closeQrModal);
+      qrModal.addEventListener("click", (e) => {
+        if (e.target === qrModal) closeQrModal();
+      });
+
+      if (SCHEDULE_CONFIG.promoText && SCHEDULE_CONFIG.promoText.trim() !== "") {
+        document.getElementById("promoBanner").style.display = "flex";
+        document.getElementById("promoText").textContent = SCHEDULE_CONFIG.promoText;
+      }
+
+      function isDocumentFullscreen() {
+        return Boolean(
+          document.fullscreenElement ||
+          document.webkitFullscreenElement ||
+          document.mozFullScreenElement ||
+          document.msFullscreenElement
+        );
+      }
+
+      function syncFullscreenUI() {
+        const active = isDocumentFullscreen();
+        document.body.classList.toggle("tv-fullscreen", active);
+        if (active) {
+          fullscreenBtn.innerHTML = "&#10005; EXIT FULLSCREEN";
+          fullscreenBtn.classList.add("is-fullscreen");
+        } else {
+          fullscreenBtn.innerHTML = "&#9974; FULLSCREEN";
+          fullscreenBtn.classList.remove("is-fullscreen");
+        }
+        renderMatches(true);
+      }
+
+      async function toggleSamsungTVFullscreen() {
+        const rootEl = document.documentElement;
+        try {
+          if (!isDocumentFullscreen()) {
+            if (rootEl.requestFullscreen) {
+              await rootEl.requestFullscreen({ navigationUI: "hide" });
+            } else if (rootEl.webkitRequestFullscreen) {
+              rootEl.webkitRequestFullscreen();
+            } else if (rootEl.msRequestFullscreen) {
+              rootEl.msRequestFullscreen();
+            }
+          } else {
+            if (document.exitFullscreen) {
+              await document.exitFullscreen();
+            } else if (document.webkitExitFullscreen) {
+              document.webkitExitFullscreen();
+            } else if (document.msExitFullscreen) {
+              document.msExitFullscreen();
+            }
+          }
+        } catch (err) {
+          const fallbackActive = document.body.classList.toggle("tv-fullscreen");
+          fullscreenBtn.innerHTML = fallbackActive ? "&#10005; EXIT FULLSCREEN" : "&#9974; FULLSCREEN";
+          fullscreenBtn.classList.toggle("is-fullscreen", fallbackActive);
+          renderMatches(true);
+        }
+      }
+
+      fullscreenBtn.addEventListener("click", toggleSamsungTVFullscreen);
+      document.addEventListener("fullscreenchange", syncFullscreenUI);
+      document.addEventListener("webkitfullscreenchange", syncFullscreenUI);
+
+      function getPattayaParts(dateObj = new Date()) {
+        const parts = new Intl.DateTimeFormat("en-CA", {
+          timeZone: "Asia/Bangkok",
+          year: "numeric",
+          month: "2-digit",
+          day: "2-digit",
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: false
+        }).formatToParts(dateObj);
+
+        const map = {};
+        parts.forEach(p => {
+          if (p.type !== "literal") map[p.type] = p.value;
+        });
+
+        const year = Number(map.year);
+        const month = Number(map.month);
+        const day = Number(map.day);
+        const hour = Number(map.hour === "24" ? "0" : map.hour);
+        const minute = Number(map.minute);
+        const second = Number(map.second);
+
+        return {
+          formatted: `${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")}:${String(second).padStart(2, "0")}`,
+          secondsSinceMidnight: hour * 3600 + minute * 60 + second,
+          ictEpochMs: Date.UTC(year, month - 1, day, hour, minute, second) - 7 * 3600 * 1000
+        };
+      }
+
+      function parseTimeHHMM(timeStr) {
+        if (!timeStr || typeof timeStr !== "string") return null;
+        const match = timeStr.trim().match(/^(\d{1,2}):(\d{2})$/);
+        if (!match) return null;
+        const hours = Number(match[1]);
+        const minutes = Number(match[2]);
+        if (hours < 0 || hours > 23 || minutes < 0 || minutes > 59) return null;
+        return hours * 3600 + minutes * 60;
+      }
+
+      function parseMatchTimestampMs(dateStr, timeStr) {
+        const parsedTime = parseTimeHHMM(timeStr);
+        if (parsedTime === null || !dateStr || typeof dateStr !== "string") return null;
+
+        const m = dateStr.trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
+        if (!m) return null;
+
+        const year = Number(m[1]);
+        const month = Number(m[2]);
+        const day = Number(m[3]);
+        const hours = Math.floor(parsedTime / 3600);
+        const minutes = Math.floor((parsedTime % 3600) / 60);
+
+        return Date.UTC(year, month - 1, day, hours, minutes, 0) - 7 * 3600 * 1000;
+      }
+
+      // 07:00 ICT ~ 다음 날 06:00 ICT 활성 시간 창 판별
+      function isWithin07ToNext06Window(item, nowMs) {
+        const matchMs = parseMatchTimestampMs(item.date, item.time);
+        if (matchMs === null) return true;
+
+        const nowIctDate = new Date(nowMs + 7 * 3600 * 1000);
+        const y = nowIctDate.getUTCFullYear();
+        const mo = nowIctDate.getUTCMonth();
+        const d = nowIctDate.getUTCDate();
+        const h = nowIctDate.getUTCHours();
+
+        const cycleStartDay = h < 6 ? d - 1 : d;
+        const windowStartMs = Date.UTC(y, mo, cycleStartDay, 7, 0, 0) - 7 * 3600 * 1000;
+        const windowEndMs = windowStartMs + 23 * 3600 * 1000; // 07:00 + 23h = 다음 날 06:00
+
+        return matchMs >= windowStartMs && matchMs <= windowEndMs;
+      }
+
+      function hasAnyTimedMatch() {
+        return SCHEDULE_DATA.some(item => parseTimeHHMM(item.time) !== null);
+      }
+
+      function getEffectiveMatchSec(timeStr, nowSec) {
+        const matchSec = parseTimeHHMM(timeStr);
+        if (matchSec === null) return null;
+
+        let effectiveMatchSec = matchSec;
+        if (nowSec >= 12 * 3600 && matchSec < 6 * 3600) {
+          effectiveMatchSec += 24 * 3600;
+        }
+        if (nowSec < 6 * 3600 && matchSec >= 18 * 3600) {
+          effectiveMatchSec -= 24 * 3600;
+        }
+        return effectiveMatchSec;
+      }
+
+      function getMatchDiffMs(item, nowSec, nowMs) {
+        const matchMs = parseMatchTimestampMs(item.date, item.time);
+        if (matchMs !== null) {
+          return matchMs - nowMs;
+        }
+        const effectiveMatchSec = getEffectiveMatchSec(item.time, nowSec);
+        if (effectiveMatchSec === null) return null;
+        return (effectiveMatchSec - nowSec) * 1000;
+      }
+
+      function isStartedMatch(item, nowSec, nowMs) {
+        const diffMs = getMatchDiffMs(item, nowSec, nowMs);
+        if (diffMs === null) return false;
+        return diffMs <= 0;
+      }
+
+      function isStartingSoonMatch(item, nowSec, nowMs) {
+        if (item.status === "LIVE") return false;
+        const diffMs = getMatchDiffMs(item, nowSec, nowMs);
+        if (diffMs === null) return false;
+        return diffMs > 0 && diffMs <= STARTING_SOON_WINDOW_MS;
+      }
+
+      function isExpiredByTwoHours(item, nowSec, nowMs) {
+        const diffMs = getMatchDiffMs(item, nowSec, nowMs);
+        if (diffMs === null) return false;
+        return (-diffMs) >= HIDE_AFTER_MS;
+      }
+
+      function getActiveSchedule(nowSec, nowMs) {
+        return SCHEDULE_DATA
+          .filter(item => isWithin07ToNext06Window(item, nowMs))
+          .filter(item => !isExpiredByTwoHours(item, nowSec, nowMs))
+          .map(item => ({
+            ...item,
+            isStarted: isStartedMatch(item, nowSec, nowMs),
+            isStartingSoon: isStartingSoonMatch(item, nowSec, nowMs)
+          }));
+      }
+
+      function formatShortDate(dateStr) {
+        if (!dateStr || typeof dateStr !== "string") return "";
+        const m = dateStr.trim().match(/^\d{4}-(\d{2})-(\d{2})$/);
+        if (!m) return dateStr;
+        const months = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+        const idx = Number(m[1]) - 1;
+        return `${months[idx] || m[1]} ${Number(m[2])}`;
+      }
+
+      function updatePattayaClock() {
+        try {
+          const { formatted } = getPattayaParts();
+          document.getElementById("liveClock").textContent = `PATTAYA ${formatted} ICT (UTC+7)`;
+        } catch (e) {
+          document.getElementById("liveClock").textContent = "PATTAYA TIME (ICT, UTC+7)";
+        }
+      }
+
+      function renderFilters() {
+        const bar = document.getElementById("filterBar");
+        bar.innerHTML = "";
+        SPORTS.forEach(sport => {
+          const btn = document.createElement("button");
+          btn.className = "filter-btn" + (sport === selectedSport ? " active" : "");
+          btn.textContent = sport;
+          btn.onclick = () => {
+            selectedSport = sport;
+            renderFilters();
+            renderMatches(true);
+          };
+          bar.appendChild(btn);
+        });
+      }
+
+      function renderStatusBadge(item) {
+        if (item.status === "LIVE") {
+          return `<span class="badge-live">&#9679; LIVE NOW</span>`;
+        }
+        if (item.isStartingSoon) {
+          return `<span class="badge-soon">&#9889; STARTING SOON</span>`;
+        }
+        if (item.isStarted) {
+          return `<span class="badge-started">STARTED</span>`;
+        }
+        if (item.status === "REPLAY") {
+          return `<span class="badge-replay">REPLAY</span>`;
+        }
+        if (item.status === "UPCOMING") {
+          return `<span class="badge-upcoming">UPCOMING</span>`;
+        }
+        return "";
+      }
+
+      function escapeHtml(value) {
+        return String(value ?? "").replace(/[&<>\"']/g, (char) => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;"
+        })[char]);
+      }
+
+      function buildCardHTML(item) {
+        const classes = ["match-card"];
+        if (item.isStartingSoon) classes.push("starting-soon");
+        else if (item.isStarted) classes.push("started");
+
+        const dateLabel = escapeHtml(formatShortDate(item.date));
+        const broadcasts = Array.isArray(item.broadcasts) && item.broadcasts.length
+          ? item.broadcasts
+          : (item.channel ? [{ channel: item.channel }] : []);
+        const channelHTML = broadcasts.map((broadcast) => {
+          const channel = escapeHtml(broadcast.channel || "Broadcast");
+          const app = broadcast.app ? ` · ${escapeHtml(broadcast.app)}` : "";
+          const kind = broadcast.kind === "live" ? "LIVE" : broadcast.kind;
+          const liveLabel = kind ? ` <small>${escapeHtml(String(kind).toUpperCase())}</small>` : "";
+          const link = broadcast.url && /^https:\/\//i.test(broadcast.url)
+            ? `<a href="${escapeHtml(broadcast.url)}" target="_blank" rel="noopener noreferrer">${channel}${app}</a>`
+            : `${channel}${app}`;
+          return `<span class="channel-label">&#128225; ${link}${liveLabel}</span>`;
+        }).join("");
+
+        return `
+          <article class="${classes.join(" ")}">
+            <div class="time-box">
+              ${dateLabel ? `<div class="time-date">${dateLabel}</div>` : ""}
+              <div class="time-main">${escapeHtml(item.time)}</div>
+              <div class="time-sub">ICT (UTC+7)</div>
+            </div>
+            <div>
+              <div class="league-row">
+                <span class="sport-pill">${escapeHtml(item.sport)}</span>
+                <span class="league-name">${escapeHtml(item.league)}</span>
+                ${renderStatusBadge(item)}
+              </div>
+              <div class="teams">${escapeHtml(item.match)}</div>
+            </div>
+            <div class="broadcast-box">
+              ${channelHTML}
+            </div>
+          </article>
+        `;
+      }
+
+      let lastRenderedSignature = "";
+
+      function renderMatches(forceResetScroll = false) {
+        const countEl = document.getElementById("matchCount");
+        const { secondsSinceMidnight, ictEpochMs } = getPattayaParts();
+        const activeSchedule = getActiveSchedule(secondsSinceMidnight, ictEpochMs);
+        const filtered = selectedSport === "ALL"
+          ? activeSchedule
+          : activeSchedule.filter(item => item.sport === selectedSport);
+
+        countEl.textContent = `${filtered.length} ${filtered.length === 1 ? "EVENT" : "EVENTS"}`;
+
+        const signature = JSON.stringify(filtered);
+        if (!forceResetScroll && signature === lastRenderedSignature) {
+          return;
+        }
+        lastRenderedSignature = signature;
+
+        const pinnedItems = filtered.filter(
+          item => item.status === "LIVE" || item.isStarted || item.isStartingSoon
+        );
+        const scrollableItems = filtered.filter(
+          item => !(item.status === "LIVE" || item.isStarted || item.isStartingSoon)
+        );
+
+        if (pinnedItems.length > 0) {
+          pinnedEl.classList.add("has-items");
+          pinnedEl.innerHTML =
+            `<div class="pinned-header">&#128204; LIVE &amp; STARTING SOON</div>` +
+            pinnedItems.map(buildCardHTML).join("");
+        } else {
+          pinnedEl.classList.remove("has-items");
+          pinnedEl.innerHTML = "";
+        }
+
+        if (scrollableItems.length === 0) {
+          listEl.innerHTML = pinnedItems.length > 0
+            ? `<div class="empty-state">All current window matches for this sport are pinned above.</div>`
+            : `<div class="empty-state">No broadcasts scheduled in the 07:00–06:00 ICT window for this sport.</div>`;
+          listEl.dataset.looped = "false";
+          return;
+        }
+
+        const baseHTML = scrollableItems.map(buildCardHTML).join("");
+        listEl.innerHTML = baseHTML;
+        listEl.dataset.looped = "false";
+        viewport.scrollTop = 0;
+        virtualScrollTop = 0;
+
+        requestAnimationFrame(() => {
+          if (listEl.scrollHeight > viewport.clientHeight + 10) {
+            listEl.innerHTML = baseHTML + baseHTML;
+            listEl.dataset.looped = "true";
+          }
+        });
+      }
+
+      function autoScrollLoop(timestamp) {
+        if (lastFrameTime === null) lastFrameTime = timestamp;
+        const deltaSec = (timestamp - lastFrameTime) / 1000;
+        lastFrameTime = timestamp;
+
+        if (
+          autoScrollEnabled &&
+          !isUserInteracting &&
+          listEl.dataset.looped === "true"
+        ) {
+          const halfHeight = listEl.scrollHeight / 2;
+          virtualScrollTop += SCROLL_SPEED_PX_PER_SEC * deltaSec;
+
+          if (virtualScrollTop >= halfHeight) {
+            virtualScrollTop -= halfHeight;
+          }
+          viewport.scrollTop = virtualScrollTop;
+        } else {
+          virtualScrollTop = viewport.scrollTop;
+        }
+
+        requestAnimationFrame(autoScrollLoop);
+      }
+
+      viewport.addEventListener("mouseenter", () => {
+        isUserInteracting = true;
+      });
+      viewport.addEventListener("mouseleave", () => {
+        isUserInteracting = false;
+      });
+      viewport.addEventListener("touchstart", () => {
+        isUserInteracting = true;
+        clearTimeout(resumeTimer);
+      }, { passive: true });
+      viewport.addEventListener("touchend", () => {
+        clearTimeout(resumeTimer);
+        resumeTimer = setTimeout(() => {
+          isUserInteracting = false;
+        }, 2500);
+      });
+      viewport.addEventListener("wheel", () => {
+        isUserInteracting = true;
+        clearTimeout(resumeTimer);
+        resumeTimer = setTimeout(() => {
+          isUserInteracting = false;
+        }, 2500);
+      }, { passive: true });
+
+      toggleBtn.addEventListener("click", () => {
+        autoScrollEnabled = !autoScrollEnabled;
+        if (autoScrollEnabled) {
+          toggleBtn.innerHTML = "&#9654; AUTO-SCROLL: ON";
+          toggleBtn.classList.remove("paused");
+        } else {
+          toggleBtn.innerHTML = "&#10074;&#10074; AUTO-SCROLL: OFF";
+          toggleBtn.classList.add("paused");
+        }
+      });
+
+      window.addEventListener("resize", () => renderMatches(true));
+
+      updatePattayaClock();
+      setInterval(updatePattayaClock, 1000);
+
+      renderFilters();
+      renderMatches(true);
+
+      if (hasAnyTimedMatch()) {
+        setInterval(() => {
+          renderMatches(false);
+        }, 30000);
+      }
+
+      requestAnimationFrame(autoScrollLoop);
+    });
+  </script>
+</body>
+</html>
