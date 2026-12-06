@@ -57,7 +57,14 @@ async function apiGet(endpoint, query = {}) {
   });
   const body = await response.json().catch(() => ({}));
   if (!response.ok) {
-    throw new Error(`TV Guide API ${response.status} for ${endpoint}: ${body.error || body.message || "request failed"}`);
+    const apiError = body.error;
+    const detail = apiError && typeof apiError === "object"
+      ? apiError.message || JSON.stringify(apiError)
+      : apiError || body.message || "request failed";
+    const code = apiError && typeof apiError === "object" ? apiError.code : "";
+    const plan = apiError && typeof apiError === "object" ? apiError.plan : "";
+    const reason = [code, plan ? `requires ${plan} plan` : ""].filter(Boolean).join(", ");
+    throw new Error(`TV Guide API ${response.status}${reason ? ` (${reason})` : ""} for ${endpoint}: ${detail}`);
   }
   return body;
 }
