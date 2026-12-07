@@ -5,7 +5,7 @@ const SCHEDULE_CONFIG = {
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
-  "generatedAt": "2026-12-07T01:33:36.718Z",
+  "generatedAt": "2026-12-07T01:36:55.357Z",
   "source": "TV Guide API · Worldwide live broadcasts"
 };
 
@@ -22,7 +22,7 @@ const SCHEDULE_DATA = [
       {
         "channel": "NBA League Pass",
         "country": "TH",
-        "app": "NBA League Pass",
+        "app": "",
         "kind": "live"
       }
     ]
@@ -39,7 +39,7 @@ const SCHEDULE_DATA = [
       {
         "channel": "NBA League Pass",
         "country": "TH",
-        "app": "NBA League Pass",
+        "app": "",
         "kind": "live"
       }
     ]
@@ -56,7 +56,7 @@ const SCHEDULE_DATA = [
       {
         "channel": "NBA League Pass",
         "country": "TH",
-        "app": "NBA League Pass",
+        "app": "",
         "kind": "live"
       }
     ]
@@ -73,7 +73,7 @@ const SCHEDULE_DATA = [
       {
         "channel": "NBA League Pass",
         "country": "TH",
-        "app": "NBA League Pass",
+        "app": "",
         "kind": "live"
       }
     ]
@@ -1875,7 +1875,7 @@ const SCHEDULE_DATA = [
       {
         "channel": "NBA League Pass",
         "country": "TH",
-        "app": "NBA League Pass",
+        "app": "",
         "kind": "live"
       }
     ]
@@ -1892,7 +1892,7 @@ const SCHEDULE_DATA = [
       {
         "channel": "NBA League Pass",
         "country": "TH",
-        "app": "NBA League Pass",
+        "app": "",
         "kind": "live"
       }
     ]
@@ -1909,7 +1909,7 @@ const SCHEDULE_DATA = [
       {
         "channel": "NBA League Pass",
         "country": "TH",
-        "app": "NBA League Pass",
+        "app": "",
         "kind": "live"
       }
     ]
@@ -1926,7 +1926,7 @@ const SCHEDULE_DATA = [
       {
         "channel": "NBA League Pass",
         "country": "TH",
-        "app": "NBA League Pass",
+        "app": "",
         "kind": "live"
       }
     ]
