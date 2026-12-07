@@ -18,6 +18,7 @@ const allowedChannelIds = new Set(config.allowedChannelIds || []);
 const appsByChannel = config.appsByChannel || {};
 let nextApiRequestAt = 0;
 let apiRequestQueue = Promise.resolve();
+const providerCountries = ["TH", "AE", "BH", "DZ", "EG", "IQ", "JO", "KW", "LB", "LY", "MA", "OM", "PS", "QA", "SA", "SD", "SY", "TN", "YE"];
 
 function localDateParts(date) {
   const parts = new Intl.DateTimeFormat("en-CA", {
@@ -49,44 +50,53 @@ function localStart(iso) {
 }
 
 async function apiGet(endpoint, query = {}) {
-  // Live plan permits 120 calls per minute. Space starts slightly over
-  // half a second apart so importing global event broadcasts stays in bounds.
-  let release;
-  const previousRequest = apiRequestQueue;
-  apiRequestQueue = new Promise(resolve => { release = resolve; });
-  await previousRequest;
-  const delay = Math.max(0, nextApiRequestAt - Date.now());
-  if (delay) await new Promise(resolve => setTimeout(resolve, delay));
-  nextApiRequestAt = Date.now() + 550;
-  release();
-
   const url = new URL(`${apiBase}${endpoint}`);
   for (const [key, value] of Object.entries(query)) {
     if (value !== undefined && value !== null && value !== "") url.searchParams.set(key, String(value));
   }
-  const response = await fetch(url, {
-    headers: { Authorization: `Bearer ${apiKey}`, Accept: "application/json" }
-  });
-  const body = await response.json().catch(() => ({}));
-  if (!response.ok) {
-    const apiError = body.error;
-    const detail = apiError && typeof apiError === "object"
-      ? apiError.message || JSON.stringify(apiError)
-      : apiError || body.message || "request failed";
-    const code = apiError && typeof apiError === "object" ? apiError.code : "";
-    const plan = apiError && typeof apiError === "object" ? apiError.plan : "";
-    const reason = [code, plan ? `requires ${plan} plan` : ""].filter(Boolean).join(", ");
-    throw new Error(`TV Guide API ${response.status}${reason ? ` (${reason})` : ""} for ${endpoint}: ${detail}`);
+  for (let attempt = 0; attempt < 4; attempt++) {
+    // Stay below the Live plan's 120 calls per minute and retry a 429 using
+    // the wait suggested by the API (or a conservative fallback).
+    let release;
+    const previousRequest = apiRequestQueue;
+    apiRequestQueue = new Promise(resolve => { release = resolve; });
+    await previousRequest;
+    const delay = Math.max(0, nextApiRequestAt - Date.now());
+    if (delay) await new Promise(resolve => setTimeout(resolve, delay));
+    nextApiRequestAt = Date.now() + 700;
+    release();
+
+    const response = await fetch(url, {
+      headers: { Authorization: `Bearer ${apiKey}`, Accept: "application/json" }
+    });
+    const body = await response.json().catch(() => ({}));
+    if (response.status === 429 && attempt < 3) {
+      const errorText = typeof body.error === "string" ? body.error : body.error?.message || body.message || "";
+      const retrySeconds = Number(errorText.match(/in (\d+) seconds?/i)?.[1]) || 30;
+      console.warn(`TV Guide API rate limit reached; retrying in ${retrySeconds + 1} seconds.`);
+      await new Promise(resolve => setTimeout(resolve, (retrySeconds + 1) * 1000));
+      continue;
+    }
+    if (!response.ok) {
+      const apiError = body.error;
+      const detail = apiError && typeof apiError === "object"
+        ? apiError.message || JSON.stringify(apiError)
+        : apiError || body.message || "request failed";
+      const code = apiError && typeof apiError === "object" ? apiError.code : "";
+      const plan = apiError && typeof apiError === "object" ? apiError.plan : "";
+      const reason = [code, plan ? `requires ${plan} plan` : ""].filter(Boolean).join(", ");
+      throw new Error(`TV Guide API ${response.status}${reason ? ` (${reason})` : ""} for ${endpoint}: ${detail}`);
+    }
+    return body;
   }
-  return body;
 }
 
-async function allUpcomingEvents() {
+async function allEvents(endpoint, query = {}) {
   const events = [];
-  let cursor;
+  let cursor = undefined;
   do {
-    const page = await apiGet("/events/upcoming", {
-      hours: Math.min(168, daysToPublish * 24),
+    const page = await apiGet(endpoint, {
+      ...query,
       cursor
     });
     events.push(...(Array.isArray(page.data) ? page.data : []));
@@ -95,31 +105,34 @@ async function allUpcomingEvents() {
   return events;
 }
 
-async function allLiveEvents() {
+function isPassEvent(event) {
+  const league = event.league?.name || event.competition?.name || "";
+  const text = [event.sport, league, event.event, event.name].filter(Boolean).join(" ");
+  return /\bnba\b/i.test(text) || /\b(ufc|mma|mixed martial arts)\b/i.test(text);
+}
+
+async function eventsForSubscribedProviders(endpoint) {
   const events = [];
-  let cursor;
-  do {
-    const page = await apiGet("/events/live", { cursor });
-    events.push(...(Array.isArray(page.data) ? page.data : []));
-    cursor = page.meta?.next || undefined;
-  } while (cursor);
+  for (const country of providerCountries) {
+    events.push(...await allEvents(endpoint, endpoint.endsWith("upcoming")
+      ? { country, hours: Math.min(168, daysToPublish * 24) }
+      : { country }));
+  }
+  // League Pass and UFC Fight Pass are app subscriptions, so their events
+  // may not be in the venue-market channel guide.
+  const worldwide = await allEvents(endpoint, endpoint.endsWith("upcoming")
+    ? { hours: Math.min(168, daysToPublish * 24) }
+    : {});
+  events.push(...worldwide.filter(isPassEvent));
   return events;
 }
 
-async function allFootballEvents() {
-  const events = [];
-  // Events are grouped by UTC date. Start one day earlier so matches after
-  // midnight UTC that fall on today's Pattaya calendar date are included.
-  for (let offset = -1; offset < daysToPublish; offset++) {
-    const date = dateAtOffset(offset);
-    let cursor;
-    do {
-      const page = await apiGet("/events", { sport: "football", date, cursor });
-      events.push(...(Array.isArray(page.data) ? page.data : []));
-      cursor = page.meta?.next || undefined;
-    } while (cursor);
-  }
-  return events;
+async function allLiveEvents() {
+  return eventsForSubscribedProviders("/events/live");
+}
+
+async function allUpcomingEvents() {
+  return eventsForSubscribedProviders("/events/upcoming");
 }
 
 async function mapLimit(values, limit, fn) {
@@ -139,7 +152,7 @@ function displaySport(event) {
   const sport = String(event.sport || "").toLowerCase();
   const eventText = [league, event.event, event.name].filter(Boolean).join(" ");
   if (/\b(nfl|american football)\b/i.test(`${sport} ${eventText}`)) return "AMERICAN FOOTBALL";
-  if (/\b(ufc|mma|mixed martial arts)\b/i.test(eventText)) return "UFC";
+  if (/\b(ufc|mma|mixed martial arts)\b/i.test(`${sport} ${eventText}`)) return "UFC";
   if (/\b(f1|formula[ -]?(?:1|one))\b/i.test(eventText)) return "F1";
   if (/\bnba\b/i.test(`${sport} ${eventText}`)) return "NBA";
   if (sport === "football" || sport === "soccer" || /\b(soccer|football|premier league|laliga|la liga|bundesliga|serie a|ligue 1|champions league|europa league|conference league|fa cup|copa del rey|eredivisie|primeira liga)\b/i.test(eventText)) return "SOCCER";
@@ -157,13 +170,11 @@ function subscribedService(event, broadcast, channelName) {
   return "";
 }
 
-const providerCountries = "TH,AE,BH,DZ,EG,IQ,JO,KW,LB,LY,MA,OM,PS,QA,SA,SD,SY,TN,YE";
-
 // Pull both already-live fixtures and upcoming fixtures with broadcasts worldwide.
 const today = dateAtOffset(0);
 const finalDate = dateAtOffset(daysToPublish - 1);
 const uniqueEvents = new Map();
-for (const event of [...await allLiveEvents(), ...await allUpcomingEvents(), ...await allFootballEvents()]) {
+for (const event of [...await allLiveEvents(), ...await allUpcomingEvents()]) {
   if (event?.id) uniqueEvents.set(event.id, event);
 }
 
@@ -174,14 +185,16 @@ const eventRows = await mapLimit([...uniqueEvents.values()], 4, async (event) =>
   const local = localStart(startIso);
   const eventDate = `${local.year}-${local.month}-${local.day}`;
   if (eventDate < today || eventDate > finalDate) return null;
-  const eventDetail = await apiGet(`/events/${encodeURIComponent(event.id)}/broadcasts`, ["NBA", "UFC"].includes(sport) ? {} : { country: providerCountries });
+  const eventDetail = sport === "NBA"
+    ? { data: [] }
+    : await apiGet(`/events/${encodeURIComponent(event.id)}/broadcasts`, sport === "UFC" ? {} : { country: providerCountries.join(",") });
 
   const broadcasts = (Array.isArray(eventDetail.data) ? eventDetail.data : [])
     .filter(item => item.kind === "live")
     .filter(item => typeof item.country === "string" && item.country.length > 0)
     .filter(item => typeof item.channel === "string" && item.channel.length > 0)
     .filter(item => !allowedChannelIds.size || allowedChannelIds.has(item.channel));
-  if (!broadcasts.length) return null;
+  if (!broadcasts.length && sport !== "NBA") return null;
 
   return {
     event,
@@ -228,7 +241,6 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
   if (sport === "NBA" && broadcasts.some(broadcast => broadcast.kind === "live")) {
     eventChannels.unshift({ channel: "NBA League Pass", country: "TH", app: "NBA League Pass", kind: "live" });
   }
-  if (!eventChannels.length) return [];
   if (!eventChannels.length) return [];
   const league = event.league?.name || event.competition?.name || "Live Sport";
   const teams = [event.home, event.away].filter(Boolean);
