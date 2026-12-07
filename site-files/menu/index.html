@@ -41,7 +41,8 @@
     @media(orientation:landscape) and (min-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
     @media(orientation:portrait) and (min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-  </style>
+  .languages{display:flex;justify-content:flex-end;gap:10px;padding:12px 0}.languages a{color:var(--gold-soft);text-decoration:none;border:1px solid #6d531d;border-radius:999px;padding:7px 13px;font-weight:700}.languages a[aria-current=page]{background:#3b2d10}
+    </style>
 </head>
 <body>
   <main class="shell">
@@ -52,6 +53,7 @@
         <a class="top-button primary" href="/">Live sports</a>
       </div>
     </header>
+    <nav class="languages" aria-label="Language"><a href="/menu/">English</a><a href="/menu/?lang=ko" lang="ko">한국어</a><a href="/menu/?lang=th" lang="th">ไทย</a></nav>
     <h1>Food &amp; Drinks</h1>
     <p class="subtitle">Tap a menu to view it full screen. แตะเมนูเพื่อดูภาพขนาดใหญ่</p>
     <nav class="categories" aria-label="Menu categories" id="categories"></nav>
@@ -70,6 +72,38 @@
   </section>
 
   <script>
+    const locale=new URLSearchParams(location.search).get("lang");
+    const language=(locale==="ko"||locale==="th")?locale:"en";
+    const labels={
+      ko:{fullscreen:"⛶ 전체 화면",exit:"⛶ 전체 화면 종료",sports:"실시간 경기 일정",heading:"음식 · 음료 메뉴",subtitle:"메뉴 이미지를 눌러 크게 보세요.",all:"전체",food:"음식",drinks:"음료",beer:"맥주 · 와인",empty:"이 분류에 메뉴가 없습니다.",open:"메뉴 크게 보기",close:"메뉴 닫기",previous:"이전 메뉴",next:"다음 메뉴",
+      titles:{"Cocktails":"칵테일","Beer":"맥주","Fruit Smoothies":"과일 스무디","Soft Drinks":"소프트 드링크","Draft Beer":"생맥주","Coolers":"쿨러","Wine":"와인","Mixers":"믹서","Snacks":"스낵","Soup":"수프","Food Menu":"음식 메뉴","Premium Beef":"프리미엄 소고기","Cube Steak":"큐브 스테이크","Spaghetti, Salads & Breakfast":"스파게티·샐러드·아침식사","Whisky":"위스키"}},
+      th:{fullscreen:"⛶ เต็มหน้าจอ",exit:"⛶ ออกจากเต็มหน้าจอ",sports:"ตารางกีฬาสด",heading:"เมนูอาหารและเครื่องดื่ม",subtitle:"แตะรูปเมนูเพื่อดูขนาดใหญ่",all:"ทั้งหมด",food:"อาหาร",drinks:"เครื่องดื่ม",beer:"เบียร์และไวน์",empty:"ไม่มีเมนูในหมวดนี้",open:"เปิดดูเมนูขนาดใหญ่",close:"ปิดเมนู",previous:"เมนูก่อนหน้า",next:"เมนูถัดไป",
+      titles:{"Cocktails":"ค็อกเทล","Beer":"เบียร์","Fruit Smoothies":"สมูทตี้ผลไม้","Soft Drinks":"เครื่องดื่มไม่มีแอลกอฮอล์","Draft Beer":"เบียร์สด","Coolers":"คูลเลอร์","Wine":"ไวน์","Mixers":"มิกเซอร์","Snacks":"ของทานเล่น","Soup":"ซุป","Food Menu":"เมนูอาหาร","Premium Beef":"เนื้อพรีเมียม","Cube Steak":"สเต๊กเนื้อหั่นเต๋า","Spaghetti, Salads & Breakfast":"สปาเกตตี สลัด และอาหารเช้า","Whisky":"วิสกี้"}}
+    };
+    const copy=labels[language]||null;
+    if(copy){
+      document.documentElement.lang=language;
+      document.title=language==="ko"?"킹 스포츠 바 메뉴 | 파타야 음식과 음료":"เมนู King Sports Bar | อาหารและเครื่องดื่ม พัทยา";
+      const meta=document.querySelector('meta[name="description"]');
+      if(meta)meta.content=language==="ko"?"킹 스포츠 바 파타야 음식·음료 메뉴를 확인하세요.":"ดูเมนูอาหารและเครื่องดื่มของ King Sports Bar พัทยา";
+      document.querySelector(".languages").querySelectorAll("a").forEach(a=>a.setAttribute("aria-current",a.lang===language?"page":"false"));
+      document.querySelector(".brand").href="/?lang="+language;
+      document.querySelector(".brand").setAttribute("aria-label",language==="ko"?"킹 스포츠 바 일정":"ตารางกีฬา King Sports Bar");
+      document.getElementById("fullscreenButton").textContent=copy.fullscreen;
+      document.querySelector(".top-button.primary").textContent=copy.sports;
+      document.querySelector(".top-button.primary").href="/?lang="+language;
+      document.querySelector("h1").textContent=copy.heading;
+      document.querySelector(".subtitle").textContent=copy.subtitle;
+      document.querySelector(".categories").setAttribute("aria-label",language==="ko"?"메뉴 종류":"หมวดหมู่เมนู");
+      document.querySelector(".grid").setAttribute("aria-label",copy.heading);
+      document.getElementById("emptyMessage").textContent=copy.empty;
+      document.getElementById("viewer").setAttribute("aria-label",language==="ko"?"메뉴 이미지 보기":"แสดงภาพเมนู");
+      document.getElementById("previousButton").setAttribute("aria-label",copy.previous);
+      document.getElementById("nextButton").setAttribute("aria-label",copy.next);
+      document.getElementById("closeButton").setAttribute("aria-label",copy.close);
+    }
+    function translatedCategory(category){if(!copy)return category;return category==="All"?copy.all:category==="Food"?copy.food:category==="Drinks"?copy.drinks:copy.beer;}
+    function translatedTitle(title){return copy&&copy.titles[title]?copy.titles[title]:title;}
     const menus = [
       {title:"Cocktails",file:"cocktails.jpg",category:"Drinks"},
       {title:"Beer",file:"beer.jpg",category:"Beer & Wine"},
@@ -98,7 +132,7 @@
 
     function renderCategories(){
       categories.innerHTML=categoryList.map(category =>
-        '<button type="button" class="category" aria-pressed="'+(category===selectedCategory)+'">'+category+'</button>'
+        '<button type="button" class="category" data-category="'+category+'" aria-pressed="'+(category===selectedCategory)+'">'+translatedCategory(category)+'</button>'
       ).join("");
     }
 
@@ -122,8 +156,9 @@
       currentIndex=(index+menus.length)%menus.length;
       const menu=menus[currentIndex];
       viewerImage.src="/menu/"+menu.file;
-      viewerImage.alt=menu.title+" menu";
-      viewerTitle.textContent=menu.title+" · "+(currentIndex+1)+" / "+menus.length;
+      const title=translatedTitle(menu.title);
+      viewerImage.alt=title;
+      viewerTitle.textContent=title+" · "+(currentIndex+1)+" / "+menus.length;
       viewer.classList.add("open");
       document.body.style.overflow="hidden";
       document.getElementById("closeButton").focus();
@@ -140,7 +175,7 @@
     categories.addEventListener("click",event=>{
       const button=event.target.closest(".category");
       if(!button)return;
-      selectedCategory=button.textContent;
+      selectedCategory=button.dataset.category;
       renderCategories();
       renderMenus();
     });
@@ -180,7 +215,7 @@
     });
     function updateFullscreenButton(){
       var active=!!(document.fullscreenElement||document.webkitFullscreenElement);
-      document.getElementById("fullscreenButton").textContent=active?"⛶ Exit full screen":"⛶ Full screen";
+      document.getElementById("fullscreenButton").textContent=active?(copy?copy.exit:"⛶ Exit full screen"):(copy?copy.fullscreen:"⛶ Full screen");
     }
     document.addEventListener("fullscreenchange",updateFullscreenButton);
     document.addEventListener("webkitfullscreenchange",updateFullscreenButton);
