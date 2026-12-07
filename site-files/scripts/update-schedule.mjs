@@ -185,11 +185,13 @@ async function mapLimit(values, limit, fn) {
 function displaySport(event) {
   const league = event.league?.name || event.competition?.name || "";
   const sport = String(event.sport || "").toLowerCase();
-  const eventText = [league, event.event, event.name].filter(Boolean).join(" ");
-  if (/\b(nfl|american football)\b/i.test(`${sport} ${eventText}`)) return "AMERICAN FOOTBALL";
-  if (/\b(ufc|mma|mixed martial arts)\b/i.test(`${sport} ${eventText}`)) return "UFC";
+  const eventText = [sport, league, event.event, event.name].filter(Boolean).join(" ");
+  if (/\b(nfl|american football)\b/i.test(eventText)) return "AMERICAN FOOTBALL";
+  if (/\b(ufc|mma|mixed martial arts)\b/i.test(eventText)) return "UFC";
   if (/\b(f1|formula[ -]?(?:1|one))\b/i.test(eventText)) return "F1";
-  if (/\bnba\b/i.test(`${sport} ${eventText}`)) return "NBA";
+  if (/\b(jet[ -]?ski|jetski|personal watercraft|pwc racing|aquabike|hydroplane|power[ -]?boat|motor[ -]?boat|motorboating|offshore powerboat|water motorsport)\b/i.test(eventText)) return "WATER MOTORSPORTS";
+  if (/\b(motorsports?|motor sports?|motor racing|motogp|moto[23]|worldsbk|superbike|nascar|indycar|indy car|rally(?:cross)?|wrc|formula e|dtm|le mans|lemans|endurance racing|motocross|supercross|speedway|karting|drag racing|touring car|gt racing)\b/i.test(eventText)) return "MOTORSPORTS";
+  if (/\bnba\b/i.test(eventText)) return "NBA";
   if (sport === "football" || sport === "soccer" || /\b(soccer|football|premier league|laliga|la liga|bundesliga|serie a|ligue 1|champions league|europa league|conference league|fa cup|copa del rey|eredivisie|primeira liga)\b/i.test(eventText)) return "SOCCER";
   return String(event.sport || "SPORT").toUpperCase();
 }
