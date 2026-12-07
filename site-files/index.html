@@ -1310,7 +1310,11 @@
         const broadcasts = Array.isArray(item.broadcasts) && item.broadcasts.length
           ? item.broadcasts
           : (item.channel ? [{ channel: item.channel }] : []);
-        const channelHTML = broadcasts.map((broadcast) => {
+        const uniqueBroadcasts = [...new Map(broadcasts.map((broadcast) => {
+          const key = [broadcast.channel || "Broadcast", broadcast.app || "", broadcast.kind || "", broadcast.url || ""].join("\u0000");
+          return [key, broadcast];
+        })).values()];
+        const channelHTML = uniqueBroadcasts.map((broadcast) => {
           const channel = escapeHtml(broadcast.channel || "Broadcast");
           const app = broadcast.app ? ` · ${escapeHtml(broadcast.app)}` : "";
           const kind = broadcast.kind === "live" ? "LIVE" : broadcast.kind;
