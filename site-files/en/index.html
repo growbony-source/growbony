@@ -38,13 +38,14 @@
 </head>
 <body>
 <main>
-  <nav aria-label="Language" style="display:flex;justify-content:flex-end;align-items:center;gap:8px;margin-bottom:34px">
+  <nav aria-label="Language" style="display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:8px;margin-bottom:34px">
     <label for="siteLanguage" style="color:#a69c8a">Language</label>
     <select id="siteLanguage" aria-label="Select language" onchange="if(this.value)location.href=this.value" style="background:#15120d;color:#f9e29c;border:1px solid #70591f;border-radius:8px;padding:8px 12px">
           <option value="/en/" selected>English</option>
           <option value="/ko/">한국어</option>
           <option value="/th/">ไทย</option>
     </select>
+    <a href="/" aria-label="Home" style="color:#100d08;background:#d4af37;text-decoration:none;font-weight:700;border:1px solid #f9e29c;border-radius:999px;padding:8px 14px">Home</a>
   </nav>
   <header>
     <div class="eyebrow">Pattaya · Thailand</div>
