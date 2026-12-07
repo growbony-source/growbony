@@ -127,6 +127,41 @@ async function eventsForSubscribedProviders(endpoint) {
   return events;
 }
 
+async function nbaLeaguePassEvents(today, finalDate) {
+  const url = "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json";
+  const response = await fetch(url, {
+    headers: {
+      "User-Agent": "Mozilla/5.0 (compatible; KingSportsBarSchedule/1.0)",
+      Referer: "https://www.nba.com/",
+      Accept: "application/json"
+    }
+  });
+  if (!response.ok) throw new Error(`NBA schedule request failed: HTTP ${response.status}`);
+  const payload = await response.json();
+  const gameDates = payload.leagueSchedule?.gameDates || [];
+  const cutoff = Date.now() - 3 * 60 * 60 * 1000;
+  const games = gameDates.flatMap(group => group.games || []);
+  return games.flatMap(game => {
+    const start = game.gameDateTimeUTC || game.gameTimeUTC;
+    if (!start || (game.gameStatus && game.gameStatus >= 3)) return [];
+    const startDate = new Date(start);
+    if (Number.isNaN(startDate.getTime()) || startDate.getTime() < cutoff) return [];
+    const local = localStart(startDate.toISOString());
+    const date = `${local.year}-${local.month}-${local.day}`;
+    if (date < today || date > finalDate) return [];
+    const teamName = team => [team?.teamCity, team?.teamName].filter(Boolean).join(" ");
+    const event = {
+      id: `nba_${game.gameId}`,
+      sport: "NBA",
+      league: { name: "NBA Regular Season" },
+      home: teamName(game.homeTeam),
+      away: teamName(game.awayTeam),
+      start: startDate.toISOString()
+    };
+    return [{ event, sport: "NBA", date, time: `${local.hour}:${local.minute}`, broadcasts: [{ channel: "NBA League Pass", country: "TH", kind: "live" }] }];
+  });
+}
+
 async function allLiveEvents() {
   return eventsForSubscribedProviders("/events/live");
 }
@@ -205,8 +240,13 @@ const eventRows = await mapLimit([...uniqueEvents.values()], 4, async (event) =>
   };
 });
 
-const rows = eventRows.filter(Boolean);
-const channelIds = [...new Set(rows.flatMap(row => row.broadcasts.map(item => item.channel)).filter(Boolean))];
+const nbaRows = await nbaLeaguePassEvents(today, finalDate);
+const nbaKeys = new Set(nbaRows.map(row => `${row.date}|${row.event.home.toLowerCase()}|${row.event.away.toLowerCase()}`));
+const rows = [
+  ...eventRows.filter(Boolean).filter(row => row.sport !== "NBA" || !nbaKeys.has(`${row.date}|${row.event.home.toLowerCase()}|${row.event.away.toLowerCase()}`)),
+  ...nbaRows
+];
+const channelIds = [...new Set(rows.flatMap(row => row.broadcasts.map(item => item.channel).filter(channel => typeof channel === "string" && channel.startsWith("ch_"))))];
 const channelDetails = new Map();
 const unavailableChannels = new Set();
 await mapLimit(channelIds, 4, async (id) => {
