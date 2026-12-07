@@ -177,14 +177,24 @@ const eventRows = await mapLimit([...uniqueEvents.values()], 4, async (event) =>
 const rows = eventRows.filter(Boolean);
 const channelIds = [...new Set(rows.flatMap(row => row.broadcasts.map(item => item.channel)).filter(Boolean))];
 const channelDetails = new Map();
+const unavailableChannels = new Set();
 await mapLimit(channelIds, 4, async (id) => {
-  const response = await apiGet(`/channels/${encodeURIComponent(id)}`);
-  const channel = response.data || {};
-  channelDetails.set(id, channel);
+  try {
+    const response = await apiGet(`/channels/${encodeURIComponent(id)}`);
+    const channel = response.data || {};
+    channelDetails.set(id, channel);
+  } catch (error) {
+    if (error.message.includes("404 (not_found)")) {
+      unavailableChannels.add(id);
+      console.warn(`Skipping retired channel ${id}.`);
+      return;
+    }
+    throw error;
+  }
 });
 
 const schedule = rows.flatMap(({ event, date, time, broadcasts }) => {
-  const eventChannels = broadcasts.map(broadcast => {
+  const eventChannels = broadcasts.filter(broadcast => !unavailableChannels.has(broadcast.channel)).map(broadcast => {
     const details = channelDetails.get(broadcast.channel) || {};
     const channelName = details.name || broadcast.channel;
     const mappedApps = appsByChannel[broadcast.channel] ?? appsByChannel[channelName] ?? [];
