@@ -1455,28 +1455,32 @@
  const meta=document.querySelector('meta[name="description"]');
  if(meta)meta.content=lang==="ko"?"파타야 킹 스포츠 바에서 실시간 경기 일정, 중계 채널과 메뉴를 한국어로 확인하세요.":"ดูตารางกีฬาสด ช่องถ่ายทอดสด และเมนูอาหารภาษาไทยที่ King Sports Bar ในพัทยา";
  const fragments=["GOOGLE MAPS","MENU","LOCATION","QR CODE","AUTO-SCROLL: ON","AUTO-SCROLL: OFF","FULLSCREEN","EXIT FULLSCREEN","LIVE & STARTING SOON"];
- function localize(root){
-   const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT), nodes=[];
-   while(walker.nextNode())nodes.push(walker.currentNode);
-   for(const n of nodes){
-     const raw=n.nodeValue, text=raw.trim();
-     if(dict[text]){n.nodeValue=raw.replace(text,dict[text]);continue;}
-     const fragment=fragments.find(key=>text.includes(key)&&dict[key]);
-     if(fragment){n.nodeValue=raw.replace(fragment,dict[fragment]);continue;}
-     let m=text.match(/^(\d+) EVENTS?$/);
-     if(m){n.nodeValue=raw.replace(text,lang==="ko"?m[1]+"경기":m[1]+" รายการ");continue;}
-     m=text.match(/^PATTAYA (\d{2}:\d{2}:\d{2}) ICT \(UTC\+7\)$/);
-     if(m){n.nodeValue=raw.replace(text,lang==="ko"?"파타야 "+m[1]+" 태국 시간":"พัทยา "+m[1]+" น.");continue;}
-     m=text.match(/^([A-Z]{3}), ([A-Z]{3}) (\d+) – ([A-Z]{3}), ([A-Z]{3}) (\d+), (\d{4}) \(ICT\)$/);
-     if(m){
-       const day={MON:["월","จ."],TUE:["화","อ."],WED:["수","พ."],THU:["목","พฤ."],FRI:["금","ศ."],SAT:["토","ส."],SUN:["일","อา."]};
-       const en=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
-       const ko=["","1월","2월","3월","4월","5월","6월","7월","8월","9월","10월","11월","12월"];
-       const th=["","ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."];
-       const d=lang==="ko"?ko[en.indexOf(m[2])+1]+" "+m[3]+"일("+day[m[1]][0]+") – "+ko[en.indexOf(m[5])+1]+" "+m[6]+"일("+day[m[4]][0]+"), "+m[7]+"년 (태국 시간)":m[3]+" "+th[en.indexOf(m[2])+1]+" ("+day[m[1]][1]+") – "+m[6]+" "+th[en.indexOf(m[5])+1]+" "+m[7]+" (เวลาประเทศไทย)";
-       n.nodeValue=raw.replace(text,d);
-     }
+ function translateTextNode(node){
+   if(!node||node.nodeType!==Node.TEXT_NODE)return;
+   const parent=node.parentElement;
+   if(parent&&parent.closest("script,style,noscript"))return;
+   const raw=node.nodeValue, text=raw.trim();
+   if(dict[text]){node.nodeValue=raw.replace(text,dict[text]);return;}
+   const fragment=fragments.find(key=>text.includes(key)&&dict[key]);
+   if(fragment){node.nodeValue=raw.replace(fragment,dict[fragment]);return;}
+   let m=text.match(/^(\d+) EVENTS?$/);
+   if(m){node.nodeValue=raw.replace(text,lang==="ko"?m[1]+"경기":m[1]+" รายการ");return;}
+   m=text.match(/^PATTAYA (\d{2}:\d{2}:\d{2}) ICT \(UTC\+7\)$/);
+   if(m){node.nodeValue=raw.replace(text,lang==="ko"?"파타야 "+m[1]+" 태국 시간":"พัทยา "+m[1]+" น.");return;}
+   m=text.match(/^([A-Z]{3}), ([A-Z]{3}) (\d+) – ([A-Z]{3}), ([A-Z]{3}) (\d+), (\d{4}) \(ICT\)$/);
+   if(m){
+     const day={MON:["월","จ."],TUE:["화","อ."],WED:["수","พ."],THU:["목","พฤ."],FRI:["금","ศ."],SAT:["토","ส."],SUN:["일","อา."]};
+     const en=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+     const ko=["","1월","2월","3월","4월","5월","6월","7월","8월","9월","10월","11월","12월"];
+     const th=["","ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."];
+     const d=lang==="ko"?ko[en.indexOf(m[2])+1]+" "+m[3]+"일("+day[m[1]][0]+") – "+ko[en.indexOf(m[5])+1]+" "+m[6]+"일("+day[m[4]][0]+"), "+m[7]+"년 (태국 시간)":m[3]+" "+th[en.indexOf(m[2])+1]+" ("+day[m[1]][1]+") – "+m[6]+" "+th[en.indexOf(m[5])+1]+" "+m[7]+" (เวลาประเทศไทย)";
+     node.nodeValue=raw.replace(text,d);
    }
+ }
+ function localize(root){
+   if(root.nodeType===Node.TEXT_NODE){translateTextNode(root);return;}
+   const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+   while(walker.nextNode())translateTextNode(walker.currentNode);
  }
  function apply(){
    localize(document.body);
@@ -1492,7 +1496,12 @@
  }
  document.addEventListener("DOMContentLoaded",function(){
    apply();
-   new MutationObserver(apply).observe(document.body,{childList:true,subtree:true,characterData:true});
+   new MutationObserver(function(records){
+     records.forEach(function(record){
+       if(record.type==="characterData")translateTextNode(record.target);
+       record.addedNodes.forEach(localize);
+     });
+   }).observe(document.body,{childList:true,subtree:true,characterData:true});
  });
 })();
 </script>
