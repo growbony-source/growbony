@@ -5,7 +5,7 @@ const SCHEDULE_CONFIG = {
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
-  "generatedAt": "2026-12-07T00:33:16.140Z",
+  "generatedAt": "2026-12-07T00:41:26.233Z",
   "source": "TV Guide API · Worldwide live broadcasts"
 };
 
