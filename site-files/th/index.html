@@ -30,7 +30,14 @@
   </style>
 </head>
 <body><main>
-  <nav aria-label="Language"><a href="/en/" lang="en">English</a><a href="/ko/" lang="ko">한국어</a><a href="/th/" lang="th" aria-current="page">ไทย</a></nav>
+  <nav aria-label="Language" style="display:flex;justify-content:flex-end;align-items:center;gap:8px;margin-bottom:34px">
+    <label for="siteLanguage" style="color:#a69c8a">Language</label>
+    <select id="siteLanguage" aria-label="Select language" onchange="if(this.value)location.href=this.value" style="background:#15120d;color:#f9e29c;border:1px solid #70591f;border-radius:8px;padding:8px 12px">
+          <option value="/en/">English</option>
+          <option value="/ko/">한국어</option>
+          <option value="/th/" selected>ไทย</option>
+    </select>
+  </nav>
   <header><div class="eyebrow">Pattaya · Thailand</div><h1>King Sports Bar สปอร์ตบาร์ในพัทยา</h1><p class="lead">ชมการแข่งขันกีฬาและเพลิดเพลินกับอาหารและเครื่องดื่มที่ King Sports Bar ในพัทยา ประเทศไทย ตรวจสอบโปรแกรมการแข่งขันสดและข้อมูลช่องถ่ายทอดสดก่อนมาใช้บริการ</p></header>
   <div class="actions"><a class="button" href="/"> ดูตารางการแข่งขันสด</a><a class="button" href="/menu/"> ดูเมนูอาหาร</a></div>
   <section class="card"><h2>โปรแกรมกีฬาสดและการแข่งขันถ่ายทอดสด</h2><p>ตรวจสอบตารางฟุตบอล บาสเกตบอล NBA, UFC, F1 และมอเตอร์สปอร์ต พร้อมข้อมูลช่องหรือแอปที่ใช้ถ่ายทอดสดตามรายการที่มีข้อมูล โปรแกรมอาจเปลี่ยนแปลงตามวันแข่งขันและสิทธิ์การถ่ายทอดสด โปรดตรวจสอบตารางล่าสุดก่อนเดินทาง</p></section><section class="card"><h2>ร้านอาหารและสปอร์ตบาร์ พัทยา ใกล้จอมเทียน</h2><p>King Sports Bar เป็นสถานที่ชมกีฬาและรับประทานอาหารในพัทยา ประเทศไทย สำหรับผู้ที่กำลังหาร้านอาหารหรือสปอร์ตบาร์ในพัทยาและบริเวณใกล้จอมเทียน สามารถดูโปรแกรมการแข่งขันและเมนูอาหารกับเครื่องดื่มได้ที่เว็บไซต์</p></section>
