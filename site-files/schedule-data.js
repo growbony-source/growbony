@@ -1,32 +1,15 @@
 // Generated automatically from worldwide live-broadcast listings. Do not edit by hand.
 const SCHEDULE_CONFIG = {
   "dateText": "MON, DEC 7 – SUN, DEC 13, 2026 (ICT)",
-  "promoText": "LIVE SPORTS IN THAILAND — CHECK THE LISTED CHANNELS & APPS",
+  "promoText": "WORLDWIDE LIVE SPORTS — CHANNELS & APPS BY COUNTRY",
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
-  "generatedAt": "2026-12-07T00:27:19.106Z",
+  "generatedAt": "2026-12-07T00:30:40.543Z",
   "source": "TV Guide API · Worldwide live broadcasts"
 };
 
 const SCHEDULE_DATA = [
-  {
-    "id": "ev_y7b6r5r9",
-    "date": "2026-12-07",
-    "time": "07:25",
-    "sport": "SPORT",
-    "league": "Mundial de natación en piscina corta",
-    "match": "Día 6 vs Sesión vespertina",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Teledeporte",
-        "country": "ES",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
   {
     "id": "ev_grjh02bx",
     "date": "2026-12-07",
