@@ -95,22 +95,6 @@ async function allUpcomingEvents() {
   return events;
 }
 
-async function allFootballEvents() {
-  const events = [];
-  // Events are grouped by UTC date. Start one day earlier so matches after
-  // midnight UTC that fall on today's Pattaya calendar date are included.
-  for (let offset = -1; offset < daysToPublish; offset++) {
-    const date = dateAtOffset(offset);
-    let cursor;
-    do {
-      const page = await apiGet("/events", { sport: "football", date, cursor });
-      events.push(...(Array.isArray(page.data) ? page.data : []));
-      cursor = page.meta?.next || undefined;
-    } while (cursor);
-  }
-  return events;
-}
-
 async function allLiveEvents() {
   const events = [];
   let cursor;
@@ -119,6 +103,22 @@ async function allLiveEvents() {
     events.push(...(Array.isArray(page.data) ? page.data : []));
     cursor = page.meta?.next || undefined;
   } while (cursor);
+  return events;
+}
+
+async function allFootballEvents() {
+  const events = [];
+  // Events are grouped by UTC date. Start one day earlier so matches after
+  // midnight UTC that fall on today's Pattaya calendar date are included.
+  for (let offset = -1; offset < daysToPublish; offset++) {
+    const date = dateAtOffset(offset);
+    let cursor;
+    do {
+      const page = await apiGet("/events", { sport: "football", country: "TH", date, cursor });
+      events.push(...(Array.isArray(page.data) ? page.data : []));
+      cursor = page.meta?.next || undefined;
+    } while (cursor);
+  }
   return events;
 }
 
@@ -136,11 +136,27 @@ async function mapLimit(values, limit, fn) {
 
 function displaySport(event) {
   const league = event.league?.name || event.competition?.name || "";
-  const eventText = [event.sport, league, event.event, event.name].filter(Boolean).join(" ");
+  const sport = String(event.sport || "").toLowerCase();
+  const eventText = [league, event.event, event.name].filter(Boolean).join(" ");
+  if (/\b(nfl|american football)\b/i.test(`${sport} ${eventText}`)) return "AMERICAN FOOTBALL";
   if (/\b(ufc|mma|mixed martial arts)\b/i.test(eventText)) return "UFC";
   if (/\b(f1|formula[ -]?(?:1|one))\b/i.test(eventText)) return "F1";
-  if (/\b(nba|basketball)\b/i.test(eventText)) return "NBA";
+  if (/\b(nba|basketball)\b/i.test(`${sport} ${eventText}`)) return "NBA";
+  if (sport === "football" || sport === "soccer" || /\b(soccer|football|premier league|laliga|la liga|bundesliga|serie a|ligue 1|champions league|europa league|conference league|fa cup|copa del rey|eredivisie|primeira liga)\b/i.test(eventText)) return "SOCCER";
   return String(event.sport || "SPORT").toUpperCase();
+}
+
+function subscribedService(event, broadcast, channelName) {
+  const sport = displaySport(event);
+  const channel = String(channelName || "").toLowerCase();
+  if (broadcast.country === "TH") {
+    if (/true\s*(?:visions?|sports?|sport|id)?|truevisions|trueid/.test(channel)) return "True";
+    if (/\bais\b|ais\s*(?:play|sports?|sport)/.test(channel)) return "AIS";
+    if (/\bbein\b|be\s*in\s*sports?/.test(channel)) return "beIN SPORTS";
+  }
+  if (sport === "NBA" && /nba.{0,20}league\s*pass|league\s*pass.{0,20}nba/.test(channel)) return "NBA League Pass";
+  if (sport === "UFC" && /ufc.{0,20}(?:fight\s*)?pass|(?:fight\s*)?pass.{0,20}ufc/.test(channel)) return "UFC Fight Pass";
+  return "";
 }
 
 // Pull both already-live fixtures and upcoming fixtures with broadcasts worldwide.
@@ -152,12 +168,14 @@ for (const event of [...await allLiveEvents(), ...await allUpcomingEvents(), ...
 }
 
 const eventRows = await mapLimit([...uniqueEvents.values()], 4, async (event) => {
-  const eventDetail = await apiGet(`/events/${encodeURIComponent(event.id)}/broadcasts`);
+  const sport = displaySport(event);
+  if (!["SOCCER", "NBA", "UFC"].includes(sport)) return null;
   const startIso = event.start;
   if (!startIso) return null;
   const local = localStart(startIso);
   const eventDate = `${local.year}-${local.month}-${local.day}`;
   if (eventDate < today || eventDate > finalDate) return null;
+  const eventDetail = await apiGet(`/events/${encodeURIComponent(event.id)}/broadcasts`, sport === "SOCCER" ? { country: "TH" } : {});
 
   const broadcasts = (Array.isArray(eventDetail.data) ? eventDetail.data : [])
     .filter(item => item.kind === "live")
@@ -168,6 +186,7 @@ const eventRows = await mapLimit([...uniqueEvents.values()], 4, async (event) =>
 
   return {
     event,
+    sport,
     date: eventDate,
     time: `${local.hour}:${local.minute}`,
     broadcasts
@@ -193,18 +212,21 @@ await mapLimit(channelIds, 4, async (id) => {
   }
 });
 
-const schedule = rows.flatMap(({ event, date, time, broadcasts }) => {
+const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
   const eventChannels = broadcasts.filter(broadcast => !unavailableChannels.has(broadcast.channel)).map(broadcast => {
     const details = channelDetails.get(broadcast.channel) || {};
     const channelName = details.name || broadcast.channel;
+    const service = subscribedService(event, broadcast, channelName);
+    if (!service) return null;
     const mappedApps = appsByChannel[broadcast.channel] ?? appsByChannel[channelName] ?? [];
     return {
       channel: channelName,
       country: broadcast.country,
-      app: Array.isArray(mappedApps) ? mappedApps.join(" / ") : String(mappedApps || ""),
+      app: Array.isArray(mappedApps) && mappedApps.length ? mappedApps.join(" / ") : service,
       kind: broadcast.kind
     };
-  });
+  }).filter(Boolean);
+  if (!eventChannels.length) return [];
   const league = event.league?.name || event.competition?.name || "Live Sport";
   const teams = [event.home, event.away].filter(Boolean);
   const match = event.event || (teams.length ? teams.join(" vs ") : event.name) || league;
@@ -212,7 +234,7 @@ const schedule = rows.flatMap(({ event, date, time, broadcasts }) => {
     id: event.id,
     date,
     time,
-    sport: displaySport(event),
+    sport,
     league,
     match,
     status: "UPCOMING",
