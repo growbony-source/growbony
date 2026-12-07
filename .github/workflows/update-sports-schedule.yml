@@ -1,6 +1,11 @@
 name: Update sports broadcast schedule
 
 on:
+  push:
+    paths:
+      - ".github/workflows/update-sports-schedule.yml"
+      - "site-files/scripts/update-schedule.mjs"
+      - "site-files/broadcast-config.json"
   schedule:
     - cron: "15 0 * * *" # 07:15 Pattaya time (UTC+7)
   workflow_dispatch:
