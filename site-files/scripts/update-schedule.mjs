@@ -107,6 +107,15 @@ async function mapLimit(values, limit, fn) {
   return output;
 }
 
+function displaySport(event) {
+  const league = event.league?.name || event.competition?.name || "";
+  const eventText = [event.sport, league, event.event, event.name].filter(Boolean).join(" ");
+  if (/\b(ufc|mma|mixed martial arts)\b/i.test(eventText)) return "UFC";
+  if (/\b(f1|formula[ -]?(?:1|one))\b/i.test(eventText)) return "F1";
+  if (/\b(nba|basketball)\b/i.test(eventText)) return "NBA";
+  return String(event.sport || "SPORT").toUpperCase();
+}
+
 // Pull upcoming fixtures and their live broadcasts from every country.
 const today = dateAtOffset(0);
 const finalDate = dateAtOffset(daysToPublish - 1);
@@ -166,7 +175,7 @@ const schedule = rows.flatMap(({ event, date, time, broadcasts }) => {
     id: event.id,
     date,
     time,
-    sport: String(event.sport || "SPORT").toUpperCase(),
+    sport: displaySport(event),
     league,
     match,
     status: "UPCOMING",
