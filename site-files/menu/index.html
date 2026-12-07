@@ -143,12 +143,14 @@
 
     function renderMenus(){
       const visible=visibleMenus();
-      grid.innerHTML=visible.map(({menu,index}) =>
-        '<button type="button" class="item" data-index="'+index+'" aria-label="Open '+menu.title+' menu">'+
-          '<img src="/menu/'+menu.file+'" alt="'+menu.title+' menu" decoding="async">'+
-          '<span>'+menu.title+'</span>'+
-        '</button>'
-      ).join("");
+      grid.innerHTML=visible.map(({menu,index})=>{
+        const title=translatedTitle(menu.title);
+        const openLabel=copy?copy.open:"Open";
+        return '<button type="button" class="item" data-index="'+index+'" aria-label="'+openLabel+' '+title+'">'+
+          '<img src="/menu/'+menu.file+'" alt="'+title+'" decoding="async">'+
+          '<span>'+title+'</span>'+
+        '</button>';
+      }).join("");
       document.getElementById("emptyMessage").style.display=visible.length?"none":"block";
     }
 
