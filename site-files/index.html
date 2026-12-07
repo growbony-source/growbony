@@ -988,38 +988,182 @@
 
     @media (max-width: 700px) {
       body {
-        padding: 12px 12px 10px;
+        height: 100vh;
+        height: 100dvh;
+        overflow: hidden;
+        padding: 8px 8px 6px;
+      }
+      .container {
+        height: 100%;
+        min-height: 0;
       }
       .brand-hero,
-      .promo-banner {
+      .promo-banner,
+      footer {
         display: none !important;
       }
+      .filter-header {
+        margin-bottom: 5px;
+        gap: 5px;
+        font-size: 10px;
+        letter-spacing: 0.08em;
+      }
+      .filter-controls-right {
+        gap: 4px;
+      }
+      .filter-controls-right .location-pill,
+      .filter-controls-right #qrToggleBtn,
+      .filter-controls-right #scrollToggleBtn,
+      .filter-controls-right #fullscreenBtn {
+        display: none;
+      }
+      .filter-controls-right #matchCount {
+        font-size: 11px;
+        white-space: nowrap;
+      }
+      .filters {
+        flex-wrap: nowrap;
+        gap: 5px;
+        margin-bottom: 5px;
+        padding: 0 0 4px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+      }
+      .filters::-webkit-scrollbar {
+        height: 3px;
+      }
+      .filter-btn {
+        flex: 0 0 auto;
+        padding: 5px 9px;
+        font-size: 11px;
+      }
+      .pinned-matches {
+        max-height: 28vh;
+        gap: 6px;
+        margin-bottom: 6px;
+        padding-bottom: 6px;
+      }
+      .pinned-header {
+        font-size: 10px;
+      }
+      .scroll-viewport {
+        padding-right: 1px;
+        mask-image: none;
+        -webkit-mask-image: none;
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
+      }
+      .match-list {
+        gap: 7px;
+        padding: 3px 0 8px;
+      }
       .match-card {
-        grid-template-columns: 1fr;
-        gap: 8px;
-        padding: 12px 14px;
+        grid-template-columns: 64px minmax(0, 1fr);
+        align-items: center;
+        gap: 4px 9px;
+        padding: 8px 9px;
+        border-radius: 10px;
+        border-left-width: 3px;
+      }
+      .match-card > div:nth-child(2) {
+        grid-column: 2;
+        min-width: 0;
+      }
+      .time-box,
+      .match-card.started .time-box {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        min-width: 0;
+        padding: 0 7px 0 0;
+        border-right: 1px solid rgba(212, 175, 55, 0.18);
+        border-bottom: 0;
       }
       .match-card.started .time-box {
-        border-right: none;
-        border-bottom-color: rgba(148, 163, 184, 0.18);
+        border-right-color: rgba(148, 163, 184, 0.2);
       }
-      .time-box {
-        border-right: none;
-        border-bottom: 1px solid rgba(212, 175, 55, 0.15);
-        padding-right: 0;
-        padding-bottom: 6px;
-        display: flex;
-        justify-content: space-between;
-        align-items: baseline;
+      .time-date {
+        font-size: 9px;
+        letter-spacing: 0.03em;
+        line-height: 1.1;
+      }
+      .time-main {
+        font-size: 17px;
+        letter-spacing: 0;
+        line-height: 1.05;
+      }
+      .time-sub {
+        margin-top: 2px;
+        font-size: 8px;
+        letter-spacing: 0.02em;
+      }
+      .league-row {
+        gap: 4px;
+        margin-bottom: 2px;
+        min-width: 0;
+      }
+      .sport-pill {
+        flex: 0 0 auto;
+        padding: 1px 6px;
+        font-size: 9px;
+        letter-spacing: 0.03em;
+      }
+      .league-name {
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: 10px;
+      }
+      .badge-live,
+      .badge-soon,
+      .badge-started,
+      .badge-replay,
+      .badge-upcoming {
+        flex: 0 0 auto;
+        font-size: 9px;
+        padding: 1px 6px;
+        letter-spacing: 0.03em;
       }
       .teams {
-        font-size: 24px;
+        display: -webkit-box;
+        overflow: hidden;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        font-size: 17px;
+        line-height: 1.12;
+        letter-spacing: -0.02em;
+        overflow-wrap: anywhere;
       }
       .broadcast-box {
+        grid-column: 2;
         align-items: flex-start;
         text-align: left;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 4px;
+        min-width: 0;
+      }
+      .channel-label {
+        max-width: 100%;
+        padding: 3px 7px;
+        border-radius: 6px;
+        font-size: 9px;
+        line-height: 1.2;
+        letter-spacing: 0.02em;
+        white-space: normal;
+      }
+      .channel-label small {
+        font-size: 8px;
       }
     }
+
   </style>
 </head>
 <body>
