@@ -424,6 +424,107 @@
       flex-wrap: wrap;
     }
 
+    .menu-gallery-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      background: rgba(0, 0, 0, 0.9);
+      backdrop-filter: blur(7px);
+    }
+
+    .menu-gallery-modal.open { display: flex; }
+
+    .menu-gallery-card {
+      width: min(1280px, 100%);
+      max-height: 94vh;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(180deg, #19140c 0%, #0b0907 100%);
+      border: 1px solid var(--gold-primary);
+      border-radius: 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.9);
+      overflow: hidden;
+    }
+
+    .menu-gallery-header {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .menu-gallery-title {
+      color: var(--gold-light);
+      font-family: 'Cinzel', serif;
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .menu-gallery-close {
+      border: 1px solid var(--gold-primary);
+      border-radius: 999px;
+      padding: 7px 16px;
+      color: #120d04;
+      background: linear-gradient(180deg, #f3ce63 0%, #be8b24 100%);
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .menu-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      overflow: auto;
+      padding: 14px;
+    }
+
+    .menu-gallery-item {
+      min-width: 0;
+      padding: 8px;
+      color: var(--gold-light);
+      background: #100e0b;
+      border: 1px solid var(--border-gold);
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    .menu-gallery-item img {
+      display: block;
+      width: 100%;
+      height: 280px;
+      object-fit: contain;
+      background: #070605;
+      border-radius: 7px;
+    }
+
+    .menu-gallery-item span {
+      display: block;
+      padding: 8px 2px 2px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      text-align: center;
+      letter-spacing: 0.04em;
+    }
+
+    .menu-gallery-item.expanded {
+      grid-column: 1 / -1;
+      cursor: zoom-out;
+    }
+
+    .menu-gallery-item.expanded img {
+      height: min(68vh, 900px);
+    }
+
+    .menu-open-btn { white-space: nowrap; }
+
     .control-btn {
       background: #14110c;
       color: var(--gold-light);
@@ -909,6 +1010,9 @@
               >
                 &#128205; GOOGLE MAPS
               </a>
+              <button type="button" class="control-btn menu-open-btn" id="menuOpenBtn" title="Open food and drink menu">
+                &#127860; MENU
+              </button>
             </div>
           </div>
 
@@ -974,6 +1078,16 @@
     </div>
   </div>
 
+  <div class="menu-gallery-modal" id="menuGalleryModal" role="dialog" aria-modal="true" aria-labelledby="menuGalleryTitle">
+    <section class="menu-gallery-card">
+      <div class="menu-gallery-header">
+        <h2 class="menu-gallery-title" id="menuGalleryTitle">KING SPORTS BAR MENU</h2>
+        <button type="button" class="menu-gallery-close" id="menuGalleryClose">CLOSE</button>
+      </div>
+      <div class="menu-gallery-grid" id="menuGalleryGrid"></div>
+    </section>
+  </div>
+
   <!-- 매일 수정하는 데이터 파일을 항상 최신 버전으로 로드 -->
   <script>
     document.write('<script src="schedule-data.js?v=' + Date.now() + '"><\/script>');
@@ -1011,6 +1125,63 @@
       const qrToggleBtn = document.getElementById("qrToggleBtn");
       const qrModal = document.getElementById("qrModal");
       const qrCloseBtn = document.getElementById("qrCloseBtn");
+      const menuOpenBtn = document.getElementById("menuOpenBtn");
+      const menuGalleryModal = document.getElementById("menuGalleryModal");
+      const menuGalleryGrid = document.getElementById("menuGalleryGrid");
+      const menuGalleryClose = document.getElementById("menuGalleryClose");
+      const menuImages = [
+        ["Cocktails", "cocktails.jpg"],
+        ["Beer", "beer.jpg"],
+        ["Fruit Smoothies", "smoothies.jpg"],
+        ["Soft Drinks", "soft-drinks.jpg"],
+        ["Draft Beer", "draft-beer.jpg"],
+        ["Coolers", "coolers.jpg"],
+        ["Wine", "wine.jpg"],
+        ["Mixers", "mixers.jpg"],
+        ["Snacks", "snacks.jpg"],
+        ["Soup", "soups.jpg"],
+        ["Food Menu", "food.jpg"],
+        ["Premium Beef", "premium-beef.jpg"],
+        ["Cube Steak", "cube-steak.jpg"],
+        ["Spaghetti, Salads & Breakfast", "spaghetti-salad-breakfast.jpg"],
+        ["Mixer Drinks", "mixer-drinks.jpg"],
+        ["Whisky", "whisky.jpg"]
+      ];
+
+      menuGalleryGrid.innerHTML = menuImages.map(([label, file]) =>
+        `<button type="button" class="menu-gallery-item" aria-label="View ${label} menu">
+          <img src="menu/${file}" alt="${label} menu" loading="lazy">
+          <span>${label}</span>
+        </button>`
+      ).join("");
+
+      function openMenuGallery() {
+        menuGalleryModal.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeMenuGallery() {
+        menuGalleryModal.classList.remove("open");
+        document.body.style.overflow = "";
+        menuGalleryGrid.querySelectorAll(".expanded").forEach(item => item.classList.remove("expanded"));
+        menuOpenBtn.focus();
+      }
+
+      menuOpenBtn.addEventListener("click", openMenuGallery);
+      menuGalleryClose.addEventListener("click", closeMenuGallery);
+      menuGalleryModal.addEventListener("click", event => {
+        if (event.target === menuGalleryModal) closeMenuGallery();
+      });
+      menuGalleryGrid.addEventListener("click", event => {
+        const item = event.target.closest(".menu-gallery-item");
+        if (!item) return;
+        const wasExpanded = item.classList.contains("expanded");
+        menuGalleryGrid.querySelectorAll(".expanded").forEach(expanded => expanded.classList.remove("expanded"));
+        if (!wasExpanded) item.classList.add("expanded");
+      });
+      document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && menuGalleryModal.classList.contains("open")) closeMenuGallery();
+      });
 
       const siteUrl = (SCHEDULE_CONFIG.siteUrl || "https://kingsportsbar.com").trim();
       const displayDomain = siteUrl.replace(/^https?:\/\//i, "").replace(/\/+$/, "");
