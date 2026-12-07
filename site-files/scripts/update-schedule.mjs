@@ -102,7 +102,7 @@ for (const event of await allUpcomingEvents()) {
   if (event?.id) uniqueEvents.set(event.id, event);
 }
 
-const eventRows = await mapLimit([...uniqueEvents.values()], 8, async (event) => {
+const eventRows = await mapLimit([...uniqueEvents.values()], 4, async (event) => {
   const eventDetail = await apiGet(`/events/${encodeURIComponent(event.id)}/broadcasts`);
   const startIso = event.start;
   if (!startIso) return null;
@@ -128,7 +128,7 @@ const eventRows = await mapLimit([...uniqueEvents.values()], 8, async (event) =>
 const rows = eventRows.filter(Boolean);
 const channelIds = [...new Set(rows.flatMap(row => row.broadcasts.map(item => item.channel)).filter(Boolean))];
 const channelDetails = new Map();
-await mapLimit(channelIds, 8, async (id) => {
+await mapLimit(channelIds, 4, async (id) => {
   const response = await apiGet(`/channels/${encodeURIComponent(id)}`);
   const channel = response.data || {};
   channelDetails.set(id, channel);
