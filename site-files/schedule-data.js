@@ -5,62 +5,11 @@ const SCHEDULE_CONFIG = {
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
-  "generatedAt": "2026-12-07T01:52:35.700Z",
+  "generatedAt": "2026-12-07T08:20:39.436Z",
   "source": "TV Guide API · Worldwide live broadcasts"
 };
 
 const SCHEDULE_DATA = [
-  {
-    "id": "nba_0022601209",
-    "date": "2026-12-07",
-    "time": "07:00",
-    "sport": "NBA",
-    "league": "NBA Regular Season",
-    "match": "Minnesota Timberwolves vs LA Clippers",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "NBA League Pass",
-        "country": "TH",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "nba_0022601210",
-    "date": "2026-12-07",
-    "time": "07:00",
-    "sport": "NBA",
-    "league": "NBA Regular Season",
-    "match": "Oklahoma City Thunder vs Los Angeles Lakers",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "NBA League Pass",
-        "country": "TH",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "nba_0022601211",
-    "date": "2026-12-07",
-    "time": "09:00",
-    "sport": "NBA",
-    "league": "NBA Regular Season",
-    "match": "Denver Nuggets vs Sacramento Kings",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "NBA League Pass",
-        "country": "TH",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
   {
     "id": "ev_p6z34kfh",
     "date": "2026-12-07",
