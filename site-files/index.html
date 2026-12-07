@@ -1068,9 +1068,9 @@
               >
                 &#128205; GOOGLE MAPS
               </button>
-              <button type="button" class="control-btn menu-open-btn" id="menuOpenBtn" title="Open food and drink menu">
+              <a class="control-btn menu-open-btn" id="menuOpenBtn" href="/menu" title="Open tablet menu">
                 &#127860; MENU
-              </button>
+              </a>
             </div>
           </div>
 
@@ -1272,7 +1272,6 @@
         menuOpenBtn.focus();
       }
 
-      menuOpenBtn.addEventListener("click", openMenuGallery);
       menuGalleryClose.addEventListener("click", closeMenuGallery);
       menuGalleryModal.addEventListener("click", event => {
         if (event.target === menuGalleryModal) closeMenuGallery();
