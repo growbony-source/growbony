@@ -75,15 +75,16 @@
       {title:"Beer",file:"beer.jpg",category:"Beer & Wine"},
       {title:"Fruit Smoothies",file:"smoothies.jpg",category:"Drinks"},
       {title:"Soft Drinks",file:"soft-drinks.jpg",category:"Drinks"},
+      {title:"Coffee",file:"coffee.jpg",category:"Drinks"},
       {title:"Draft Beer",file:"draft-beer.jpg",category:"Beer & Wine"},
       {title:"Coolers",file:"coolers.jpg",category:"Drinks"},
       {title:"Wine",file:"wine.jpg",category:"Beer & Wine"},
       {title:"Mixers",file:"mixers.jpg",category:"Drinks"},
       {title:"Snacks",file:"snacks.jpg",category:"Food"},
       {title:"Soup",file:"soups.jpg",category:"Food"},
-      {title:"Food Menu",file:"food.jpg",category:"Food"},
-      {title:"Premium Beef",file:"premium-beef.jpg",category:"Food"},
-      {title:"Cube Steak",file:"cube-steak.jpg",category:"Food"},
+      {title:"Food Menu",file:"food.jpg",category:"Steak"},
+      {title:"Premium Beef",file:"premium-beef.jpg",category:"Steak"},
+      {title:"Cube Steak",file:"cube-steak.jpg",category:"Steak"},
       {title:"Spaghetti, Salads & Breakfast",file:"spaghetti-salad-breakfast.jpg",category:"Food"},
       {title:"Whisky",file:"whisky.jpg",category:"Beer & Wine"},
       {title:"Thai Set Menu",file:"thai-set-menu.jpg",category:"Thai Food"},
@@ -91,7 +92,7 @@
       {title:"Thai Food Menu",file:"thai-food-menu.jpg",category:"Thai Food"},
       {title:"Tequila Rose",file:"tequila-rose.jpg",category:"Beer & Wine"}
     ];
-    const categoryList=["All","Food","Thai Food","Drinks","Beer & Wine"];
+    const categoryList=["All","Steak","Food","Thai Food","Drinks","Beer & Wine"];
     const categories=document.getElementById("categories");
     const grid=document.getElementById("menuGrid");
     const viewer=document.getElementById("viewer");
@@ -107,8 +108,13 @@
     }
 
     function visibleMenus(){
+      const categoryOrder=category=>{
+        const index=categoryList.indexOf(category);
+        return index<1?categoryList.length:index;
+      };
       return menus.map((menu,index)=>({menu,index}))
-        .filter(entry=>selectedCategory==="All"||entry.menu.category===selectedCategory);
+        .filter(entry=>selectedCategory==="All"||entry.menu.category===selectedCategory)
+        .sort((a,b)=>categoryOrder(a.menu.category)-categoryOrder(b.menu.category)||a.index-b.index);
     }
 
     function renderMenus(){
