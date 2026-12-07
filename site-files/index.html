@@ -1690,12 +1690,19 @@
         renderMatches(true);
       }
 
-      async function toggleSamsungTVFullscreen() {
+      function toggleSamsungTVFullscreen() {
         const rootEl = document.documentElement;
+        let result = null;
+        const handleFailure = function() {
+          const fallbackActive = document.body.classList.toggle("tv-fullscreen");
+          fullscreenBtn.innerHTML = fallbackActive ? "&#10005; EXIT FULLSCREEN" : "&#9974; FULLSCREEN";
+          fullscreenBtn.classList.toggle("is-fullscreen", fallbackActive);
+          renderMatches(true);
+        };
         try {
           if (!isDocumentFullscreen()) {
             if (rootEl.requestFullscreen) {
-              await rootEl.requestFullscreen({ navigationUI: "hide" });
+              result = rootEl.requestFullscreen({ navigationUI: "hide" });
             } else if (rootEl.webkitRequestFullscreen) {
               rootEl.webkitRequestFullscreen();
             } else if (rootEl.msRequestFullscreen) {
@@ -1703,18 +1710,16 @@
             }
           } else {
             if (document.exitFullscreen) {
-              await document.exitFullscreen();
+              result = document.exitFullscreen();
             } else if (document.webkitExitFullscreen) {
               document.webkitExitFullscreen();
             } else if (document.msExitFullscreen) {
               document.msExitFullscreen();
             }
           }
+          if (result && typeof result.catch === "function") result.catch(handleFailure);
         } catch (err) {
-          const fallbackActive = document.body.classList.toggle("tv-fullscreen");
-          fullscreenBtn.innerHTML = fallbackActive ? "&#10005; EXIT FULLSCREEN" : "&#9974; FULLSCREEN";
-          fullscreenBtn.classList.toggle("is-fullscreen", fallbackActive);
-          renderMatches(true);
+          handleFailure();
         }
       }
 
@@ -1723,31 +1728,17 @@
       document.addEventListener("webkitfullscreenchange", syncFullscreenUI);
 
       function getPattayaParts(dateObj = new Date()) {
-        const parts = new Intl.DateTimeFormat("en-CA", {
-          timeZone: "Asia/Bangkok",
-          year: "numeric",
-          month: "2-digit",
-          day: "2-digit",
-          hour: "2-digit",
-          minute: "2-digit",
-          second: "2-digit",
-          hour12: false
-        }).formatToParts(dateObj);
-
-        const map = {};
-        parts.forEach(p => {
-          if (p.type !== "literal") map[p.type] = p.value;
-        });
-
-        const year = Number(map.year);
-        const month = Number(map.month);
-        const day = Number(map.day);
-        const hour = Number(map.hour === "24" ? "0" : map.hour);
-        const minute = Number(map.minute);
-        const second = Number(map.second);
+        const ictDate = new Date(dateObj.getTime() + 7 * 60 * 60 * 1000);
+        const year = ictDate.getUTCFullYear();
+        const month = ictDate.getUTCMonth() + 1;
+        const day = ictDate.getUTCDate();
+        const hour = ictDate.getUTCHours();
+        const minute = ictDate.getUTCMinutes();
+        const second = ictDate.getUTCSeconds();
+        const pad2 = value => value < 10 ? "0" + value : String(value);
 
         return {
-          formatted: `${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")}:${String(second).padStart(2, "0")}`,
+          formatted: `${pad2(hour)}:${pad2(minute)}:${pad2(second)}`,
           secondsSinceMidnight: hour * 3600 + minute * 60 + second,
           ictEpochMs: Date.UTC(year, month - 1, day, hour, minute, second) - 7 * 3600 * 1000
         };
@@ -1909,7 +1900,7 @@
       }
 
       function escapeHtml(value) {
-        return String(value ?? "").replace(/[&<>\"']/g, (char) => ({
+        return String(value == null ? "" : value).replace(/[&<>\"']/g, (char) => ({
           "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;"
         })[char]);
       }
