@@ -95,6 +95,22 @@ async function allUpcomingEvents() {
   return events;
 }
 
+async function allFootballEvents() {
+  const events = [];
+  // Events are grouped by UTC date. Start one day earlier so matches after
+  // midnight UTC that fall on today's Pattaya calendar date are included.
+  for (let offset = -1; offset < daysToPublish; offset++) {
+    const date = dateAtOffset(offset);
+    let cursor;
+    do {
+      const page = await apiGet("/events", { sport: "football", date, cursor });
+      events.push(...(Array.isArray(page.data) ? page.data : []));
+      cursor = page.meta?.next || undefined;
+    } while (cursor);
+  }
+  return events;
+}
+
 async function allLiveEvents() {
   const events = [];
   let cursor;
@@ -131,7 +147,7 @@ function displaySport(event) {
 const today = dateAtOffset(0);
 const finalDate = dateAtOffset(daysToPublish - 1);
 const uniqueEvents = new Map();
-for (const event of [...await allLiveEvents(), ...await allUpcomingEvents()]) {
+for (const event of [...await allLiveEvents(), ...await allUpcomingEvents(), ...await allFootballEvents()]) {
   if (event?.id) uniqueEvents.set(event.id, event);
 }
 
