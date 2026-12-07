@@ -5,28 +5,11 @@ const SCHEDULE_CONFIG = {
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
-  "generatedAt": "2026-12-07T01:36:55.357Z",
+  "generatedAt": "2026-12-07T01:52:35.700Z",
   "source": "TV Guide API · Worldwide live broadcasts"
 };
 
 const SCHEDULE_DATA = [
-  {
-    "id": "nba_0022601208",
-    "date": "2026-12-07",
-    "time": "06:00",
-    "sport": "NBA",
-    "league": "NBA Regular Season",
-    "match": "New York Knicks vs Washington Wizards",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "NBA League Pass",
-        "country": "TH",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
   {
     "id": "nba_0022601209",
     "date": "2026-12-07",
