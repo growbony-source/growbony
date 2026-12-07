@@ -1311,12 +1311,13 @@
           : (item.channel ? [{ channel: item.channel }] : []);
         const channelHTML = broadcasts.map((broadcast) => {
           const channel = escapeHtml(broadcast.channel || "Broadcast");
+          const country = broadcast.country ? `<small>${escapeHtml(broadcast.country.toUpperCase())} · </small>` : "";
           const app = broadcast.app ? ` · ${escapeHtml(broadcast.app)}` : "";
           const kind = broadcast.kind === "live" ? "LIVE" : broadcast.kind;
           const liveLabel = kind ? ` <small>${escapeHtml(String(kind).toUpperCase())}</small>` : "";
           const link = broadcast.url && /^https:\/\//i.test(broadcast.url)
-            ? `<a href="${escapeHtml(broadcast.url)}" target="_blank" rel="noopener noreferrer">${channel}${app}</a>`
-            : `${channel}${app}`;
+            ? `<a href="${escapeHtml(broadcast.url)}" target="_blank" rel="noopener noreferrer">${country}${channel}${app}</a>`
+            : `${country}${channel}${app}`;
           return `<span class="channel-label">&#128225; ${link}${liveLabel}</span>`;
         }).join("");
 
