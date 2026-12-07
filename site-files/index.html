@@ -991,7 +991,8 @@
       const HIDE_AFTER_MS = HIDE_AFTER_HOURS * 60 * 60 * 1000;
       const STARTING_SOON_WINDOW_MS = 10 * 60 * 1000;
 
-      const SPORTS = ["ALL", ...new Set(SCHEDULE_DATA.map(item => item.sport))];
+      const FEATURED_SPORTS = ["UFC", "F1", "NBA"];
+      const SPORTS = ["ALL", ...new Set([...FEATURED_SPORTS, ...SCHEDULE_DATA.map(item => item.sport)])];
       let selectedSport = "ALL";
 
       let autoScrollEnabled = true;
