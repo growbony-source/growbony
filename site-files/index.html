@@ -267,6 +267,64 @@
       line-height: 1;
     }
 
+    .map-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 11000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(0, 0, 0, 0.88);
+      backdrop-filter: blur(6px);
+    }
+
+    .map-modal.open { display: flex; }
+
+    .map-modal-card {
+      width: min(1100px, 100%);
+      height: min(820px, 92vh);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      background: #100e0b;
+      border: 1px solid var(--gold-primary);
+      border-radius: 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
+    }
+
+    .map-modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      color: var(--gold-light);
+      font-family: 'Cinzel', serif;
+      font-weight: 800;
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .map-modal-close {
+      background: linear-gradient(180deg, #f3ce63 0%, #be8b24 100%);
+      color: #120d04;
+      border: 1px solid var(--gold-light);
+      padding: 7px 18px;
+      border-radius: 999px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .map-modal-frame {
+      display: block;
+      flex: 1;
+      width: 100%;
+      min-height: 0;
+      border: 0;
+      background: #171717;
+    }
+
     .qr-modal {
       position: fixed;
       inset: 0;
@@ -1000,16 +1058,16 @@
                 <span class="clock-dot"></span>
                 <span id="liveClock">PATTAYA (ICT, UTC+7)</span>
               </div>
-              <a
+              <button
+                type="button"
                 id="heroLocationLink"
                 class="location-btn"
-                href="https://maps.app.goo.gl/BbZW4JZdYkgLx1k67"
-                target="_blank"
-                rel="noopener noreferrer"
-                title="Open King Sports Bar on Google Maps"
+                aria-haspopup="dialog"
+                aria-controls="mapModal"
+                title="Show King Sports Bar on the map"
               >
                 &#128205; GOOGLE MAPS
-              </a>
+              </button>
               <button type="button" class="control-btn menu-open-btn" id="menuOpenBtn" title="Open food and drink menu">
                 &#127860; MENU
               </button>
@@ -1032,16 +1090,16 @@
         <span>Filter by Sport</span>
         <div class="filter-controls-right">
           <span id="matchCount"></span>
-          <a
+          <button
+            type="button"
             id="barLocationLink"
             class="control-btn location-pill"
-            href="https://maps.app.goo.gl/BbZW4JZdYkgLx1k67"
-            target="_blank"
-            rel="noopener noreferrer"
-            title="Open Location on Google Maps"
+            aria-haspopup="dialog"
+            aria-controls="mapModal"
+            title="Show Location on the map"
           >
             &#128205; LOCATION
-          </a>
+          </button>
           <button type="button" class="control-btn" id="qrToggleBtn" title="Show QR Code">
             &#9641; QR CODE
           </button>
@@ -1076,6 +1134,23 @@
       <div class="qr-modal-url" id="qrModalUrl">kingsportsbar.com</div>
       <button type="button" class="qr-close-btn" id="qrCloseBtn">CLOSE</button>
     </div>
+  </div>
+
+  <div class="map-modal" id="mapModal" role="dialog" aria-modal="true" aria-labelledby="mapModalTitle">
+    <section class="map-modal-card">
+      <div class="map-modal-header">
+        <span id="mapModalTitle">KING SPORTS BAR LOCATION</span>
+        <button type="button" class="map-modal-close" id="mapModalClose">CLOSE</button>
+      </div>
+      <iframe
+        class="map-modal-frame"
+        id="locationMapFrame"
+        title="King Sports Bar location on Google Maps"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen
+      ></iframe>
+    </section>
   </div>
 
   <div class="menu-gallery-modal" id="menuGalleryModal" role="dialog" aria-modal="true" aria-labelledby="menuGalleryTitle">
@@ -1125,6 +1200,37 @@
       const qrToggleBtn = document.getElementById("qrToggleBtn");
       const qrModal = document.getElementById("qrModal");
       const qrCloseBtn = document.getElementById("qrCloseBtn");
+      const mapModal = document.getElementById("mapModal");
+      const locationMapFrame = document.getElementById("locationMapFrame");
+      const mapModalClose = document.getElementById("mapModalClose");
+      const mapOpenButtons = [
+        document.getElementById("heroLocationLink"),
+        document.getElementById("barLocationLink")
+      ];
+
+      function openMapModal() {
+        locationMapFrame.src = mapEmbedUrl;
+        mapModal.classList.add("open");
+        document.body.style.overflow = "hidden";
+        mapModalClose.focus();
+      }
+
+      function closeMapModal() {
+        mapModal.classList.remove("open");
+        locationMapFrame.src = "";
+        document.body.style.overflow = "";
+        mapOpenButtons[0].focus();
+      }
+
+      mapOpenButtons.forEach(button => button.addEventListener("click", openMapModal));
+      mapModalClose.addEventListener("click", closeMapModal);
+      mapModal.addEventListener("click", event => {
+        if (event.target === mapModal) closeMapModal();
+      });
+      document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && mapModal.classList.contains("open")) closeMapModal();
+      });
+
       const menuOpenBtn = document.getElementById("menuOpenBtn");
       const menuGalleryModal = document.getElementById("menuGalleryModal");
       const menuGalleryGrid = document.getElementById("menuGalleryGrid");
@@ -1186,14 +1292,11 @@
       const siteUrl = (SCHEDULE_CONFIG.siteUrl || "https://kingsportsbar.com").trim();
       const displayDomain = siteUrl.replace(/^https?:\/\//i, "").replace(/\/+$/, "");
       const qrSrc = (SCHEDULE_CONFIG.qrImagePath || "qr-code.jpg?v=2").trim();
-      const locationUrl = (SCHEDULE_CONFIG.locationUrl || "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67").trim();
+      const mapEmbedUrl = "https://www.google.com/maps?q=12.9011685%2C100.869653&z=16&output=embed";
 
       document.getElementById("scheduleDate").textContent = SCHEDULE_CONFIG.dateText || "";
       document.getElementById("footerDomain").textContent = displayDomain;
       document.getElementById("qrModalUrl").textContent = displayDomain;
-
-      document.getElementById("heroLocationLink").href = locationUrl;
-      document.getElementById("barLocationLink").href = locationUrl;
 
       const heroQrImg = document.getElementById("heroQrImg");
       const modalQrImg = document.getElementById("modalQrImg");
