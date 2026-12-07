@@ -69,11 +69,17 @@ async function apiGet(endpoint, query = {}) {
   return body;
 }
 
-async function allEventsForDate(date) {
+async function allUpcomingEvents() {
   const events = [];
   let cursor;
   do {
-    const page = await apiGet("/events", { country, date, cursor });
+    // The country filter is the venue's viewing market, not the event's
+    // home country. This includes worldwide fixtures aired live in Thailand.
+    const page = await apiGet("/events/upcoming", {
+      country,
+      hours: Math.min(168, daysToPublish * 24),
+      cursor
+    });
     events.push(...(Array.isArray(page.data) ? page.data : []));
     cursor = page.meta?.next || undefined;
   } while (cursor);
@@ -92,16 +98,13 @@ async function mapLimit(values, limit, fn) {
   return output;
 }
 
-// Event dates are queried across a UTC buffer, then filtered by Pattaya local date.
-// That keeps fixtures around midnight in the correct local-day window.
+// Pull every upcoming sports fixture with a Thai broadcast listing. The events
+// themselves can be from any country; the country filter selects where they air.
 const today = dateAtOffset(0);
 const finalDate = dateAtOffset(daysToPublish - 1);
-const eventDates = new Set(Array.from({ length: daysToPublish + 2 }, (_, i) => dateAtOffset(i - 1)));
 const uniqueEvents = new Map();
-for (const date of eventDates) {
-  for (const event of await allEventsForDate(date)) {
-    if (event?.id) uniqueEvents.set(event.id, event);
-  }
+for (const event of await allUpcomingEvents()) {
+  if (event?.id) uniqueEvents.set(event.id, event);
 }
 
 const eventRows = await mapLimit([...uniqueEvents.values()], 8, async (event) => {
@@ -114,6 +117,7 @@ const eventRows = await mapLimit([...uniqueEvents.values()], 8, async (event) =>
 
   const broadcasts = (Array.isArray(eventDetail.data) ? eventDetail.data : [])
     .filter(item => item.country === country && item.kind === "live")
+    .filter(item => typeof item.channel === "string" && item.channel.length > 0)
     .filter(item => !allowedChannelIds.size || allowedChannelIds.has(item.channel));
   if (!broadcasts.length) return null;
 
@@ -177,6 +181,6 @@ const scheduleConfig = {
   source: "TV Guide API · Thailand live broadcasts"
 };
 
-const output = `// Generated automatically from Thailand live-broadcast listings. Do not edit by hand.\nconst SCHEDULE_CONFIG = ${JSON.stringify(scheduleConfig, null, 2)};\n\nconst SCHEDULE_DATA = ${JSON.stringify(schedule, null, 2)};\n`;
+const output = `// Generated automatically from worldwide fixtures with Thailand live-broadcast listings. Do not edit by hand.\nconst SCHEDULE_CONFIG = ${JSON.stringify(scheduleConfig, null, 2)};\n\nconst SCHEDULE_DATA = ${JSON.stringify(schedule, null, 2)};\n`;
 await fs.writeFile(path.join(siteDir, "schedule-data.js"), output, "utf8");
 console.log(`Wrote ${schedule.length} live-broadcast events for ${today} through ${finalDate}.`);
