@@ -95,6 +95,17 @@ async function allUpcomingEvents() {
   return events;
 }
 
+async function allLiveEvents() {
+  const events = [];
+  let cursor;
+  do {
+    const page = await apiGet("/events/live", { cursor });
+    events.push(...(Array.isArray(page.data) ? page.data : []));
+    cursor = page.meta?.next || undefined;
+  } while (cursor);
+  return events;
+}
+
 async function mapLimit(values, limit, fn) {
   const output = new Array(values.length);
   let next = 0;
@@ -116,11 +127,11 @@ function displaySport(event) {
   return String(event.sport || "SPORT").toUpperCase();
 }
 
-// Pull upcoming fixtures and their live broadcasts from every country.
+// Pull both already-live fixtures and upcoming fixtures with broadcasts worldwide.
 const today = dateAtOffset(0);
 const finalDate = dateAtOffset(daysToPublish - 1);
 const uniqueEvents = new Map();
-for (const event of await allUpcomingEvents()) {
+for (const event of [...await allLiveEvents(), ...await allUpcomingEvents()]) {
   if (event?.id) uniqueEvents.set(event.id, event);
 }
 
