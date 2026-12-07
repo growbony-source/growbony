@@ -5,11 +5,79 @@ const SCHEDULE_CONFIG = {
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
-  "generatedAt": "2026-12-07T01:27:28.386Z",
+  "generatedAt": "2026-12-07T01:33:36.718Z",
   "source": "TV Guide API · Worldwide live broadcasts"
 };
 
 const SCHEDULE_DATA = [
+  {
+    "id": "nba_0022601208",
+    "date": "2026-12-07",
+    "time": "06:00",
+    "sport": "NBA",
+    "league": "NBA Regular Season",
+    "match": "New York Knicks vs Washington Wizards",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "NBA League Pass",
+        "country": "TH",
+        "app": "NBA League Pass",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "nba_0022601209",
+    "date": "2026-12-07",
+    "time": "07:00",
+    "sport": "NBA",
+    "league": "NBA Regular Season",
+    "match": "Minnesota Timberwolves vs LA Clippers",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "NBA League Pass",
+        "country": "TH",
+        "app": "NBA League Pass",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "nba_0022601210",
+    "date": "2026-12-07",
+    "time": "07:00",
+    "sport": "NBA",
+    "league": "NBA Regular Season",
+    "match": "Oklahoma City Thunder vs Los Angeles Lakers",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "NBA League Pass",
+        "country": "TH",
+        "app": "NBA League Pass",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "nba_0022601211",
+    "date": "2026-12-07",
+    "time": "09:00",
+    "sport": "NBA",
+    "league": "NBA Regular Season",
+    "match": "Denver Nuggets vs Sacramento Kings",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "NBA League Pass",
+        "country": "TH",
+        "app": "NBA League Pass",
+        "kind": "live"
+      }
+    ]
+  },
   {
     "id": "ev_p6z34kfh",
     "date": "2026-12-07",
@@ -1791,6 +1859,74 @@ const SCHEDULE_DATA = [
         "channel": "beIN Sports 4",
         "country": "YE",
         "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "nba_0022601212",
+    "date": "2026-12-08",
+    "time": "07:00",
+    "sport": "NBA",
+    "league": "NBA Regular Season",
+    "match": "Indiana Pacers vs Miami Heat",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "NBA League Pass",
+        "country": "TH",
+        "app": "NBA League Pass",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "nba_0022601213",
+    "date": "2026-12-08",
+    "time": "07:30",
+    "sport": "NBA",
+    "league": "NBA Regular Season",
+    "match": "Toronto Raptors vs Charlotte Hornets",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "NBA League Pass",
+        "country": "TH",
+        "app": "NBA League Pass",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "nba_0022601214",
+    "date": "2026-12-08",
+    "time": "08:00",
+    "sport": "NBA",
+    "league": "NBA Regular Season",
+    "match": "Chicago Bulls vs Brooklyn Nets",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "NBA League Pass",
+        "country": "TH",
+        "app": "NBA League Pass",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "nba_0022601215",
+    "date": "2026-12-08",
+    "time": "08:00",
+    "sport": "NBA",
+    "league": "NBA Regular Season",
+    "match": "New Orleans Pelicans vs Golden State Warriors",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "NBA League Pass",
+        "country": "TH",
+        "app": "NBA League Pass",
         "kind": "live"
       }
     ]
