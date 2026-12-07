@@ -201,6 +201,7 @@ function subscribedService(event, broadcast, channelName) {
   if (broadcast.country === "TH") {
     if (/true\s*(?:visions?|sports?|sport|id)?|truevisions|trueid/.test(channel)) return "True";
     if (/\bais\b|ais\s*(?:play|sports?|sport)/.test(channel)) return "AIS";
+    if (/mono\s*max|monomax/.test(channel)) return "Mono Max";
   }
   if (/\bbein\b|be\s*in\s*sports?/.test(channel)) return "beIN SPORTS";
   if (displaySport(event) === "UFC" && /ufc.{0,20}(?:fight\s*)?pass|(?:fight\s*)?pass.{0,20}ufc/.test(channel)) return "UFC Fight Pass";
@@ -272,7 +273,9 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
     const channelName = details.name || broadcast.channel;
     const service = subscribedService(event, broadcast, channelName);
     if (!service || service === "NBA League Pass") return null;
-    const mappedApps = appsByChannel[broadcast.channel] ?? appsByChannel[channelName] ?? [];
+    const mappedApps = /mono\s*max|monomax/i.test(channelName)
+      ? []
+      : appsByChannel[broadcast.channel] ?? appsByChannel[channelName] ?? [];
     return {
       channel: channelName,
       country: broadcast.country,
