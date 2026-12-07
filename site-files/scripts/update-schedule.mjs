@@ -279,7 +279,7 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
     };
   }).filter(Boolean);
   if (sport === "NBA" && broadcasts.some(broadcast => broadcast.kind === "live")) {
-    eventChannels.unshift({ channel: "NBA League Pass", country: "TH", app: "NBA League Pass", kind: "live" });
+    eventChannels.unshift({ channel: "NBA League Pass", country: "TH", app: "", kind: "live" });
   }
   if (!eventChannels.length) return [];
   const league = event.league?.name || event.competition?.name || "Live Sport";
