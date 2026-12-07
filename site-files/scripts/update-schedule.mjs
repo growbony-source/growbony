@@ -16,6 +16,8 @@ const timeZone = config.timeZone || "Asia/Bangkok";
 const daysToPublish = Math.max(1, Number(config.daysToPublish) || 7);
 const allowedChannelIds = new Set(config.allowedChannelIds || []);
 const appsByChannel = config.appsByChannel || {};
+let nextApiRequestAt = 0;
+let apiRequestQueue = Promise.resolve();
 
 function localDateParts(date) {
   const parts = new Intl.DateTimeFormat("en-CA", {
@@ -47,6 +49,17 @@ function localStart(iso) {
 }
 
 async function apiGet(endpoint, query = {}) {
+  // Live plan permits 120 calls per minute. Space starts slightly over
+  // half a second apart so importing global event broadcasts stays in bounds.
+  let release;
+  const previousRequest = apiRequestQueue;
+  apiRequestQueue = new Promise(resolve => { release = resolve; });
+  await previousRequest;
+  const delay = Math.max(0, nextApiRequestAt - Date.now());
+  if (delay) await new Promise(resolve => setTimeout(resolve, delay));
+  nextApiRequestAt = Date.now() + 550;
+  release();
+
   const url = new URL(`${apiBase}${endpoint}`);
   for (const [key, value] of Object.entries(query)) {
     if (value !== undefined && value !== null && value !== "") url.searchParams.set(key, String(value));
