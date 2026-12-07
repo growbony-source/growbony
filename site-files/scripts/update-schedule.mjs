@@ -114,7 +114,7 @@ async function allFootballEvents() {
     const date = dateAtOffset(offset);
     let cursor;
     do {
-      const page = await apiGet("/events", { sport: "football", country: "TH", date, cursor });
+      const page = await apiGet("/events", { sport: "football", date, cursor });
       events.push(...(Array.isArray(page.data) ? page.data : []));
       cursor = page.meta?.next || undefined;
     } while (cursor);
@@ -141,23 +141,23 @@ function displaySport(event) {
   if (/\b(nfl|american football)\b/i.test(`${sport} ${eventText}`)) return "AMERICAN FOOTBALL";
   if (/\b(ufc|mma|mixed martial arts)\b/i.test(eventText)) return "UFC";
   if (/\b(f1|formula[ -]?(?:1|one))\b/i.test(eventText)) return "F1";
-  if (/\b(nba|basketball)\b/i.test(`${sport} ${eventText}`)) return "NBA";
+  if (/\bnba\b/i.test(`${sport} ${eventText}`)) return "NBA";
   if (sport === "football" || sport === "soccer" || /\b(soccer|football|premier league|laliga|la liga|bundesliga|serie a|ligue 1|champions league|europa league|conference league|fa cup|copa del rey|eredivisie|primeira liga)\b/i.test(eventText)) return "SOCCER";
   return String(event.sport || "SPORT").toUpperCase();
 }
 
 function subscribedService(event, broadcast, channelName) {
-  const sport = displaySport(event);
   const channel = String(channelName || "").toLowerCase();
   if (broadcast.country === "TH") {
     if (/true\s*(?:visions?|sports?|sport|id)?|truevisions|trueid/.test(channel)) return "True";
     if (/\bais\b|ais\s*(?:play|sports?|sport)/.test(channel)) return "AIS";
-    if (/\bbein\b|be\s*in\s*sports?/.test(channel)) return "beIN SPORTS";
   }
-  if (sport === "NBA" && /nba.{0,20}league\s*pass|league\s*pass.{0,20}nba/.test(channel)) return "NBA League Pass";
-  if (sport === "UFC" && /ufc.{0,20}(?:fight\s*)?pass|(?:fight\s*)?pass.{0,20}ufc/.test(channel)) return "UFC Fight Pass";
+  if (/\bbein\b|be\s*in\s*sports?/.test(channel)) return "beIN SPORTS";
+  if (displaySport(event) === "UFC" && /ufc.{0,20}(?:fight\s*)?pass|(?:fight\s*)?pass.{0,20}ufc/.test(channel)) return "UFC Fight Pass";
   return "";
 }
+
+const providerCountries = "TH,AE,BH,DZ,EG,IQ,JO,KW,LB,LY,MA,OM,PS,QA,SA,SD,SY,TN,YE";
 
 // Pull both already-live fixtures and upcoming fixtures with broadcasts worldwide.
 const today = dateAtOffset(0);
@@ -169,13 +169,12 @@ for (const event of [...await allLiveEvents(), ...await allUpcomingEvents(), ...
 
 const eventRows = await mapLimit([...uniqueEvents.values()], 4, async (event) => {
   const sport = displaySport(event);
-  if (!["SOCCER", "NBA", "UFC"].includes(sport)) return null;
   const startIso = event.start;
   if (!startIso) return null;
   const local = localStart(startIso);
   const eventDate = `${local.year}-${local.month}-${local.day}`;
   if (eventDate < today || eventDate > finalDate) return null;
-  const eventDetail = await apiGet(`/events/${encodeURIComponent(event.id)}/broadcasts`, sport === "SOCCER" ? { country: "TH" } : {});
+  const eventDetail = await apiGet(`/events/${encodeURIComponent(event.id)}/broadcasts`, ["NBA", "UFC"].includes(sport) ? {} : { country: providerCountries });
 
   const broadcasts = (Array.isArray(eventDetail.data) ? eventDetail.data : [])
     .filter(item => item.kind === "live")
@@ -217,7 +216,7 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
     const details = channelDetails.get(broadcast.channel) || {};
     const channelName = details.name || broadcast.channel;
     const service = subscribedService(event, broadcast, channelName);
-    if (!service) return null;
+    if (!service || service === "NBA League Pass") return null;
     const mappedApps = appsByChannel[broadcast.channel] ?? appsByChannel[channelName] ?? [];
     return {
       channel: channelName,
@@ -226,6 +225,10 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
       kind: broadcast.kind
     };
   }).filter(Boolean);
+  if (sport === "NBA" && broadcasts.some(broadcast => broadcast.kind === "live")) {
+    eventChannels.unshift({ channel: "NBA League Pass", country: "TH", app: "NBA League Pass", kind: "live" });
+  }
+  if (!eventChannels.length) return [];
   if (!eventChannels.length) return [];
   const league = event.league?.name || event.competition?.name || "Live Sport";
   const teams = [event.home, event.away].filter(Boolean);
