@@ -108,7 +108,7 @@ async function allEvents(endpoint, query = {}) {
 function isPassEvent(event) {
   const league = event.league?.name || event.competition?.name || "";
   const text = [event.sport, league, event.event, event.name].filter(Boolean).join(" ");
-  return /\bnba\b/i.test(text) || /\b(ufc|mma|mixed martial arts)\b/i.test(text);
+  return /\bnba\b/i.test(text) || /\b(ufc|mma|mixed martial arts)\b/i.test(text) || /\b(?:2\.?\s*)?bundesliga\b/i.test(text);
 }
 
 async function eventsForSubscribedProviders(endpoint) {
