@@ -72,7 +72,8 @@
   </section>
 
   <script>
-    const locale=new URLSearchParams(location.search).get("lang");
+    const localeMatch=window.location.search.match(/[?&]lang=(ko|th)(?:&|$)/i);
+    const locale=localeMatch?localeMatch[1].toLowerCase():"";
     const language=(locale==="ko"||locale==="th")?locale:"en";
     const labels={
       ko:{fullscreen:"⛶ 전체 화면",exit:"⛶ 전체 화면 종료",sports:"실시간 경기 일정",heading:"음식 · 음료 메뉴",subtitle:"메뉴 이미지를 눌러 크게 보세요.",all:"전체",food:"음식",drinks:"음료",beer:"맥주 · 와인",empty:"이 분류에 메뉴가 없습니다.",open:"메뉴 크게 보기",close:"메뉴 닫기",previous:"이전 메뉴",next:"다음 메뉴",
@@ -86,7 +87,8 @@
       document.title=language==="ko"?"킹 스포츠 바 메뉴 | 파타야 음식과 음료":"เมนู King Sports Bar | อาหารและเครื่องดื่ม พัทยา";
       const meta=document.querySelector('meta[name="description"]');
       if(meta)meta.content=language==="ko"?"킹 스포츠 바 파타야 음식·음료 메뉴를 확인하세요.":"ดูเมนูอาหารและเครื่องดื่มของ King Sports Bar พัทยา";
-      document.querySelector(".languages").querySelectorAll("a").forEach(a=>a.setAttribute("aria-current",a.lang===language?"page":"false"));
+      const languageLinks=document.querySelector(".languages").querySelectorAll("a");
+      for(let i=0;i<languageLinks.length;i++)languageLinks[i].setAttribute("aria-current",languageLinks[i].lang===language?"page":"false");
       document.querySelector(".brand").href="/?lang="+language;
       document.querySelector(".brand").setAttribute("aria-label",language==="ko"?"킹 스포츠 바 일정":"ตารางกีฬา King Sports Bar");
       document.getElementById("fullscreenButton").textContent=copy.fullscreen;
