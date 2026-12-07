@@ -1346,6 +1346,7 @@
               <a class="control-btn menu-open-btn" id="menuOpenBtn" href="/menu" title="Open tablet menu">
                 &#127860; MENU
               </a>
+              <a class="control-btn" id="facebookLink" href="https://www.facebook.com/share/1APHgtzcFz" target="_blank" rel="noopener noreferrer" aria-label="King Sports Bar on Facebook">📘 Facebook</a>
             </div>
           </div>
 
@@ -1482,6 +1483,7 @@
    document.querySelectorAll('nav[aria-label="Language"] a').forEach(a=>a.setAttribute("aria-current",a.lang===lang?"page":"false"));
    const menu=document.getElementById("menuOpenBtn");
    if(menu){menu.href="/menu/?lang="+lang;menu.title=lang==="ko"?"태블릿 메뉴판 열기":"เปิดเมนูสำหรับแท็บเล็ต";}
+   const facebook=document.getElementById("facebookLink");if(facebook){facebook.innerHTML=lang==="ko"?"📘 페이스북":"📘 Facebook";facebook.setAttribute("aria-label",lang==="ko"?"킹 스포츠 바 페이스북 페이지":"King Sports Bar บน Facebook");}
    const qr=document.getElementById("qrWidgetBtn");if(qr)qr.title=lang==="ko"?"QR 코드 확대":"ขยายคิวอาร์โค้ด";
    const map=document.getElementById("heroLocationLink");if(map)map.title=lang==="ko"?"구글 지도에서 킹 스포츠 바 보기":"ดู King Sports Bar บนแผนที่";
    const frame=document.getElementById("locationMapFrame");if(frame)frame.title=lang==="ko"?"구글 지도에서 킹 스포츠 바 위치":"ตำแหน่ง King Sports Bar บนแผนที่";
