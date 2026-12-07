@@ -1,49 +1,15 @@
 // Generated automatically from worldwide live-broadcast listings. Do not edit by hand.
 const SCHEDULE_CONFIG = {
-  "dateText": "MON, DEC 7 – SUN, DEC 13, 2026 (ICT)",
+  "dateText": "MON, DEC 7 – TUE, DEC 8, 2026 (ICT)",
   "promoText": "WORLDWIDE LIVE SPORTS — CHANNELS & APPS BY COUNTRY",
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
-  "generatedAt": "2026-12-07T00:30:40.543Z",
+  "generatedAt": "2026-12-07T00:33:16.140Z",
   "source": "TV Guide API · Worldwide live broadcasts"
 };
 
 const SCHEDULE_DATA = [
-  {
-    "id": "ev_grjh02bx",
-    "date": "2026-12-07",
-    "time": "07:30",
-    "sport": "SPORT",
-    "league": "Live Sport",
-    "match": "NFL Blitz vs Monday 7 December 2026",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "ESPN",
-        "country": "AU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_m6m2zf76",
-    "date": "2026-12-07",
-    "time": "07:30",
-    "sport": "SPORT",
-    "league": "Live Sport",
-    "match": "Women's Team Golf League S1 Atlanta vs Los Angeles",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "SPOTV",
-        "country": "ID",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
   {
     "id": "ev_sz71nj9w",
     "date": "2026-12-07",
