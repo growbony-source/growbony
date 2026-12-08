@@ -5,249 +5,11 @@ const SCHEDULE_CONFIG = {
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
-  "generatedAt": "2026-12-08T06:31:34.706Z",
+  "generatedAt": "2026-12-08T15:46:58.623Z",
   "source": "TV Guide API · Worldwide live broadcasts"
 };
 
 const SCHEDULE_DATA = [
-  {
-    "id": "ev_kzftn5q2",
-    "date": "2026-12-08",
-    "time": "14:19",
-    "sport": "SPORT",
-    "league": "IFF Men's World Floorball Championships 2026",
-    "match": "Canada vs Denmark",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 2",
-        "country": "AE",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "BH",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "DZ",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "EG",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "IQ",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "JO",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "KW",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "LB",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "LY",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "MA",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "OM",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "PS",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "QA",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "SA",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "SD",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "SY",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "TN",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "YE",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_f937b84s",
-    "date": "2026-12-08",
-    "time": "17:19",
-    "sport": "SPORT",
-    "league": "IFF Men's World Floorball Championships 2026",
-    "match": "Singapore vs Thailand",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 2",
-        "country": "AE",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "BH",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "DZ",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "EG",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "IQ",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "JO",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "KW",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "LB",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "LY",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "MA",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "OM",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "PS",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "QA",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "SA",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "SD",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "SY",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "TN",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "beIN Sports 2",
-        "country": "YE",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
   {
     "id": "ev_n4vta4tt",
     "date": "2026-12-08",
@@ -259,109 +21,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -378,109 +122,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 2",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -497,109 +223,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 3",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -616,109 +324,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 3",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -735,109 +425,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -854,109 +526,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 4",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -973,109 +627,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 5",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -1092,109 +728,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 3",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -1211,109 +829,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 3",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 3",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -1330,109 +930,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -1449,109 +1031,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 2",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -1568,109 +1132,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -1687,109 +1233,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 4",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 4",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -1806,109 +1334,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 2",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -1925,109 +1435,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 5",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 5",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -2044,109 +1536,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 7",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 7",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -2163,109 +1637,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 6",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 6",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -2282,109 +1738,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 8",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 8",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -2401,7 +1839,6 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "NBA League Pass",
-        "country": "TH",
         "app": "",
         "kind": "live"
       }
@@ -2418,8 +1855,108 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "NBA League Pass",
-        "country": "TH",
         "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_g6cczmfp",
+    "date": "2026-12-09",
+    "time": "19:55",
+    "sport": "SPORT",
+    "league": "Kick Off",
+    "match": "Arsenal vs Real Madrid",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "app": "beIN SPORTS",
         "kind": "live"
       }
     ]
@@ -2435,109 +1972,91 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 2",
-        "country": "AE",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "DZ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "EG",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "IQ",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "JO",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "KW",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "LB",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "LY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "MA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "OM",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "PS",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "SA",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "SD",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "SY",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "beIN Sports 2",
-        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
