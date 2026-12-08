@@ -226,7 +226,7 @@ for (const event of [...await allLiveEvents(), ...await allUpcomingEvents()]) {
 const eventRows = await mapLimit([...uniqueEvents.values()], 4, async (event) => {
   const sport = displaySport(event);
   const programLabel = [event.league?.name, event.event, event.name].filter(Boolean).join(" ");
-  if (/\\b(kick[ -]?off|pre[ -]?match|press conference)\\b/i.test(programLabel)) return null;
+  if (/\b(kick[ -]?off|pre[ -]?match|press conference)\b/i.test(programLabel)) return null;
   const startIso = event.start;
   if (!startIso) return null;
   const local = localStart(startIso);
