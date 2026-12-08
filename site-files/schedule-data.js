@@ -5,27 +5,11 @@ const SCHEDULE_CONFIG = {
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
-  "generatedAt": "2026-12-08T15:59:40.074Z",
+  "generatedAt": "2026-12-08T16:05:28.019Z",
   "source": "TV Guide API · Worldwide live broadcasts"
 };
 
 const SCHEDULE_DATA = [
-  {
-    "id": "ev_n4vta4tt",
-    "date": "2026-12-08",
-    "time": "19:55",
-    "sport": "SOCCER",
-    "league": "UEFA Youth League 2026/27",
-    "match": "Napoli vs Club Brugge",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
   {
     "id": "ev_77amgc6g",
     "date": "2026-12-08",
@@ -171,38 +155,6 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_64zqmxnf",
-    "date": "2026-12-09",
-    "time": "02:55",
-    "sport": "SPORT",
-    "league": "Kick Off",
-    "match": "Man United vs Leipzig",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 2",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_2qwkyn7t",
-    "date": "2026-12-09",
-    "time": "02:55",
-    "sport": "SPORT",
-    "league": "Pre Match Press Conference",
-    "match": "Barcelona vs Man City",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
     "id": "ev_6vm25xpy",
     "date": "2026-12-09",
     "time": "03:00",
@@ -326,22 +278,6 @@ const SCHEDULE_DATA = [
       {
         "channel": "NBA League Pass",
         "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_g6cczmfp",
-    "date": "2026-12-09",
-    "time": "19:55",
-    "sport": "SPORT",
-    "league": "Kick Off",
-    "match": "Arsenal vs Real Madrid",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports",
-        "app": "beIN SPORTS",
         "kind": "live"
       }
     ]
