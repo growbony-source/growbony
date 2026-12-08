@@ -18,7 +18,7 @@ const allowedChannelIds = new Set(config.allowedChannelIds || []);
 const appsByChannel = config.appsByChannel || {};
 let nextApiRequestAt = 0;
 let apiRequestQueue = Promise.resolve();
-const providerCountries = ["TH", "US", "AE", "BH", "DZ", "EG", "IQ", "JO", "KW", "LB", "LY", "MA", "OM", "PS", "QA", "SA", "SD", "SY", "TN", "YE"];
+const providerCountries = ["TH", "US", "CA", "AE", "BH", "DZ", "EG", "IQ", "JO", "KW", "LB", "LY", "MA", "OM", "PS", "QA", "SA", "SD", "SY", "TN", "YE"];
 
 function localDateParts(date) {
   const parts = new Intl.DateTimeFormat("en-CA", {
@@ -186,10 +186,15 @@ function displaySport(event) {
   const league = event.league?.name || event.competition?.name || "";
   const sport = String(event.sport || "").toLowerCase();
   const eventText = [sport, league, event.event, event.name].filter(Boolean).join(" ");
-  if (/\b(nfl|american football)\b/i.test(eventText)) return "AMERICAN FOOTBALL";
+  if (/\b(nfl|american football|college football|ncaa football|cfl|ufl)\b/i.test(eventText)) return "AMERICAN FOOTBALL";
   if (/\b(ufc|mma|mixed martial arts)\b/i.test(eventText)) return "UFC";
+  if (/\b(aquabike|jet[ -]?ski|jetski|personal watercraft|pwc racing|hydroplane|power[ -]?boat|motor[ -]?boat|motorboating|offshore powerboat|f1h2o|uim e1|raceboat|water motorsport)\b/i.test(eventText)) return "WATER MOTORSPORTS";
   if (/\b(f1|formula[ -]?(?:1|one))\b/i.test(eventText)) return "F1";
-  if (/\b(jet[ -]?ski|jetski|personal watercraft|pwc racing|aquabike|hydroplane|power[ -]?boat|motor[ -]?boat|motorboating|offshore powerboat|water motorsport)\b/i.test(eventText)) return "WATER MOTORSPORTS";
+  if (/\b(equestrian|show ?jumping|dressage|eventing|horse riding|horse racing)\b/i.test(eventText)) return "EQUESTRIAN";
+  if (/\b(ice hockey|hockey|nhl|ahl|shl|liiga|penny ?del|national league|champions hockey league)\b/i.test(eventText)) return "ICE HOCKEY";
+  if (/\b(golf|pga|lpga|dp world tour|liv golf|the open|masters tournament)\b/i.test(eventText)) return "GOLF";
+  if (/\b(volleyball|volley ball)\b/i.test(eventText)) return "VOLLEYBALL";
+  if (/\b(baseball|mlb|kbo|npb)\b/i.test(eventText)) return "BASEBALL";
   if (/\b(motorsports?|motor sports?|motor racing|motogp|moto[23]|worldsbk|superbike|nascar|indycar|indy car|rally(?:cross)?|wrc|formula e|dtm|le mans|lemans|endurance racing|motocross|supercross|speedway|karting|drag racing|touring car|gt racing)\b/i.test(eventText)) return "MOTORSPORTS";
   if (/\bnba\b/i.test(eventText)) return "NBA";
   if (sport === "football" || sport === "soccer" || /\b(soccer|football|premier league|laliga|la liga|bundesliga|serie a|ligue 1|champions league|europa league|conference league|fa cup|copa del rey|eredivisie|primeira liga)\b/i.test(eventText)) return "SOCCER";
@@ -280,13 +285,12 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
       : appsByChannel[broadcast.channel] ?? appsByChannel[channelName] ?? [];
     return {
       channel: channelName,
-      country: broadcast.country,
       app: isEspnChannel ? "" : Array.isArray(mappedApps) && mappedApps.length ? mappedApps.join(" / ") : service,
       kind: broadcast.kind
     };
   }).filter(Boolean);
   if (sport === "NBA" && broadcasts.some(broadcast => broadcast.kind === "live")) {
-    eventChannels.unshift({ channel: "NBA League Pass", country: "TH", app: "", kind: "live" });
+    eventChannels.unshift({ channel: "NBA League Pass", app: "", kind: "live" });
   }
   if (!eventChannels.length) return [];
   const league = event.league?.name || event.competition?.name || "Live Sport";
