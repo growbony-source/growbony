@@ -5,7 +5,7 @@ const SCHEDULE_CONFIG = {
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
-  "generatedAt": "2026-12-08T15:53:16.915Z",
+  "generatedAt": "2026-12-08T15:59:40.074Z",
   "source": "TV Guide API · Worldwide live broadcasts"
 };
 
@@ -158,7 +158,7 @@ const SCHEDULE_DATA = [
     "id": "ev_20pd8azs",
     "date": "2026-12-09",
     "time": "02:45",
-    "sport": "SPORT",
+    "sport": "SOCCER",
     "league": "UEFA Youth League 2026/27",
     "match": "Bayern vs Slavia Prague",
     "status": "UPCOMING",
