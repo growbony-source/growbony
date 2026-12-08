@@ -5,79 +5,11 @@ const SCHEDULE_CONFIG = {
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
-  "generatedAt": "2026-12-08T01:25:50.584Z",
+  "generatedAt": "2026-12-08T06:31:34.706Z",
   "source": "TV Guide API · Worldwide live broadcasts"
 };
 
 const SCHEDULE_DATA = [
-  {
-    "id": "nba_0022601212",
-    "date": "2026-12-08",
-    "time": "07:00",
-    "sport": "NBA",
-    "league": "NBA Regular Season",
-    "match": "Indiana Pacers vs Miami Heat",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "NBA League Pass",
-        "country": "TH",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "nba_0022601213",
-    "date": "2026-12-08",
-    "time": "07:30",
-    "sport": "NBA",
-    "league": "NBA Regular Season",
-    "match": "Toronto Raptors vs Charlotte Hornets",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "NBA League Pass",
-        "country": "TH",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "nba_0022601214",
-    "date": "2026-12-08",
-    "time": "08:00",
-    "sport": "NBA",
-    "league": "NBA Regular Season",
-    "match": "Chicago Bulls vs Brooklyn Nets",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "NBA League Pass",
-        "country": "TH",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "nba_0022601215",
-    "date": "2026-12-08",
-    "time": "08:00",
-    "sport": "NBA",
-    "league": "NBA Regular Season",
-    "match": "New Orleans Pelicans vs Golden State Warriors",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "NBA League Pass",
-        "country": "TH",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
   {
     "id": "ev_kzftn5q2",
     "date": "2026-12-08",
