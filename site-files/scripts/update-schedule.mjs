@@ -195,9 +195,10 @@ function displaySport(event) {
   if (/\b(golf|pga|lpga|dp world tour|liv golf|the open|masters tournament)\b/i.test(eventText)) return "GOLF";
   if (/\b(volleyball|volley ball)\b/i.test(eventText)) return "VOLLEYBALL";
   if (/\b(baseball|mlb|kbo|npb)\b/i.test(eventText)) return "BASEBALL";
+  if (/\bfloorball\b/i.test(eventText)) return "FLOORBALL";
   if (/\b(motorsports?|motor sports?|motor racing|motogp|moto[23]|worldsbk|superbike|nascar|indycar|indy car|rally(?:cross)?|wrc|formula e|dtm|le mans|lemans|endurance racing|motocross|supercross|speedway|karting|drag racing|touring car|gt racing)\b/i.test(eventText)) return "MOTORSPORTS";
   if (/\bnba\b/i.test(eventText)) return "NBA";
-  if (sport === "football" || sport === "soccer" || /\b(soccer|football|premier league|laliga|la liga|bundesliga|serie a|ligue 1|champions league|europa league|conference league|fa cup|copa del rey|eredivisie|primeira liga)\b/i.test(eventText)) return "SOCCER";
+  if (sport === "football" || sport === "soccer" || /\b(soccer|football|ucl|uefa champions league|premier league|laliga|la liga|bundesliga|serie a|ligue 1|champions league|europa league|conference league|fa cup|copa del rey|eredivisie|primeira liga)\b/i.test(eventText)) return "SOCCER";
   return String(event.sport || "SPORT").toUpperCase();
 }
 
@@ -289,10 +290,11 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
       kind: broadcast.kind
     };
   }).filter(Boolean);
+  const uniqueEventChannels = [...new Map(eventChannels.map(item => [`${item.channel.toLowerCase()}|${item.app.toLowerCase()}|${item.kind}`, item])).values()];
   if (sport === "NBA" && broadcasts.some(broadcast => broadcast.kind === "live")) {
-    eventChannels.unshift({ channel: "NBA League Pass", app: "", kind: "live" });
+    uniqueEventChannels.unshift({ channel: "NBA League Pass", app: "", kind: "live" });
   }
-  if (!eventChannels.length) return [];
+  if (!uniqueEventChannels.length) return [];
   const league = event.league?.name || event.competition?.name || "Live Sport";
   const teams = [event.home, event.away].filter(Boolean);
   const match = event.event || (teams.length ? teams.join(" vs ") : event.name) || league;
@@ -304,7 +306,7 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
     league,
     match,
     status: "UPCOMING",
-    broadcasts: eventChannels
+    broadcasts: uniqueEventChannels
   }];
 }).sort((a, b) => `${a.date}T${a.time}`.localeCompare(`${b.date}T${b.time}`));
 
