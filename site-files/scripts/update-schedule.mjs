@@ -18,7 +18,7 @@ const allowedChannelIds = new Set(config.allowedChannelIds || []);
 const appsByChannel = config.appsByChannel || {};
 let nextApiRequestAt = 0;
 let apiRequestQueue = Promise.resolve();
-const providerCountries = ["TH", "AE", "BH", "DZ", "EG", "IQ", "JO", "KW", "LB", "LY", "MA", "OM", "PS", "QA", "SA", "SD", "SY", "TN", "YE"];
+const providerCountries = ["TH", "US", "AE", "BH", "DZ", "EG", "IQ", "JO", "KW", "LB", "LY", "MA", "OM", "PS", "QA", "SA", "SD", "SY", "TN", "YE"];
 
 function localDateParts(date) {
   const parts = new Intl.DateTimeFormat("en-CA", {
@@ -204,6 +204,7 @@ function subscribedService(event, broadcast, channelName) {
     if (/mono\s*max|monomax/.test(channel)) return "Mono Max";
   }
   if (/\bbein\b|be\s*in\s*sports?/.test(channel)) return "beIN SPORTS";
+  if (/\bespn(?:\s*\d+|\s*\+|\s+deportes)?(?:\b|$)/.test(channel)) return "ESPN";
   if (displaySport(event) === "UFC" && /ufc.{0,20}(?:fight\s*)?pass|(?:fight\s*)?pass.{0,20}ufc/.test(channel)) return "UFC Fight Pass";
   return "";
 }
@@ -271,6 +272,7 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
   const eventChannels = broadcasts.filter(broadcast => !unavailableChannels.has(broadcast.channel)).map(broadcast => {
     const details = channelDetails.get(broadcast.channel) || {};
     const channelName = details.name || broadcast.channel;
+    const isEspnChannel = /\bespn(?:\s*\d+|\s*\+|\s+deportes)?(?:\b|$)/i.test(channelName);
     const service = subscribedService(event, broadcast, channelName);
     if (!service || service === "NBA League Pass") return null;
     const mappedApps = /mono\s*max|monomax/i.test(channelName)
@@ -279,7 +281,7 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
     return {
       channel: channelName,
       country: broadcast.country,
-      app: Array.isArray(mappedApps) && mappedApps.length ? mappedApps.join(" / ") : service,
+      app: isEspnChannel ? "" : Array.isArray(mappedApps) && mappedApps.length ? mappedApps.join(" / ") : service,
       kind: broadcast.kind
     };
   }).filter(Boolean);

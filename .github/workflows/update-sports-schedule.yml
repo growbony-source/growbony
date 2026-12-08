@@ -38,7 +38,7 @@ jobs:
           else
             echo "configured=false" >> "$GITHUB_OUTPUT"
           fi
-      - name: Refresh Thailand live broadcasts
+      - name: Refresh subscribed live broadcasts
         if: steps.api-key.outputs.configured == 'true'
         env:
           TVG_KEY: ${{ secrets.TVG_KEY }}
