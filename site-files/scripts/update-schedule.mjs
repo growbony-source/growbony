@@ -198,7 +198,7 @@ function displaySport(event) {
   if (/\bfloorball\b/i.test(eventText)) return "FLOORBALL";
   if (/\b(motorsports?|motor sports?|motor racing|motogp|moto[23]|worldsbk|superbike|nascar|indycar|indy car|rally(?:cross)?|wrc|formula e|dtm|le mans|lemans|endurance racing|motocross|supercross|speedway|karting|drag racing|touring car|gt racing)\b/i.test(eventText)) return "MOTORSPORTS";
   if (/\bnba\b/i.test(eventText)) return "NBA";
-  if (sport === "football" || sport === "soccer" || /\b(soccer|football|ucl|uefa champions league|premier league|laliga|la liga|bundesliga|serie a|ligue 1|champions league|europa league|conference league|fa cup|copa del rey|eredivisie|primeira liga)\b/i.test(eventText)) return "SOCCER";
+  if (sport === "football" || sport === "soccer" || /\b(soccer|football|ucl|uefa champions league|premier league|laliga|la liga|bundesliga|serie a|ligue 1|champions league|uefa youth league|europa league|conference league|fa cup|copa del rey|eredivisie|primeira liga)\b/i.test(eventText)) return "SOCCER";
   return String(event.sport || "SPORT").toUpperCase();
 }
 
@@ -225,6 +225,8 @@ for (const event of [...await allLiveEvents(), ...await allUpcomingEvents()]) {
 
 const eventRows = await mapLimit([...uniqueEvents.values()], 4, async (event) => {
   const sport = displaySport(event);
+  const programLabel = [event.league?.name, event.event, event.name].filter(Boolean).join(" ");
+  if (/\\b(kick[ -]?off|pre[ -]?match|press conference)\\b/i.test(programLabel)) return null;
   const startIso = event.start;
   if (!startIso) return null;
   const local = localStart(startIso);
