@@ -254,6 +254,27 @@ const rows = [
 const channelIds = [...new Set(rows.flatMap(row => row.broadcasts.map(item => item.channel).filter(channel => typeof channel === "string" && channel.startsWith("ch_"))))];
 const channelDetails = new Map();
 const unavailableChannels = new Set();
+const requestedChannelPatterns = [
+  /\bespn(?=\s|[+0-9]|$)/i,
+  /\bbe\s*in(?:\s*sports?)?\s*\d*/i,
+  /\bspotv(?:\s*\d+)?\b/i,
+  /\bufc\b|fight\s*pass/i,
+  /\bnba\b/i,
+  /\bmono\s*max\b|\bmonomax\b|\bmommax\b/i,
+  /\btrue\s*premier\s*football\s*[3-5]\b/i,
+  /\btrue\s*ball\s*thai\s*[1-9]\b/i,
+  /\bfifa\s*(?:\+|plus)(?=\s|$)/i,
+  /\btrue\s*sports\s*(?:[1-5]|7)\b/i,
+  /\bmoto\s?gp\s*[12]?\b/i,
+  /\bvolleyball\s*[1-4]\b/i,
+  /\btrue\s*tennis\b/i,
+  /\bgolf\s*plus\b/i,
+  /\bt[\s-]?sports?(?:\s*7)?\b/i
+];
+function isRequestedChannel(channelName) {
+  const channel = String(channelName || "");
+  return requestedChannelPatterns.some(pattern => pattern.test(channel));
+}
 await mapLimit(channelIds, 4, async (id) => {
   try {
     const response = await apiGet(`/channels/${encodeURIComponent(id)}`);
@@ -273,6 +294,7 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
   const eventChannels = broadcasts.filter(broadcast => !unavailableChannels.has(broadcast.channel)).map(broadcast => {
     const details = channelDetails.get(broadcast.channel) || {};
     const channelName = details.name || broadcast.channel;
+    if (!isRequestedChannel(channelName)) return null;
     const isEspnChannel = /\bespn(?:\s*\d+|\s*\+|\s+deportes)?(?:\b|$)/i.test(channelName);
     const service = subscribedService(event, broadcast, channelName);
     if (service === "NBA League Pass") return null;
