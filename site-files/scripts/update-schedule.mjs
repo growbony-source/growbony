@@ -244,11 +244,12 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
       : appsByChannel[broadcast.channel] ?? appsByChannel[channelName] ?? [];
     return {
       channel: channelName,
+      country: broadcast.country || "",
       app: isEspnChannel ? "" : Array.isArray(mappedApps) && mappedApps.length ? mappedApps.join(" / ") : service,
       kind: broadcast.kind
     };
   }).filter(Boolean);
-  const uniqueEventChannels = [...new Map(eventChannels.map(item => [`${item.channel.toLowerCase()}|${item.app.toLowerCase()}|${item.kind}`, item])).values()];
+  const uniqueEventChannels = [...new Map(eventChannels.map(item => [`${item.channel.toLowerCase()}|${String(item.country || "").toLowerCase()}|${item.app.toLowerCase()}|${item.kind}`, item])).values()];
   if (sport === "NBA" && broadcasts.some(broadcast => broadcast.kind === "live")) {
     uniqueEventChannels.unshift({ channel: "NBA League Pass", app: "", kind: "live" });
   }
