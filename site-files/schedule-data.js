@@ -5,43 +5,11 @@ const SCHEDULE_CONFIG = {
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/WhDa6zkZXgHGypkR6",
-  "generatedAt": "2026-12-09T07:57:04.012Z",
+  "generatedAt": "2026-12-09T10:41:31.954Z",
   "source": "TV Guide API · all leagues · live broadcasts through 06:00 ICT"
 };
 
 const SCHEDULE_DATA = [
-  {
-    "id": "ev_c60m85cv",
-    "date": "2026-12-09",
-    "time": "15:30",
-    "sport": "SPORT",
-    "league": "NBL",
-    "match": "36ers vs Cairns Taipans",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "ESPN",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_41z6rftb",
-    "date": "2026-12-09",
-    "time": "16:50",
-    "sport": "CRICKET",
-    "league": "Test Cricket",
-    "match": "AUS vs NZL Day 1 Wrap",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Fox Cricket",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
   {
     "id": "ev_jwyvxdbd",
     "date": "2026-12-09",
@@ -53,11 +21,13 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Match! Igra",
+        "country": "RU",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Match! Strana",
+        "country": "RU",
         "app": "",
         "kind": "live"
       }
@@ -74,6 +44,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Polsat Sport 1",
+        "country": "PL",
         "app": "",
         "kind": "live"
       }
@@ -90,6 +61,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "FloHockey",
+        "country": "US",
         "app": "",
         "kind": "live"
       }
@@ -106,6 +78,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Max Sport 2",
+        "country": "BG",
         "app": "",
         "kind": "live"
       }
@@ -122,6 +95,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Max Sport 3",
+        "country": "BG",
         "app": "",
         "kind": "live"
       }
@@ -138,6 +112,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Sport 2",
+        "country": "UA",
         "app": "",
         "kind": "live"
       }
@@ -153,7 +128,14 @@ const SCHEDULE_DATA = [
     "status": "UPCOMING",
     "broadcasts": [
       {
+        "channel": "Setanta Sports 3",
+        "country": "GE",
+        "app": "",
+        "kind": "live"
+      },
+      {
         "channel": "Setanta Sports Georgia",
+        "country": "GE",
         "app": "",
         "kind": "live"
       }
@@ -170,11 +152,13 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "TNT Sports 1",
+        "country": "GB",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "TNT Sports 9",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
@@ -191,16 +175,19 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Futbolnyy",
+        "country": "RU",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Match! Igra",
+        "country": "RU",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Match! Strana",
+        "country": "RU",
         "app": "",
         "kind": "live"
       }
@@ -217,6 +204,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Fox Cricket",
+        "country": "AU",
         "app": "",
         "kind": "live"
       }
@@ -233,6 +221,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Sony Sports Ten 5",
+        "country": "IN",
         "app": "",
         "kind": "live"
       }
@@ -249,6 +238,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Prima Sport 2",
+        "country": "RO",
         "app": "",
         "kind": "live"
       }
@@ -265,6 +255,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cosmote Sport 5",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -281,11 +272,13 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Match!",
+        "country": "RU",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Match! Planeta",
+        "country": "RU",
         "app": "",
         "kind": "live"
       }
@@ -302,6 +295,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Start",
+        "country": "RU",
         "app": "",
         "kind": "live"
       }
@@ -318,6 +312,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Sport 1 Baltic",
+        "country": "UA",
         "app": "",
         "kind": "live"
       }
@@ -334,6 +329,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Polsat Sport 3",
+        "country": "PL",
         "app": "",
         "kind": "live"
       }
@@ -350,22 +346,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Max Sport 2",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_kh4rs48e",
-    "date": "2026-12-09",
-    "time": "23:30",
-    "sport": "SPORT",
-    "league": "Piłka ręczna kobiet",
-    "match": "Mistrzostwa Europy 2026 vs studio",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "TVP Sport",
+        "country": "BG",
         "app": "",
         "kind": "live"
       }
@@ -382,6 +363,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "M4 Sport",
+        "country": "HU",
         "app": "",
         "kind": "live"
       }
@@ -398,6 +380,109 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 2",
+        "country": "AE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "BH",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "DZ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "EG",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "IQ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "JO",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "KW",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "LB",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "LY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "MA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "OM",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "PS",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "SA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "SD",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "SY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "TN",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -413,7 +498,14 @@ const SCHEDULE_DATA = [
     "status": "UPCOMING",
     "broadcasts": [
       {
+        "channel": "Teledeporte",
+        "country": "ES",
+        "app": "",
+        "kind": "live"
+      },
+      {
         "channel": "DAZN 1",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
@@ -430,6 +522,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Match! Igra",
+        "country": "RU",
         "app": "",
         "kind": "live"
       }
@@ -446,6 +539,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Max Sport 3",
+        "country": "BG",
         "app": "",
         "kind": "live"
       }
@@ -462,6 +556,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cosmote Sport 4",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -478,16 +573,25 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Sky Sports Main Event",
+        "country": "IE",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Sky Sports 1",
+        "country": "MX",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Sky Sports Golf",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sky Sports Main Event",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
@@ -504,6 +608,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Arena Sport 3",
+        "country": "RS",
         "app": "",
         "kind": "live"
       }
@@ -520,11 +625,30 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Arena Sport 1",
+        "country": "RS",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "TRT Spor Yildiz",
+        "country": "TR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_vmc023fy",
+    "date": "2026-12-10",
+    "time": "00:25",
+    "sport": "SOCCER",
+    "league": "Betway Prem 26/27",
+    "match": "AmaZulu vs Milford",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "SuperSport PSL",
+        "country": "ZA",
         "app": "",
         "kind": "live"
       }
@@ -541,16 +665,19 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Pickx+ Sports 3",
+        "country": "BE",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Cytavision Sports 4",
+        "country": "CY",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Sky Sport Calcio",
+        "country": "IT",
         "app": "",
         "kind": "live"
       }
@@ -567,22 +694,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Pluto TV Handboll Live",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_wxtk9xkt",
-    "date": "2026-12-10",
-    "time": "00:35",
-    "sport": "SPORT",
-    "league": "UEFA CL",
-    "match": "Slovan Bratislava vs Schachtar Donezk, Ligaphase, 6",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sport Austria 4",
+        "country": "SE",
         "app": "",
         "kind": "live"
       }
@@ -599,6 +711,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Ziggo Sport 3",
+        "country": "NL",
         "app": "",
         "kind": "live"
       }
@@ -615,6 +728,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "TNT Sports 10",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
@@ -631,6 +745,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "SuperSport Maximo 1",
+        "country": "ZA",
         "app": "",
         "kind": "live"
       }
@@ -647,6 +762,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cosmote Sport 2",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -663,6 +779,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cosmote Sport 3",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -678,7 +795,14 @@ const SCHEDULE_DATA = [
     "status": "UPCOMING",
     "broadcasts": [
       {
+        "channel": "Setanta Sports 3",
+        "country": "GE",
+        "app": "",
+        "kind": "live"
+      },
+      {
         "channel": "Setanta Sports Georgia",
+        "country": "GE",
         "app": "",
         "kind": "live"
       }
@@ -695,6 +819,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Setanta Sports+ Georgia",
+        "country": "GE",
         "app": "",
         "kind": "live"
       }
@@ -711,16 +836,19 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cytavision Sports 3",
+        "country": "CY",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Ziggo Sport",
+        "country": "NL",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "TNT Sports 3",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
@@ -737,6 +865,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Sony Sports Ten 1",
+        "country": "IN",
         "app": "",
         "kind": "live"
       }
@@ -753,6 +882,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Sony Sports Ten 2",
+        "country": "IN",
         "app": "",
         "kind": "live"
       }
@@ -769,6 +899,109 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 4",
+        "country": "AE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "BH",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "DZ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "EG",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "IQ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "JO",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "KW",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "LB",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "LY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "MA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "OM",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "PS",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "SA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "SD",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "SY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "TN",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 4",
+        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -785,6 +1018,109 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 5",
+        "country": "AE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "BH",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "DZ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "EG",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "IQ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "JO",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "KW",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "LB",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "LY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "MA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "OM",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "PS",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "SA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "SD",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "SY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "TN",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 5",
+        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -801,6 +1137,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Ziggo Sport 2",
+        "country": "NL",
         "app": "",
         "kind": "live"
       }
@@ -817,6 +1154,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "DAZN 2",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
@@ -833,6 +1171,24 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Start Triumf",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_e2569j2k",
+    "date": "2026-12-10",
+    "time": "00:55",
+    "sport": "VOLLEYBALL",
+    "league": "Лига чемпионов. Мужчины",
+    "match": "Берлин vs Любляна",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Start",
+        "country": "RU",
         "app": "",
         "kind": "live"
       }
@@ -849,6 +1205,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "FloHockey",
+        "country": "US",
         "app": "",
         "kind": "live"
       }
@@ -865,6 +1222,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Match!",
+        "country": "RU",
         "app": "",
         "kind": "live"
       }
@@ -881,6 +1239,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "SuperSport Variety 3",
+        "country": "ZA",
         "app": "",
         "kind": "live"
       }
@@ -897,6 +1256,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Novasports Start",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -913,22 +1273,128 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 3",
+        "country": "AE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "BH",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "Cytavision Sports 4",
+        "country": "CY",
         "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "DZ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "EG",
+        "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "Arena Sport 3",
+        "country": "HR",
         "app": "",
         "kind": "live"
       },
       {
+        "channel": "beIN Sports 3",
+        "country": "IQ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "JO",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "KW",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "LB",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "LY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "MA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "OM",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "PS",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "SA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "SD",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "SY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "TN",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
         "channel": "TNT Sports 2",
+        "country": "GB",
         "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 3",
+        "country": "YE",
+        "app": "beIN SPORTS",
         "kind": "live"
       }
     ]
@@ -944,6 +1410,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Arena Sport 3",
+        "country": "RS",
         "app": "",
         "kind": "live"
       }
@@ -960,6 +1427,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Arena Sport 4",
+        "country": "RS",
         "app": "",
         "kind": "live"
       }
@@ -976,6 +1444,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "DAZN 1",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
@@ -992,6 +1461,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "TVP Sport",
+        "country": "PL",
         "app": "",
         "kind": "live"
       }
@@ -1008,6 +1478,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "M4 Sport",
+        "country": "HU",
         "app": "",
         "kind": "live"
       }
@@ -1024,6 +1495,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Match! Igra",
+        "country": "RU",
         "app": "",
         "kind": "live"
       }
@@ -1040,6 +1512,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Novasports Prime",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -1056,26 +1529,43 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Arena Sport 9",
+        "country": "HR",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Sky Sports Football",
+        "country": "IE",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Sky Sports Main Event",
+        "country": "IE",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Sky Sports 1",
+        "country": "MX",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Arena Sport 8",
+        "country": "RS",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sky Sports Football",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sky Sports Main Event",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
@@ -1092,6 +1582,24 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "VTM 2",
+        "country": "BE",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_chdgyq0w",
+    "date": "2026-12-10",
+    "time": "02:35",
+    "sport": "SOCCER",
+    "league": "EHF Men's Champions League",
+    "match": "Barça vs SC Magdeburg",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Pluto TV Handboll Live",
+        "country": "SE",
         "app": "",
         "kind": "live"
       }
@@ -1108,6 +1616,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Sky Sports+",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
@@ -1124,6 +1633,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Arena Sport 5",
+        "country": "RS",
         "app": "",
         "kind": "live"
       }
@@ -1140,6 +1650,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Pickx+ Sports 3",
+        "country": "BE",
         "app": "",
         "kind": "live"
       }
@@ -1156,6 +1667,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Pickx+ Sports 6",
+        "country": "BE",
         "app": "",
         "kind": "live"
       }
@@ -1172,6 +1684,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Pickx+ Sports 7",
+        "country": "BE",
         "app": "",
         "kind": "live"
       }
@@ -1183,11 +1696,12 @@ const SCHEDULE_DATA = [
     "time": "02:50",
     "sport": "SOCCER",
     "league": "UEFA Champions League",
-    "match": "RC Lens vs Bodø/Glimt",
+    "match": "RC Lens vs Bodo/Glimt",
     "status": "UPCOMING",
     "broadcasts": [
       {
         "channel": "Pickx+ Sports 8",
+        "country": "BE",
         "app": "",
         "kind": "live"
       }
@@ -1204,91 +1718,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Pickx+ Sports 5",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_j18t2v1m",
-    "date": "2026-12-10",
-    "time": "02:50",
-    "sport": "SPORT",
-    "league": "UEFA CL",
-    "match": "FC Arsenal vs Real Madrid, Ligaphase, 6",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sport Austria 1",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Sky Sport Austria 3",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_2q0feqg0",
-    "date": "2026-12-10",
-    "time": "02:50",
-    "sport": "SPORT",
-    "league": "UEFA CL",
-    "match": "Borussia Dortmund vs Inter Mailand, Ligaphase, 6",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sport Austria 2",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_x8mxhhym",
-    "date": "2026-12-10",
-    "time": "02:50",
-    "sport": "SPORT",
-    "league": "UEFA CL",
-    "match": "FC Liverpool vs FC Porto, Ligaphase, 6",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sport Austria 4",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_fke0c3qd",
-    "date": "2026-12-10",
-    "time": "02:50",
-    "sport": "SPORT",
-    "league": "UEFA CL",
-    "match": "VfB Stuttgart vs LOSC Lille, Ligaphase, 6",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sport Austria 5",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_b3scxv4j",
-    "date": "2026-12-10",
-    "time": "02:50",
-    "sport": "SPORT",
-    "league": "UEFA CL",
-    "match": "RC Lens vs FK Bodo/Glimt, Ligaphase, 6",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sport Austria 6",
+        "country": "BE",
         "app": "",
         "kind": "live"
       }
@@ -1305,6 +1735,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Polsat Sport 1",
+        "country": "PL",
         "app": "",
         "kind": "live"
       }
@@ -1320,7 +1751,14 @@ const SCHEDULE_DATA = [
     "status": "UPCOMING",
     "broadcasts": [
       {
+        "channel": "Setanta Sports 3",
+        "country": "GE",
+        "app": "",
+        "kind": "live"
+      },
+      {
         "channel": "Setanta Sports Georgia",
+        "country": "GE",
         "app": "",
         "kind": "live"
       }
@@ -1337,6 +1775,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Setanta Sports+ Georgia",
+        "country": "GE",
         "app": "",
         "kind": "live"
       }
@@ -1353,21 +1792,127 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 2",
+        "country": "AE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "BH",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "DZ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "EG",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "IQ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "JO",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "KW",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "LB",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "LY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "MA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "OM",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "PS",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "SA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "SD",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "SY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "TN",
         "app": "beIN SPORTS",
         "kind": "live"
       },
       {
         "channel": "TNT Sports 5",
+        "country": "GB",
         "app": "",
         "kind": "live"
       },
       {
+        "channel": "beIN Sports 2",
+        "country": "YE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
         "channel": "SuperSport PSL",
+        "country": "ZA",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "SuperSport Variety 1",
+        "country": "ZA",
         "app": "",
         "kind": "live"
       }
@@ -1384,6 +1929,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Ziggo Sport 3",
+        "country": "NL",
         "app": "",
         "kind": "live"
       }
@@ -1400,6 +1946,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Ziggo Sport 5",
+        "country": "NL",
         "app": "",
         "kind": "live"
       }
@@ -1416,6 +1963,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Ziggo Sport 6",
+        "country": "NL",
         "app": "",
         "kind": "live"
       }
@@ -1432,6 +1980,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "DAZN 1",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
@@ -1448,6 +1997,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "RTS 1",
+        "country": "RS",
         "app": "",
         "kind": "live"
       }
@@ -1464,26 +2014,31 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Arena Sport 6",
+        "country": "HR",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Sky Sport 4K",
+        "country": "IT",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Arena Sport 2",
+        "country": "RS",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "TNT Sports 8",
+        "country": "GB",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "SuperSport Action",
+        "country": "ZA",
         "app": "",
         "kind": "live"
       }
@@ -1500,21 +2055,25 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cytavision Sports 2",
+        "country": "CY",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Arena Sport 8",
+        "country": "HR",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "TNT Sports 7",
+        "country": "GB",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "SuperSport Football",
+        "country": "ZA",
         "app": "",
         "kind": "live"
       }
@@ -1531,26 +2090,31 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Arena Sport 10",
+        "country": "HR",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Arena Sport 1",
+        "country": "RS",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "TRT 1",
+        "country": "TR",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "TNT Sports 9",
+        "country": "GB",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "SuperSport LaLiga",
+        "country": "ZA",
         "app": "",
         "kind": "live"
       }
@@ -1567,11 +2131,13 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Magenta Sport",
+        "country": "DE",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Cosmote Sport 2",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -1588,6 +2154,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cosmote Sport 3",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -1604,6 +2171,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cosmote Sport 4",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -1620,6 +2188,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cosmote Sport 5",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -1636,6 +2205,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cosmote Sport 7",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -1652,6 +2222,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cosmote Sport 8",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -1668,6 +2239,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cosmote Sport 9",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
@@ -1684,6 +2256,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Prima Sport 2",
+        "country": "RO",
         "app": "",
         "kind": "live"
       }
@@ -1700,11 +2273,13 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Sony Sports Ten 2",
+        "country": "IN",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Sony Sports Ten 3 Hindi",
+        "country": "IN",
         "app": "",
         "kind": "live"
       }
@@ -1721,6 +2296,109 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 1",
+        "country": "AE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "BH",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "DZ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "EG",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "IQ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "JO",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "KW",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "LB",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "LY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "MA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "OM",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "PS",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "SA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "SD",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "SY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "TN",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "YE",
         "app": "beIN SPORTS",
         "kind": "live"
       }
@@ -1737,6 +2415,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Sony Sports Ten 1",
+        "country": "IN",
         "app": "",
         "kind": "live"
       }
@@ -1753,6 +2432,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Sony Sports Ten 5",
+        "country": "IN",
         "app": "",
         "kind": "live"
       }
@@ -1769,6 +2449,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Ziggo Sport 2",
+        "country": "NL",
         "app": "",
         "kind": "live"
       }
@@ -1785,11 +2466,13 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Cytavision Sports 6",
+        "country": "CY",
         "app": "",
         "kind": "live"
       },
       {
         "channel": "Arena Sport 2",
+        "country": "HR",
         "app": "",
         "kind": "live"
       }
@@ -1806,6 +2489,7 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Match! Boets",
+        "country": "RU",
         "app": "",
         "kind": "live"
       }
