@@ -157,7 +157,11 @@ async function allLiveEvents() {
 }
 
 async function allUpcomingEvents() {
-  return eventsForSubscribedProviders("/events/upcoming");
+  const events = [];
+  for (let offset = 0; offset < daysToPublish; offset++) {
+    events.push(...await allEvents("/events", { date: dateAtOffset(offset) }));
+  }
+  return events;
 }
 
 async function mapLimit(values, limit, fn) {
