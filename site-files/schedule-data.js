@@ -5,27 +5,11 @@ const SCHEDULE_CONFIG = {
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/WhDa6zkZXgHGypkR6",
-  "generatedAt": "2026-12-09T07:31:10.204Z",
+  "generatedAt": "2026-12-09T07:57:04.012Z",
   "source": "TV Guide API · all leagues · live broadcasts through 06:00 ICT"
 };
 
 const SCHEDULE_DATA = [
-  {
-    "id": "ev_ntjahmas",
-    "date": "2026-12-09",
-    "time": "14:25",
-    "sport": "HANDBALL",
-    "league": "Чемпионат Европы. Женщины. Трансляция из Чехии",
-    "match": "Хорватия vs Нидерланды",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Match! Igra",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
   {
     "id": "ev_c60m85cv",
     "date": "2026-12-09",
@@ -299,20 +283,25 @@ const SCHEDULE_DATA = [
         "channel": "Match!",
         "app": "",
         "kind": "live"
+      },
+      {
+        "channel": "Match! Planeta",
+        "app": "",
+        "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_dvxpkeht",
+    "id": "ev_4ve3cv63",
     "date": "2026-12-09",
-    "time": "23:00",
-    "sport": "SPORT",
-    "league": "Fudbal - LŠ Azije - TWO",
-    "match": "Wahda vs Nasaf",
+    "time": "22:55",
+    "sport": "VOLLEYBALL",
+    "league": "Лига Чемпионов. Мужчины",
+    "match": "Зирааат vs Монпелье",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Sport Klub",
+        "channel": "Start",
         "app": "",
         "kind": "live"
       }
@@ -898,32 +887,6 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_sgnka21a",
-    "date": "2026-12-10",
-    "time": "01:55",
-    "sport": "SOCCER",
-    "league": "LaLiga",
-    "match": "Rayo Vallecano vs Athletic Club",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Premier Sports 1",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Canal+ Sport",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "DAZN LaLiga",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
     "id": "ev_cvs8519d",
     "date": "2026-12-10",
     "time": "02:00",
@@ -965,22 +928,6 @@ const SCHEDULE_DATA = [
       },
       {
         "channel": "TNT Sports 2",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_47gzw1pe",
-    "date": "2026-12-10",
-    "time": "02:00",
-    "sport": "SOCCER",
-    "league": "Košarka - Španska liga",
-    "match": "Andorra vs Zaragoza",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sport Klub",
         "app": "",
         "kind": "live"
       }
@@ -1475,6 +1422,22 @@ const SCHEDULE_DATA = [
     ]
   },
   {
+    "id": "ev_b86pew46",
+    "date": "2026-12-10",
+    "time": "02:55",
+    "sport": "SOCCER",
+    "league": "UEFA Champions League 26/27",
+    "match": "Borussia Dortmund vs Inter Mailand",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "DAZN 1",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
     "id": "ev_r0g35r8w",
     "date": "2026-12-10",
     "time": "02:55",
@@ -1806,43 +1769,6 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "Ziggo Sport 2",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_w2dxq4d5",
-    "date": "2026-12-10",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "LALIGA HYPERMOTION (T26/27)",
-    "match": "FC Andorra vs RCD Mallorca",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Gol",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "IB3",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_jy1s4r9q",
-    "date": "2026-12-10",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "LALIGA HYPERMOTION (T26/27)",
-    "match": "Granada CF vs CD Tenerife",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "LaLiga Hypermotion",
         "app": "",
         "kind": "live"
       }
