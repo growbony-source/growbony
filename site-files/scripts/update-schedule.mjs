@@ -185,8 +185,8 @@ const allLeagues = await allEvents("/leagues");
 console.log(`Loaded ${allLeagues.length} leagues from TV Guide API.`);
 const leagueEvents = await leagueEventsInWindow(
   allLeagues,
-  windowStart.toISOString(),
-  windowEnd.toISOString()
+  windowStart.toISOString().replace(/\.\d{3}Z$/, "Z"),
+  windowEnd.toISOString().replace(/\.\d{3}Z$/, "Z")
 );
 console.log(`Found ${leagueEvents.length} league events with live listings in the requested window.`);
 
