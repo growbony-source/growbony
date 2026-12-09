@@ -4,7 +4,7 @@ const SCHEDULE_CONFIG = {
   "promoText": "WORLDWIDE LIVE SPORTS — CHANNELS & APPS BY COUNTRY",
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
-  "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
+  "locationUrl": "https://maps.app.goo.gl/WhDa6zkZXgHGypkR6",
   "generatedAt": "2026-12-09T07:31:10.204Z",
   "source": "TV Guide API · all leagues · live broadcasts through 06:00 ICT"
 };
