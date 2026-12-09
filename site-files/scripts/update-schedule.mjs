@@ -259,7 +259,7 @@ const requestedChannelPatterns = [
   /\bbe\s*in(?:\s*sports?)?\s*\d*/i,
   /\bspotv(?:\s*\d+)?\b/i,
   /\bufc\b|fight\s*pass/i,
-  /\bnba\b/i,
+  /\b(?:w?nba)\b/i,
   /\bmono\s*max\b|\bmonomax\b|\bmommax\b/i,
   /\btrue\s*premier\s*football\s*[3-5]\b/i,
   /\btrue\s*ball\s*thai\s*[1-9]\b/i,
@@ -269,7 +269,13 @@ const requestedChannelPatterns = [
   /\bvolleyball\s*[1-4]\b/i,
   /\btrue\s*tennis\b/i,
   /\bgolf\s*plus\b/i,
-  /\bt[\s-]?sports?(?:\s*7)?\b/i
+  /\bt[\s-]?sports?(?:\s*7)?\b/i,
+  /\bais(?:\s*play(?:\s*(?:all|premium))?)?\b/i,
+  /\bmutv\b/i,
+  /\breal\s*madrid\s*tv\b/i,
+  /\bpremier\s*sports?(?:\s*\d+)?\b/i,
+  /\bw[\s-]?sport\b/i,
+  /\b(?:rajadamnern|petchyindee)\b/i
 ];
 function isRequestedChannel(channelName) {
   const channel = String(channelName || "");
