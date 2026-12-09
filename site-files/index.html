@@ -1716,7 +1716,7 @@
         return Date.UTC(year, month - 1, day, hours, minutes, 0) - 7 * 3600 * 1000;
       }
 
-      // 07:00 ICT ~ 다음 날 06:00 ICT 활성 시간 창 판별
+      // 07:00 ICT ~ 다음 날 07:00 ICT 활성 시간 창 판별
       function isWithin07ToNext06Window(item, nowMs) {
         const matchMs = parseMatchTimestampMs(item.date, item.time);
         if (matchMs === null) return true;
@@ -1729,7 +1729,7 @@
 
         const cycleStartDay = h < 6 ? d - 1 : d;
         const windowStartMs = Date.UTC(y, mo, cycleStartDay, 7, 0, 0) - 7 * 3600 * 1000;
-        const windowEndMs = windowStartMs + 23 * 3600 * 1000; // 07:00 + 23h = 다음 날 06:00
+        const windowEndMs = windowStartMs + 24 * 3600 * 1000; // 07:00 + 24h = 다음 날 07:00
 
         return matchMs >= windowStartMs && matchMs <= windowEndMs;
       }
