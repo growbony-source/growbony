@@ -18,7 +18,6 @@ const allowedChannelIds = new Set(config.allowedChannelIds || []);
 const appsByChannel = config.appsByChannel || {};
 let nextApiRequestAt = 0;
 let apiRequestQueue = Promise.resolve();
-const providerCountries = ["TH", "US", "CA", "AE", "BH", "DZ", "EG", "IQ", "JO", "KW", "LB", "LY", "MA", "OM", "PS", "QA", "SA", "SD", "SY", "TN", "YE"];
 
 function localDateParts(date) {
   const parts = new Intl.DateTimeFormat("en-CA", {
@@ -112,19 +111,10 @@ function isPassEvent(event) {
 }
 
 async function eventsForSubscribedProviders(endpoint) {
-  const events = [];
-  for (const country of providerCountries) {
-    events.push(...await allEvents(endpoint, endpoint.endsWith("upcoming")
-      ? { country, hours: Math.min(168, daysToPublish * 24) }
-      : { country }));
-  }
-  // League Pass and UFC Fight Pass are app subscriptions, so their events
-  // may not be in the venue-market channel guide.
-  const worldwide = await allEvents(endpoint, endpoint.endsWith("upcoming")
+  // Reset collection filters: query all sports and markets globally.
+  return allEvents(endpoint, endpoint.endsWith("upcoming")
     ? { hours: Math.min(168, daysToPublish * 24) }
     : {});
-  events.push(...worldwide.filter(isPassEvent));
-  return events;
 }
 
 async function nbaLeaguePassEvents(today, finalDate) {
@@ -234,11 +224,10 @@ const eventRows = await mapLimit([...uniqueEvents.values()], 4, async (event) =>
   if (eventDate < today || eventDate > finalDate) return null;
   const eventDetail = sport === "NBA"
     ? { data: [] }
-    : await apiGet(`/events/${encodeURIComponent(event.id)}/broadcasts`, sport === "UFC" ? {} : { country: providerCountries.join(",") });
+    : await apiGet(`/events/${encodeURIComponent(event.id)}/broadcasts`);
 
   const broadcasts = (Array.isArray(eventDetail.data) ? eventDetail.data : [])
     .filter(item => item.kind === "live")
-    .filter(item => typeof item.country === "string" && item.country.length > 0)
     .filter(item => typeof item.channel === "string" && item.channel.length > 0)
     .filter(item => !allowedChannelIds.size || allowedChannelIds.has(item.channel));
   if (!broadcasts.length && sport !== "NBA") return null;
@@ -282,7 +271,7 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
     const channelName = details.name || broadcast.channel;
     const isEspnChannel = /\bespn(?:\s*\d+|\s*\+|\s+deportes)?(?:\b|$)/i.test(channelName);
     const service = subscribedService(event, broadcast, channelName);
-    if (!service || service === "NBA League Pass") return null;
+    if (service === "NBA League Pass") return null;
     const mappedApps = /mono\s*max|monomax/i.test(channelName)
       ? []
       : appsByChannel[broadcast.channel] ?? appsByChannel[channelName] ?? [];
