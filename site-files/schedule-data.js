@@ -1,255 +1,15 @@
 // Generated automatically from worldwide live-broadcast listings. Do not edit by hand.
 const SCHEDULE_CONFIG = {
-  "dateText": "TUE, DEC 8 – WED, DEC 9, 2026 (ICT)",
+  "dateText": "WED, DEC 9 – THU, DEC 10, 2026 (ICT)",
   "promoText": "WORLDWIDE LIVE SPORTS — CHANNELS & APPS BY COUNTRY",
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
-  "generatedAt": "2026-12-08T16:05:28.019Z",
+  "generatedAt": "2026-12-09T01:32:47.562Z",
   "source": "TV Guide API · Worldwide live broadcasts"
 };
 
 const SCHEDULE_DATA = [
-  {
-    "id": "ev_77amgc6g",
-    "date": "2026-12-08",
-    "time": "22:49",
-    "sport": "FLOORBALL",
-    "league": "IFF Men's World Floorball Championships 2026",
-    "match": "Sweden vs Germany",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 2",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_gmc0vmxr",
-    "date": "2026-12-08",
-    "time": "23:00",
-    "sport": "SOCCER",
-    "league": "Live Sport",
-    "match": "الغرافة vs النصر",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 3",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_993z1bnh",
-    "date": "2026-12-09",
-    "time": "00:40",
-    "sport": "SOCCER",
-    "league": "(L) UCL",
-    "match": "Villarreal vs Sabah FK",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 3",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_z3mtvrgf",
-    "date": "2026-12-09",
-    "time": "00:45",
-    "sport": "SOCCER",
-    "league": "UEFA Champions League",
-    "match": "Viking vs Feyenoord",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_9eq46aev",
-    "date": "2026-12-09",
-    "time": "00:45",
-    "sport": "SOCCER",
-    "league": "Live Sport",
-    "match": "فياريال vs صباح إف كيه",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 4",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_ght2t11b",
-    "date": "2026-12-09",
-    "time": "00:45",
-    "sport": "SOCCER",
-    "league": "UEFA Champions League",
-    "match": "نادى فيكينج vs فينورد",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 5",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_stvxb60t",
-    "date": "2026-12-09",
-    "time": "01:15",
-    "sport": "SOCCER",
-    "league": "Live Sport",
-    "match": "أهلي جدة vs شباب الأهلي",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 3",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_mp0szj24",
-    "date": "2026-12-09",
-    "time": "02:00",
-    "sport": "SOCCER",
-    "league": "UCL",
-    "match": "Aston Villa vs PSG",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 3",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_20pd8azs",
-    "date": "2026-12-09",
-    "time": "02:45",
-    "sport": "SOCCER",
-    "league": "UEFA Youth League 2026/27",
-    "match": "Bayern vs Slavia Prague",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_6vm25xpy",
-    "date": "2026-12-09",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "Live Sport",
-    "match": "مانشستر يونايتد vs لايبزيج",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 4",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_7m6vt6c0",
-    "date": "2026-12-09",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "UEFA Champions League",
-    "match": "أستون فيلا vs باريس سان جيرمان",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 2",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_nyz0qkcn",
-    "date": "2026-12-09",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "Live Sport",
-    "match": "بايرن ميونيخ vs سلافيا براج",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 5",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_n990drpf",
-    "date": "2026-12-09",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "Live Sport",
-    "match": "ايك اثينا vs جالاتا سراي",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 7",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_d5x49aqs",
-    "date": "2026-12-09",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "Live Sport",
-    "match": "روما vs سبورتنج لشبونة",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 6",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_epwyce1j",
-    "date": "2026-12-09",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "Live Sport",
-    "match": "نابولي vs كلوب بروج",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 8",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
   {
     "id": "nba_0022601229",
     "date": "2026-12-09",
@@ -293,6 +53,230 @@ const SCHEDULE_DATA = [
     "broadcasts": [
       {
         "channel": "beIN Sports 2",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_3jnw791v",
+    "date": "2026-12-10",
+    "time": "00:00",
+    "sport": "SOCCER",
+    "league": "Live Sport",
+    "match": "بالميراس vs ديبورتيفو تولوكا",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 2",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_3kajm6jd",
+    "date": "2026-12-10",
+    "time": "00:40",
+    "sport": "SOCCER",
+    "league": "(L) UCL",
+    "match": "Slovan Bratislava vs Shakhtar",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 3",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_v6bb08t3",
+    "date": "2026-12-10",
+    "time": "00:45",
+    "sport": "SOCCER",
+    "league": "UEFA Champions League",
+    "match": "ريال بيتيس vs كومو",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 4",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_bc7r8q2w",
+    "date": "2026-12-10",
+    "time": "00:45",
+    "sport": "SOCCER",
+    "league": "UEFA Champions League",
+    "match": "سلوفان براتيسلافا vs شاختار دونيتسك",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 5",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_de9mh6m0",
+    "date": "2026-12-10",
+    "time": "02:00",
+    "sport": "SOCCER",
+    "league": "UCL",
+    "match": "Liverpool vs Porto",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 3",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_evr3jpqf",
+    "date": "2026-12-10",
+    "time": "02:55",
+    "sport": "SOCCER",
+    "league": "UEFA Champions League",
+    "match": "Dortmund vs Inter",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 2",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_a812kk08",
+    "date": "2026-12-10",
+    "time": "03:00",
+    "sport": "SOCCER",
+    "league": "Live Sport",
+    "match": "بروسيا دورتموند vs إنتر ميلان",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 4",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_0e01bewr",
+    "date": "2026-12-10",
+    "time": "03:00",
+    "sport": "SOCCER",
+    "league": "UEFA Champions League",
+    "match": "أرسنال vs ريال مدريد",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 1",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_c49fnzme",
+    "date": "2026-12-10",
+    "time": "03:00",
+    "sport": "SOCCER",
+    "league": "Live Sport",
+    "match": "ليفربول vs بورتو",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 3",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_1yp47dma",
+    "date": "2026-12-10",
+    "time": "03:00",
+    "sport": "SOCCER",
+    "league": "Live Sport",
+    "match": "إيندهوفن vs اتلتيكو مدريد",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 5",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_xfhz72dy",
+    "date": "2026-12-10",
+    "time": "03:00",
+    "sport": "SOCCER",
+    "league": "Live Sport",
+    "match": "لاسك لينز vs فنربخشة",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 7",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_4pebtw9y",
+    "date": "2026-12-10",
+    "time": "03:00",
+    "sport": "SOCCER",
+    "league": "Live Sport",
+    "match": "شتوتجارت vs ليل",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 6",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_w7a2z5hs",
+    "date": "2026-12-10",
+    "time": "03:00",
+    "sport": "SOCCER",
+    "league": "Live Sport",
+    "match": "لانس vs جليمت",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 8",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_ctaqd9pn",
+    "date": "2026-12-10",
+    "time": "22:25",
+    "sport": "SOCCER",
+    "league": "UEFA Conference League 2026/27",
+    "match": "Kairat vs Craiova",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports",
         "app": "beIN SPORTS",
         "kind": "live"
       }
