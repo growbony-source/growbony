@@ -13,8 +13,6 @@ if (!apiKey) {
 
 const apiBase = "https://api.tvguideapi.com/v1";
 const timeZone = config.timeZone || "Asia/Bangkok";
-const daysToPublish = Math.max(1, Number(config.daysToPublish) || 7);
-const allowedChannelIds = new Set(config.allowedChannelIds || []);
 const appsByChannel = config.appsByChannel || {};
 let nextApiRequestAt = 0;
 let apiRequestQueue = Promise.resolve();
@@ -104,64 +102,29 @@ async function allEvents(endpoint, query = {}) {
   return events;
 }
 
-function isPassEvent(event) {
-  const league = event.league?.name || event.competition?.name || "";
-  const text = [event.sport, league, event.event, event.name].filter(Boolean).join(" ");
-  return /\bnba\b/i.test(text) || /\b(ufc|mma|mixed martial arts)\b/i.test(text) || /\b(?:2\.?\s*)?bundesliga\b/i.test(text);
-}
-
-async function eventsForSubscribedProviders(endpoint) {
-  // Reset collection filters: query all sports and markets globally.
-  return allEvents(endpoint, endpoint.endsWith("upcoming")
-    ? { hours: Math.min(168, daysToPublish * 24) }
-    : {});
-}
-
-async function nbaLeaguePassEvents(today, finalDate) {
-  const url = "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json";
-  const response = await fetch(url, {
-    headers: {
-      "User-Agent": "Mozilla/5.0 (compatible; KingSportsBarSchedule/1.0)",
-      Referer: "https://www.nba.com/",
-      Accept: "application/json"
-    }
+async function leagueEventsInWindow(leagues, from, to) {
+  const eventsByLeague = await mapLimit(leagues, 4, async league => {
+    if (!league?.id) return [];
+    const events = await allEvents(
+      `/leagues/${encodeURIComponent(league.id)}/events`,
+      { from, to }
+    );
+    return events
+      .filter(event => event.live_on === undefined || Number(event.live_on) > 0)
+      .map(event => ({
+        ...event,
+        league: event.league || {
+          id: league.id,
+          name: league.name,
+          sport: league.sport
+        }
+      }));
   });
-  if (!response.ok) throw new Error(`NBA schedule request failed: HTTP ${response.status}`);
-  const payload = await response.json();
-  const gameDates = payload.leagueSchedule?.gameDates || [];
-  const cutoff = Date.now() - 3 * 60 * 60 * 1000;
-  const games = gameDates.flatMap(group => group.games || []);
-  return games.flatMap(game => {
-    const start = game.gameDateTimeUTC || game.gameTimeUTC;
-    if (!start || (game.gameStatus && game.gameStatus >= 3)) return [];
-    const startDate = new Date(start);
-    if (Number.isNaN(startDate.getTime()) || startDate.getTime() < cutoff) return [];
-    const local = localStart(startDate.toISOString());
-    const date = `${local.year}-${local.month}-${local.day}`;
-    if (date < today || date > finalDate) return [];
-    const teamName = team => [team?.teamCity, team?.teamName].filter(Boolean).join(" ");
-    const event = {
-      id: `nba_${game.gameId}`,
-      sport: "NBA",
-      league: { name: "NBA Regular Season" },
-      home: teamName(game.homeTeam),
-      away: teamName(game.awayTeam),
-      start: startDate.toISOString()
-    };
-    return [{ event, sport: "NBA", date, time: `${local.hour}:${local.minute}`, broadcasts: [{ channel: "NBA League Pass", country: "TH", kind: "live" }] }];
-  });
-}
-
-async function allLiveEvents() {
-  return eventsForSubscribedProviders("/events/live");
-}
-
-async function allUpcomingEvents() {
-  const events = [];
-  for (let offset = 0; offset < daysToPublish; offset++) {
-    events.push(...await allEvents("/events", { date: dateAtOffset(offset) }));
+  const uniqueEvents = new Map();
+  for (const event of eventsByLeague.flat()) {
+    if (event?.id) uniqueEvents.set(event.id, event);
   }
-  return events;
+  return [...uniqueEvents.values()];
 }
 
 async function mapLimit(values, limit, fn) {
@@ -209,33 +172,39 @@ function subscribedService(event, broadcast, channelName) {
   return "";
 }
 
-// Pull both already-live fixtures and upcoming fixtures with broadcasts worldwide.
+// Collect every league in the API, then request its events only in the
+// run-time-to-next-day-06:00 ICT window. The API expects UTC timestamps.
 const today = dateAtOffset(0);
-const finalDate = dateAtOffset(daysToPublish - 1);
-const uniqueEvents = new Map();
-for (const event of [...await allLiveEvents(), ...await allUpcomingEvents()]) {
-  if (event?.id) uniqueEvents.set(event.id, event);
+const finalDate = dateAtOffset(1);
+const windowStart = new Date();
+const windowEnd = new Date(`${finalDate}T06:00:00+07:00`);
+if (windowStart >= windowEnd) {
+  throw new Error("The scheduled run must occur before 06:00 Pattaya time.");
 }
+const allLeagues = await allEvents("/leagues");
+console.log(`Loaded ${allLeagues.length} leagues from TV Guide API.`);
+const leagueEvents = await leagueEventsInWindow(
+  allLeagues,
+  windowStart.toISOString(),
+  windowEnd.toISOString()
+);
+console.log(`Found ${leagueEvents.length} league events with live listings in the requested window.`);
 
-const eventRows = await mapLimit([...uniqueEvents.values()], 4, async (event) => {
+const eventRows = await mapLimit(leagueEvents, 4, async (event) => {
   const sport = displaySport(event);
   const programLabel = [event.league?.name, event.event, event.name].filter(Boolean).join(" ");
-  if (/\b(kick[ -]?off|pre[ -]?match|press conference)\b/i.test(programLabel)) return null;
+  if (/\\b(kick[ -]?off|pre[ -]?match|press conference)\\b/i.test(programLabel)) return null;
   const startIso = event.start;
   if (!startIso) return null;
+  const startTime = new Date(startIso);
+  if (Number.isNaN(startTime.getTime()) || startTime < windowStart || startTime > windowEnd) return null;
   const local = localStart(startIso);
   const eventDate = `${local.year}-${local.month}-${local.day}`;
-  if (eventDate < today || eventDate > finalDate) return null;
-  const eventDetail = sport === "NBA"
-    ? { data: [] }
-    : await apiGet(`/events/${encodeURIComponent(event.id)}/broadcasts`);
-
+  const eventDetail = await apiGet(`/events/${encodeURIComponent(event.id)}/broadcasts`);
   const broadcasts = (Array.isArray(eventDetail.data) ? eventDetail.data : [])
     .filter(item => item.kind === "live")
-    .filter(item => typeof item.channel === "string" && item.channel.length > 0)
-    .filter(item => !allowedChannelIds.size || allowedChannelIds.has(item.channel));
-  if (!broadcasts.length && sport !== "NBA") return null;
-
+    .filter(item => typeof item.channel === "string" && item.channel.length > 0);
+  if (!broadcasts.length) return null;
   return {
     event,
     sport,
@@ -244,43 +213,11 @@ const eventRows = await mapLimit([...uniqueEvents.values()], 4, async (event) =>
     broadcasts
   };
 });
+const rows = eventRows.filter(Boolean);
 
-const nbaRows = await nbaLeaguePassEvents(today, finalDate);
-const nbaKeys = new Set(nbaRows.map(row => `${row.date}|${row.event.home.toLowerCase()}|${row.event.away.toLowerCase()}`));
-const rows = [
-  ...eventRows.filter(Boolean).filter(row => row.sport !== "NBA" || !nbaKeys.has(`${row.date}|${row.event.home.toLowerCase()}|${row.event.away.toLowerCase()}`)),
-  ...nbaRows
-];
 const channelIds = [...new Set(rows.flatMap(row => row.broadcasts.map(item => item.channel).filter(channel => typeof channel === "string" && channel.startsWith("ch_"))))];
 const channelDetails = new Map();
 const unavailableChannels = new Set();
-const requestedChannelPatterns = [
-  /\bespn(?=\s|[+0-9]|$)/i,
-  /\bbe\s*in(?:\s*sports?)?\s*\d*/i,
-  /\bspotv(?:\s*\d+)?\b/i,
-  /\bufc\b|fight\s*pass/i,
-  /\b(?:w?nba)\b/i,
-  /\bmono\s*max\b|\bmonomax\b|\bmommax\b/i,
-  /\btrue\s*premier\s*football\s*[3-5]\b/i,
-  /\btrue\s*ball\s*thai\s*[1-9]\b/i,
-  /\bfifa\s*(?:\+|plus)(?=\s|$)/i,
-  /\btrue\s*sports\s*(?:[1-5]|7)\b/i,
-  /\bmoto\s?gp\s*[12]?\b/i,
-  /\bvolleyball\s*[1-4]\b/i,
-  /\btrue\s*tennis\b/i,
-  /\bgolf\s*plus\b/i,
-  /\bt[\s-]?sports?(?:\s*7)?\b/i,
-  /\bais(?:\s*play(?:\s*(?:all|premium))?)?\b/i,
-  /\bmutv\b/i,
-  /\breal\s*madrid\s*tv\b/i,
-  /\bpremier\s*sports?(?:\s*\d+)?\b/i,
-  /\bw[\s-]?sport\b/i,
-  /\b(?:rajadamnern|petchyindee)\b/i
-];
-function isRequestedChannel(channelName) {
-  const channel = String(channelName || "");
-  return requestedChannelPatterns.some(pattern => pattern.test(channel));
-}
 await mapLimit(channelIds, 4, async (id) => {
   try {
     const response = await apiGet(`/channels/${encodeURIComponent(id)}`);
@@ -300,10 +237,8 @@ const schedule = rows.flatMap(({ event, sport, date, time, broadcasts }) => {
   const eventChannels = broadcasts.filter(broadcast => !unavailableChannels.has(broadcast.channel)).map(broadcast => {
     const details = channelDetails.get(broadcast.channel) || {};
     const channelName = details.name || broadcast.channel;
-    if (!isRequestedChannel(channelName)) return null;
     const isEspnChannel = /\bespn(?:\s*\d+|\s*\+|\s+deportes)?(?:\b|$)/i.test(channelName);
     const service = subscribedService(event, broadcast, channelName);
-    if (service === "NBA League Pass") return null;
     const mappedApps = /mono\s*max|monomax/i.test(channelName)
       ? []
       : appsByChannel[broadcast.channel] ?? appsByChannel[channelName] ?? [];
@@ -347,7 +282,7 @@ const scheduleConfig = {
   qrImagePath: "qr-code.jpg?v=2",
   locationUrl: "https://maps.app.goo.gl/BbZW4JZdYkgLx1k67",
   generatedAt: new Date().toISOString(),
-  source: "TV Guide API · Worldwide live broadcasts"
+  source: "TV Guide API · all leagues · live broadcasts through 06:00 ICT"
 };
 
 const output = `// Generated automatically from worldwide live-broadcast listings. Do not edit by hand.\nconst SCHEDULE_CONFIG = ${JSON.stringify(scheduleConfig, null, 2)};\n\nconst SCHEDULE_DATA = ${JSON.stringify(schedule, null, 2)};\n`;

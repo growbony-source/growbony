@@ -1,13 +1,13 @@
 # Daily sports broadcast updates
 
-The site refreshes live sports listings from Thailand and the United States, including ESPN broadcasts listed in US schedules. The updater keeps only broadcasts marked `live`, resolves channel names, and writes `schedule-data.js`. The browser never receives the API key.
+The updater first reads the full league list from TV Guide API `/v1/leagues`, then requests each league's events through `/v1/leagues/{id}/events`. It keeps events that have live channel listings and includes only broadcasts whose kind is `live`.
+
+Each run collects from its execution time until 06:00 the next day in Pattaya time (Asia/Bangkok). No sport, league, country, or channel allow-list is active; leagues can be excluded later when requested.
 
 ## Set up once
 
-1. Create a GitHub repository and put the contents of `site-files/` at the repository's `site-files/` path. Keep `.github/workflows/update-sports-schedule.yml` at the repository root.
-2. In GitHub repository settings, add an Actions secret named `TVG_KEY` with the TV Guide API key. Upcoming events and event broadcast endpoints require the provider's Live plan; the provider currently lists it at $39/month. Do not put the key in a public file or in `broadcast-config.json`.
-3. The Render static site publishes `site-files/`. This service uses a public Git repository URL, so pushes do not trigger Render auto-deploys. Copy the service's private Deploy Hook from Render Settings and add it in GitHub repository Actions secrets as `RENDER_DEPLOY_HOOK`. The workflow calls that hook after it commits changed schedule data. Never put the hook URL in a public file.
-4. Optionally add the venue's actual broadcast channel IDs to `allowedChannelIds` in `broadcast-config.json` to show only channels the bar receives. An empty list means all live TV listings returned for configured provider countries.
-5. Populate `appsByChannel` with verified app names, keyed by channel ID or exact channel name, for example `{ "ch_example": ["Verified app name"] }`. The provider returns TV channel IDs and names; it does not guarantee an app/platform mapping for every stream. Keep app mappings verified against the bar's actual subscriptions.
-
-The GitHub Actions workflow runs daily at 07:15 Pattaya time and can also be started manually from the Actions tab. If the API request fails, it exits before replacing the existing schedule. Both `TVG_KEY` and `RENDER_DEPLOY_HOOK` must be configured as repository Actions secrets for automatic data refresh and publishing.
+1. Keep this file at `site-files/AUTOMATION.md` and `.github/workflows/update-sports-schedule.yml` at the repository root.
+2. In GitHub repository settings, store the paid TV Guide API key as the Actions secret `TVG_KEY`. The browser never receives this key. Do not put it in a public file or in `broadcast-config.json`.
+3. Store the Render private deploy hook as the Actions secret `RENDER_DEPLOY_HOOK`. The workflow calls it after it commits changed schedule data. Never put the hook URL in a public file.
+4. The GitHub Actions workflow runs daily at 06:30 Pattaya time (23:30 UTC) and can also be started manually. A manual run uses its own start time and the following day's 06:00 ICT cutoff.
+5. If the API request fails, the workflow exits before replacing the existing schedule. Both secrets must be configured for automatic refresh and publishing.

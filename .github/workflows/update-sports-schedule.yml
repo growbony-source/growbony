@@ -7,7 +7,7 @@ on:
       - "site-files/scripts/update-schedule.mjs"
       - "site-files/broadcast-config.json"
   schedule:
-    - cron: "15 0 * * *" # 07:15 Pattaya time (UTC+7)
+    - cron: "30 23 * * *" # 06:30 Pattaya time (UTC+7)
   workflow_dispatch:
 
 permissions:
@@ -38,7 +38,7 @@ jobs:
           else
             echo "configured=false" >> "$GITHUB_OUTPUT"
           fi
-      - name: Refresh subscribed live broadcasts
+      - name: Refresh live broadcasts through next-day 06:00 ICT
         if: steps.api-key.outputs.configured == 'true'
         env:
           TVG_KEY: ${{ secrets.TVG_KEY }}
