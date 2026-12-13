@@ -299,7 +299,7 @@ async function routes(req, res) {
     }
     if (req.method === "GET" && route === "/api/schedule") return send(res, 200, await getState("schedule", { config: {}, data: [] }), { "Cache-Control": "public, max-age=30" });
     if (req.method === "GET" && route === "/schedule-data.js") {
-      const data = await getState("schedule", { config: {}, data: [] });
+      const data = pool ? await getState("schedule", { config: {}, data: [] }) : parseScheduleJs(await fs.readFile(path.join(rootDir, "site-files", "schedule-data.js"), "utf8"));
       res.writeHead(200, { "Content-Type": "application/javascript; charset=utf-8", "Cache-Control": "no-store", "Access-Control-Allow-Origin": "*" });
       return res.end("const SCHEDULE_CONFIG = " + JSON.stringify(data.config || {}) + ";\nconst SCHEDULE_DATA = " + JSON.stringify(data.data || []) + ";");
     }
