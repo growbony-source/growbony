@@ -1,39 +1,22 @@
 // Generated automatically from worldwide live-broadcast listings. Do not edit by hand.
 const SCHEDULE_CONFIG = {
-  "dateText": "SAT, DEC 12 – SUN, DEC 13, 2026 (ICT)",
+  "dateText": "SUN, DEC 13 – MON, DEC 14, 2026 (ICT)",
   "promoText": "WORLDWIDE LIVE SPORTS — CHANNELS & APPS BY COUNTRY",
   "siteUrl": "https://kingsportsbar.com",
   "qrImagePath": "qr-code.jpg?v=2",
   "locationUrl": "https://maps.app.goo.gl/WhDa6zkZXgHGypkR6",
-  "generatedAt": "2026-12-12T00:31:00.012Z",
+  "generatedAt": "2026-12-13T00:38:17.882Z",
   "source": "TV Guide API · all leagues · live broadcasts through 06:00 ICT"
 };
 
 const SCHEDULE_DATA = [
   {
-    "id": "ev_ff1eq00b",
-    "date": "2026-12-12",
-    "time": "08:00",
-    "sport": "SPORT",
-    "league": "UŽIVO",
-    "match": "BOKS BKFC 97 Bryce Henry vs Clay Collard",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Fight",
-        "country": "RS",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_1qnjr623",
-    "date": "2026-12-12",
-    "time": "08:20",
+    "id": "ev_wgb0b7t2",
+    "date": "2026-12-13",
+    "time": "08:05",
     "sport": "HANDBALL",
     "league": "Чемпионат Европы. Женщины",
-    "match": "Германия vs Польша",
+    "match": "Венгрия vs Румыния",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -45,254 +28,16 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_sbsjmswj",
-    "date": "2026-12-12",
+    "id": "ev_pye36zeh",
+    "date": "2026-12-13",
     "time": "08:30",
-    "sport": "SPORT",
-    "league": "Test",
-    "match": "AUS vs NZL First Test Day 4 Pre Game",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Fox Cricket",
-        "country": "AU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_c7ynmg8s",
-    "date": "2026-12-12",
-    "time": "08:30",
-    "sport": "SPORT",
-    "league": "Saudi Pro League",
-    "match": "Al Kholood vs Al Hilal",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "DAZN 2",
-        "country": "GB",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_164d5bbs",
-    "date": "2026-12-12",
-    "time": "09:20",
-    "sport": "SPORT",
-    "league": "Test",
-    "match": "AUS vs NZL First Test Day 4 S1",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Fox Cricket",
-        "country": "AU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_ee5mazp4",
-    "date": "2026-12-12",
-    "time": "09:55",
-    "sport": "TENNIS",
-    "league": "Tennis",
-    "match": "ATP Tour vs Boss Open",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Ziggo Sport 4",
-        "country": "NL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_tssqh8nv",
-    "date": "2026-12-12",
-    "time": "09:55",
-    "sport": "SPORT",
-    "league": "Australian A-League Men",
-    "match": "A-League Men 26/27 MW 8 Auckland FC vs Sydney FC",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "SPOTV",
-        "country": "ID",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_ggrdfyny",
-    "date": "2026-12-12",
-    "time": "10:00",
-    "sport": "HANDBALL",
-    "league": "Чемпионат Европы. Женщины",
-    "match": "Нидерланды vs Франция",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Match! Igra",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_f5f0k4mk",
-    "date": "2026-12-12",
-    "time": "10:00",
-    "sport": "ICE HOCKEY",
-    "league": "ПРЯКО, NHL",
-    "match": "Сан Хосе Шаркс vs Лос Анджелис Кингс",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Max Sport 2",
-        "country": "BG",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_b9pd3pdh",
-    "date": "2026-12-12",
-    "time": "10:00",
-    "sport": "ICE HOCKEY",
-    "league": "ECHL Hockey",
-    "match": "Toledo Walleye vs Tahoe Knight Monsters",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "FloHockey",
-        "country": "US",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_vnt44k1t",
-    "date": "2026-12-12",
-    "time": "12:00",
-    "sport": "SPORT",
-    "league": "Test",
-    "match": "AUS vs NZL First Test Day 4 S2",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Fox Cricket",
-        "country": "AU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_edjrbff7",
-    "date": "2026-12-12",
-    "time": "13:00",
-    "sport": "SPORT",
-    "league": "Australian A-League Men",
-    "match": "CC Mariners vs Brisbane Roar",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "TNT Sports 2",
-        "country": "GB",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_1508ecj3",
-    "date": "2026-12-12",
-    "time": "14:00",
-    "sport": "SOCCER",
-    "league": "LALIGA HYPERMOTION (T26/27)",
-    "match": "FC Andorra vs RCD Mallorca",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "LaLiga Hypermotion",
-        "country": "ES",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_hc2w8835",
-    "date": "2026-12-12",
-    "time": "14:20",
-    "sport": "SPORT",
-    "league": "Test",
-    "match": "AUS vs NZL First Test Day 4 S3",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Fox Cricket",
-        "country": "AU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_kg89fha8",
-    "date": "2026-12-12",
-    "time": "14:20",
-    "sport": "SPORT",
-    "league": "Nordijska kombinacija",
-    "match": "Svetski kup vs Val di Fieme : HS106",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Eurosport 2",
-        "country": "FR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_26v2vp0g",
-    "date": "2026-12-12",
-    "time": "15:15",
-    "sport": "ICE HOCKEY",
-    "league": "ECHL Hockey",
-    "match": "South Carolina Stingrays vs Atlanta Gladiators",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "FloHockey",
-        "country": "US",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_tqa4zkap",
-    "date": "2026-12-12",
-    "time": "15:25",
     "sport": "BASKETBALL",
-    "league": "Чемпионат Австралии. Прямая трансляция",
-    "match": "Мельбурн Юнайтед vs Тасмания Джекджамперс",
+    "league": "Баскетбол - НБА",
+    "match": "Майами Хит vs Нью-Йорк Никс",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Start Triumf",
+        "channel": "Setanta Sports 2",
         "country": "RU",
         "app": "",
         "kind": "live"
@@ -300,86 +45,12 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_4nnwapnq",
-    "date": "2026-12-12",
-    "time": "15:30",
-    "sport": "SPORT",
-    "league": "Australian A-League Men",
-    "match": "Melbourne vs v Newcastle Jets",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "TNT Sports 2",
-        "country": "GB",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_9mp1petj",
-    "date": "2026-12-12",
-    "time": "15:40",
-    "sport": "SPORT",
-    "league": "Australian A-League Men",
-    "match": "Melbourne Victory vs Newcastle United Jets, A-League",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sportdigital FUSSBALL",
-        "country": "DE",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_2wcva7s6",
-    "date": "2026-12-12",
-    "time": "15:45",
-    "sport": "SPORT",
-    "league": "Alpsko skijanje",
-    "match": "Svetski kup vs Val d'Iser : Veleslalom, Trka 1",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Eurosport 1",
-        "country": "FR",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Eurosport",
-        "country": "IN",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_36dzqz0c",
-    "date": "2026-12-12",
-    "time": "16:00",
-    "sport": "SOCCER",
-    "league": "LALIGA HYPERMOTION (T26/27)",
-    "match": "Granada CF vs CD Tenerife",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "LaLiga Hypermotion",
-        "country": "ES",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_6tsj7css",
-    "date": "2026-12-12",
-    "time": "17:00",
+    "id": "ev_56nxfnmg",
+    "date": "2026-12-13",
+    "time": "08:30",
     "sport": "SPORT",
     "league": "Μπάσκετ",
-    "match": "Μπάντιρμα vs Φενέρμπαχτσε",
+    "match": "Μαϊάμι Χιτ vs Νιου Γιορκ Νικς",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -391,46 +62,345 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_my97jvnj",
-    "date": "2026-12-12",
-    "time": "17:30",
-    "sport": "SPORT",
-    "league": "Snowboard",
-    "match": "Zawody Pucharu Świata w Breuil-Cervinii vs cross",
+    "id": "ev_qkjyefgm",
+    "date": "2026-12-13",
+    "time": "08:30",
+    "sport": "NBA",
+    "league": ". NBA",
+    "match": "მაიამი vs ნიუ იორკი",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Eurosport 2",
-        "country": "FR",
+        "channel": "NBA League Pass",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Setanta Sports 3",
+        "country": "GE",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Setanta Sports Georgia",
+        "country": "GE",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_801zvkfx",
-    "date": "2026-12-12",
-    "time": "17:50",
+    "id": "ev_svkhp7es",
+    "date": "2026-12-13",
+    "time": "08:30",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "Miami vs New York",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cytavision Sports 6",
+        "country": "CY",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_phk57jds",
+    "date": "2026-12-13",
+    "time": "08:30",
+    "sport": "SPORT",
+    "league": "Test",
+    "match": "AUS vs NZL First Test Day 5 Pre Game",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Fox Cricket",
+        "country": "AU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_wnqsryrf",
+    "date": "2026-12-13",
+    "time": "08:30",
+    "sport": "NBA",
+    "league": "Basketball - NBA",
+    "match": "Knicks vs Heat",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "NBA League Pass",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "ESPN2",
+        "country": "AU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_zrx22vgw",
+    "date": "2026-12-13",
+    "time": "08:30",
+    "sport": "NBA",
+    "league": "Basketball - NBA",
+    "match": "Knicks vs Heat",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "NBA League Pass",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "ESPN2",
+        "country": "AU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_sx1dd4vz",
+    "date": "2026-12-13",
+    "time": "09:00",
+    "sport": "ICE HOCKEY",
+    "league": "ECHL Hockey",
+    "match": "Adirondack Thunder vs New Mexico Goatheads",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "FloHockey",
+        "country": "US",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_pp2mxrgp",
+    "date": "2026-12-13",
+    "time": "09:00",
+    "sport": "UFC",
+    "league": "UFC 335 в Парадайсе, США",
+    "match": "Чарльз Оливейра vs Диего Лопес",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Setanta Sports 1",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Setanta Sports Ukraine",
+        "country": "UA",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_c340z651",
+    "date": "2026-12-13",
+    "time": "09:20",
+    "sport": "SPORT",
+    "league": "Test",
+    "match": "AUS vs NZL First Test Day 5 S1",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Fox Cricket",
+        "country": "AU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_7pdjmhnv",
+    "date": "2026-12-13",
+    "time": "09:30",
     "sport": "SOCCER",
-    "league": "Siatkówka kobiet - TAURON Liga Kobiet - mecz",
-    "match": "KS DevelopRes Rzeszów vs PGE Budowlani Łódź",
+    "league": "Voetbal",
+    "match": "LaLiga Real Betis vs Racing Santander",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Polsat Sport 1",
-        "country": "PL",
+        "channel": "Ziggo Sport 2",
+        "country": "NL",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_m0r829xb",
-    "date": "2026-12-12",
-    "time": "18:00",
+    "id": "ev_0x508g63",
+    "date": "2026-12-13",
+    "time": "09:44",
+    "sport": "SOCCER",
+    "league": "Voetbal",
+    "match": "Eredivisie FC Utrecht vs Fortuna Sittard",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "ESPN 3",
+        "country": "NL",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_y54b6hkt",
+    "date": "2026-12-13",
+    "time": "10:00",
+    "sport": "HANDBALL",
+    "league": "Чемпионат Европы. Женщины",
+    "match": "Дания vs Норвегия",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Match! Igra",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_dcszefjj",
+    "date": "2026-12-13",
+    "time": "10:00",
+    "sport": "ICE HOCKEY",
+    "league": "ПРЯКО, NHL",
+    "match": "Сиатъл Кракен vs Нешвил Предатърс",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Max Sport 1",
+        "country": "BG",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_shpk3ntz",
+    "date": "2026-12-13",
+    "time": "10:30",
     "sport": "SPORT",
-    "league": "Biatlon",
-    "match": "Svetski kup vs Le Grand Bornand : Potera",
+    "league": "EFL",
+    "match": "Stoke City vs West Brom",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Sky Sports Football",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_hb7095v6",
+    "date": "2026-12-13",
+    "time": "11:30",
+    "sport": "SOCCER",
+    "league": "Αμερικάνικο Ποδόσφαιρο",
+    "match": "Patriots vs Μινεσότα Βίκινγκς",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "NFL Network",
+        "country": "US",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_1x5nvc3f",
+    "date": "2026-12-13",
+    "time": "12:00",
+    "sport": "SPORT",
+    "league": "Test",
+    "match": "AUS vs NZL First Test Day 5 S2",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Fox Cricket",
+        "country": "AU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_92p07ez3",
+    "date": "2026-12-13",
+    "time": "13:00",
+    "sport": "SPORT",
+    "league": "МХЛ. Прямая трансляция",
+    "match": "\"Сибирские Снайперы\" vs \"Омские Ястребы\"",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "OTS",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_2n5zm7cv",
+    "date": "2026-12-13",
+    "time": "14:20",
+    "sport": "SPORT",
+    "league": "Test",
+    "match": "AUS vs NZL First Test Day 5 S3",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Fox Cricket",
+        "country": "AU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_6wqzz7ze",
+    "date": "2026-12-13",
+    "time": "15:00",
+    "sport": "SPORT",
+    "league": "Australian A-League Men",
+    "match": "Western Sydney vs Wellington",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "TNT Sports 4",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_mjbcpmd9",
+    "date": "2026-12-13",
+    "time": "15:05",
+    "sport": "SPORT",
+    "league": "Nordijska kombinacija",
+    "match": "Svetski kup vs Val di Fieme : HS106 tim, Mešovito",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -448,12 +418,447 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_xxfhyra2",
-    "date": "2026-12-12",
+    "id": "ev_bzwqh35w",
+    "date": "2026-12-13",
+    "time": "15:15",
+    "sport": "CRICKET",
+    "league": "International Cricket",
+    "match": "India vs Sri Lanka",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Fox Sports 505",
+        "country": "AU",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sky Sport 2",
+        "country": "NZ",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "TNT Sports 2",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_t0f8nk33",
+    "date": "2026-12-13",
+    "time": "15:55",
+    "sport": "SPORT",
+    "league": "Alpsko skijanje",
+    "match": "Svetski kup vs Val d'Iser : Slalom, Trka 1",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Eurosport 1",
+        "country": "FR",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Eurosport",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_fkxcmck5",
+    "date": "2026-12-13",
+    "time": "16:00",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "Dubai vs Ilirija",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 1",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_r3rtydkm",
+    "date": "2026-12-13",
+    "time": "16:30",
+    "sport": "SPORT",
+    "league": "ILT20",
+    "match": "MI Emirates vs Capitals",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "TNT Sports 6",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_nkpgh3rd",
+    "date": "2026-12-13",
+    "time": "16:50",
+    "sport": "HANDBALL",
+    "league": "Суперлига. Мужчины. Прямая трансляция",
+    "match": "Пермские медведи vs Чеховские медведи",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Futbolnyy",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_3c38th1n",
+    "date": "2026-12-13",
+    "time": "16:50",
+    "sport": "SPORT",
+    "league": "Test",
+    "match": "AUS vs NZL Day 5 Wrap",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Fox Cricket",
+        "country": "AU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_d6g1pnbc",
+    "date": "2026-12-13",
+    "time": "17:00",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "Turk Telekom vs Trabzonspor",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 2",
+        "country": "RS",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_f6mt05hd",
+    "date": "2026-12-13",
+    "time": "17:45",
+    "sport": "SOCCER",
+    "league": "Liga Endesa (T26/27)",
+    "match": "Joventut vs Obradoiro",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Esport3",
+        "country": "ES",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_dsmm8yc3",
+    "date": "2026-12-13",
+    "time": "17:50",
+    "sport": "SOCCER",
+    "league": "Liga F (T26/27)",
+    "match": "Granada vs Athletic",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "DAZN 2",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_qenqq8r7",
+    "date": "2026-12-13",
+    "time": "17:50",
+    "sport": "SOCCER",
+    "league": "Liga F (T26/27)",
+    "match": "Real Sociedad vs Atlético de Madrid",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Movistar Plus+",
+        "country": "ES",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "DAZN 1",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_qvgxfmkg",
+    "date": "2026-12-13",
+    "time": "17:55",
+    "sport": "BASKETBALL",
+    "league": "Единая лига ВТБ",
+    "match": "Локомотив-Кубань vs Уралмаш",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Match!",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_p3aacsby",
+    "date": "2026-12-13",
+    "time": "18:00",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "OLYMPIACOS vs PAOK",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 1",
+        "country": "RS",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_hmnb1170",
+    "date": "2026-12-13",
+    "time": "18:00",
+    "sport": "SOCCER",
+    "league": "Liga Endesa (T26/27)",
+    "match": "Bilbao Basket vs Basket Zaragoza",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Aragon TV",
+        "country": "ES",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_jv64zbff",
+    "date": "2026-12-13",
+    "time": "18:00",
+    "sport": "SPORT",
+    "league": "Biatlon",
+    "match": "Svetski kup vs Le Grand Bornand : Grupni start",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Eurosport 1",
+        "country": "FR",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Eurosport",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_j9q1ce15",
+    "date": "2026-12-13",
+    "time": "18:10",
+    "sport": "SOCCER",
+    "league": "Dutch Eredivisie",
+    "match": "PSV Eindhoven vs Telstar, Eredivisie",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Sportdigital FUSSBALL",
+        "country": "DE",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_3wj21paj",
+    "date": "2026-12-13",
+    "time": "18:15",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "Korona vs Jagiellonia",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 4",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_ex4jrb3r",
+    "date": "2026-12-13",
+    "time": "18:23",
+    "sport": "SOCCER",
+    "league": "Serie A",
+    "match": "Lazio vs AS Roma",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "DAZN 1",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Fubo Sports Network 2",
+        "country": "US",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_jst1dnj8",
+    "date": "2026-12-13",
+    "time": "18:25",
+    "sport": "SOCCER",
+    "league": "Serie A",
+    "match": "Lazio vs Roma",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cytavision Sports 4",
+        "country": "CY",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Arena Sport 1",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Zona DAZN",
+        "country": "IT",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Prima Sport 1",
+        "country": "RO",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "TNT Sports 3",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "SuperSport Football",
+        "country": "ZA",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "SuperSport Variety 2",
+        "country": "ZA",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_eqf7f46y",
+    "date": "2026-12-13",
+    "time": "18:25",
+    "sport": "SOCCER",
+    "league": "Serie A 26/27",
+    "match": "LAZ vs ROM",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "SuperSport Maximo 1",
+        "country": "ZA",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_5hshey0c",
+    "date": "2026-12-13",
+    "time": "18:30",
+    "sport": "SPORT",
+    "league": "Серия А",
+    "match": "\"Лацио\" vs \"Рома\"",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Max Sport 3",
+        "country": "BG",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_wbqd0nrj",
+    "date": "2026-12-13",
     "time": "18:30",
     "sport": "SOCCER",
-    "league": "EFL",
-    "match": "Stoke City vs West Brom",
+    "league": "Ποδόσφαιρο",
+    "match": "Λάτσιο vs Ρόμα",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Magenta Sport",
+        "country": "DE",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Cosmote Sport 1",
+        "country": "GR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_a4rafe7d",
+    "date": "2026-12-13",
+    "time": "18:30",
+    "sport": "SOCCER",
+    "league": "WSL",
+    "match": "Palace vs Man City",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -475,6 +880,12 @@ const SCHEDULE_DATA = [
         "kind": "live"
       },
       {
+        "channel": "Sky One",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      },
+      {
         "channel": "Sky Sports Football",
         "country": "GB",
         "app": "",
@@ -489,126 +900,46 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_7xswm8q8",
-    "date": "2026-12-12",
-    "time": "18:30",
-    "sport": "SOCCER",
-    "league": "Koszykówka mężczyzn - PGE Basket Liga - mecz",
-    "match": "Górnik Zamek Książ Wałbrzych vs WKS Śląsk Wrocław",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Polsat Sport 2",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_ynwhefsj",
-    "date": "2026-12-12",
-    "time": "18:30",
-    "sport": "SPORT",
-    "league": "2. BL",
-    "match": "Hertha BSC vs SV Darmstadt 98, 15",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sport Top Event",
-        "country": "DE",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_3rvpsesa",
-    "date": "2026-12-12",
-    "time": "18:55",
-    "sport": "VOLLEYBALL",
-    "league": "Чемпионат России. Рольф Суперлига. Мужчины. Прямая трансляция",
-    "match": "\"Локомотив\" vs \"Зенит-Казань\"",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Match! Planeta",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Match!",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_pcaxs3ct",
-    "date": "2026-12-12",
-    "time": "18:55",
-    "sport": "SPORT",
-    "league": "ALM",
-    "match": "Auckland FC vs Sydney FC",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "myTV SUPER Live Soccer 3",
-        "country": "HK",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "TNT Sports 2",
-        "country": "GB",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_vxnemmet",
-    "date": "2026-12-12",
+    "id": "ev_6yqttttr",
+    "date": "2026-12-13",
     "time": "19:00",
     "sport": "SPORT",
     "league": "Uživo",
-    "match": "Kiel vs Hannover",
+    "match": "Crvena zvezda vs Borac",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Arena Sport 2",
-        "country": "RS",
+        "channel": "Arena Sport 3",
+        "country": "HR",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_zxcbh64m",
-    "date": "2026-12-12",
+    "id": "ev_spnr5rcj",
+    "date": "2026-12-13",
     "time": "19:00",
-    "sport": "SOCCER",
-    "league": "Resúmenes LALIGA HyperMotion (T26/27)",
-    "match": "UD Almería vs Albacete BP",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "BSK vs Borac",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "LaLiga Hypermotion",
-        "country": "ES",
+        "channel": "Arena Sport 10",
+        "country": "HR",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_5svgy4tz",
-    "date": "2026-12-12",
+    "id": "ev_wvbft9gy",
+    "date": "2026-12-13",
     "time": "19:00",
     "sport": "SPORT",
     "league": "Alpsko skijanje",
-    "match": "Svetski kup vs Val d'Iser : Veleslalom, Trka 2",
+    "match": "Svetski kup vs Val d'Iser : Slalom, Trka 2",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -626,16 +957,80 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_qp6526sf",
-    "date": "2026-12-12",
+    "id": "ev_8j7x5asb",
+    "date": "2026-12-13",
     "time": "19:15",
-    "sport": "CRICKET",
-    "league": "1st T20",
-    "match": "South Africa vs Bangladesh; T20 Cricket",
+    "sport": "SOCCER",
+    "league": "Labdarúgás - OTP Bank Liga",
+    "match": "ZTE FC vs Kispest-Honvéd FC mérkőzés",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Eurosport",
+        "channel": "M4 Sport",
+        "country": "HU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_s1kyfcgq",
+    "date": "2026-12-13",
+    "time": "19:30",
+    "sport": "SPORT",
+    "league": "Champions Cup",
+    "match": "Exeter vs Connacht",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Premier Sports 2",
+        "country": "IE",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_qvjymt3j",
+    "date": "2026-12-13",
+    "time": "19:30",
+    "sport": "CRICKET",
+    "league": "1st ODI",
+    "match": "India vs Sri Lanka-One-Day International Cricket",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Star Sports 2",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Star Sports 2 Hindi",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Star Sports 2 Kannada",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Star Sports 2 Tamil",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Star Sports 2 Telugu",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Tata Sky 4K",
         "country": "IN",
         "app": "",
         "kind": "live"
@@ -643,136 +1038,67 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_ypryfhnt",
-    "date": "2026-12-12",
-    "time": "19:25",
-    "sport": "SOCCER",
-    "league": "EFL 26/27",
-    "match": "STO vs WBA",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "SuperSport Maximo 1",
-        "country": "ZA",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_cj2rz08x",
-    "date": "2026-12-12",
-    "time": "19:25",
-    "sport": "SOCCER",
-    "league": "EFL 26/27",
-    "match": "Stoke vs West Brom",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "SuperSport Variety 4",
-        "country": "ZA",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_wqv1t6m1",
-    "date": "2026-12-12",
+    "id": "ev_ppph9j6m",
+    "date": "2026-12-13",
     "time": "19:30",
     "sport": "SOCCER",
-    "league": "Ποδόσφαιρο",
-    "match": "Στόουκ vs Γουέστ Μπρομ",
+    "league": "Fudbal - Nemačka 2. liga",
+    "match": "Bochum vs Heidenheim",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Cosmote Sport 3",
-        "country": "GR",
+        "channel": "Arena Sport 8",
+        "country": "RS",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_ba5qt1xp",
-    "date": "2026-12-12",
+    "id": "ev_28fdnqz7",
+    "date": "2026-12-13",
+    "time": "19:30",
+    "sport": "SOCCER",
+    "league": "Fudbal - Nemačka 2. liga",
+    "match": "Greuter Furth vs Wolfsburg",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 7",
+        "country": "RS",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_ja49g6xb",
+    "date": "2026-12-13",
     "time": "19:30",
     "sport": "SPORT",
-    "league": ". ჩემპიონშიფი",
-    "match": "სტოკი vs ვესტ ბრომვიჩი",
+    "league": "Cykelcross",
+    "match": "Världscupen vs Glasgow",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Setanta Sports 3",
-        "country": "GE",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Setanta Sports Georgia",
-        "country": "GE",
+        "channel": "Eurosport 2",
+        "country": "FR",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_4pj1r5mj",
-    "date": "2026-12-12",
-    "time": "19:30",
+    "id": "ev_4q91f49f",
+    "date": "2026-12-13",
+    "time": "19:45",
     "sport": "SOCCER",
-    "league": "Чемпионат Англии. Чемпионшип",
-    "match": "Сток Сити vs Вест Бромвич Альбион",
+    "league": "Spanish LALIGA",
+    "match": "Club Atlético de Madrid vs Valencia CF",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Setanta Sports 1",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Setanta Sports Ukraine",
-        "country": "UA",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_htm0k4s4",
-    "date": "2026-12-12",
-    "time": "19:30",
-    "sport": "SPORT",
-    "league": "Uživo",
-    "match": "Csikszereda vs Farul",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 3",
-        "country": "HR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_cjwp4t5j",
-    "date": "2026-12-12",
-    "time": "19:30",
-    "sport": "SPORT",
-    "league": "WSL",
-    "match": "Chelsea vs London City Lionesses",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 2",
-        "country": "QA",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      },
-      {
-        "channel": "BBC One",
+        "channel": "DAZN 2",
         "country": "GB",
         "app": "",
         "kind": "live"
@@ -780,103 +1106,80 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_1mktfeh3",
-    "date": "2026-12-12",
-    "time": "19:40",
-    "sport": "SPORT",
-    "league": "⋗ WSL",
-    "match": "Chelsea vs London City",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "W-Sport",
-        "country": "ZA",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "SuperSport Variety 3",
-        "country": "ZA",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_mgcpb7fd",
-    "date": "2026-12-12",
+    "id": "ev_f07pn6ch",
+    "date": "2026-12-13",
     "time": "19:45",
-    "sport": "SPORT",
-    "league": "3. Liga 2026/27",
-    "match": "TSV Havelse vs TSG Hoffenheim II",
+    "sport": "SOCCER",
+    "league": "LaLiga 26/27",
+    "match": "Atlético Madrid vs FC Valencia",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Sport 3 myTeamTV",
-        "country": "DE",
+        "channel": "DAZN 2",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_jgvpxnnf",
-    "date": "2026-12-12",
-    "time": "19:45",
+    "id": "ev_9eaj3239",
+    "date": "2026-12-13",
+    "time": "19:55",
     "sport": "SPORT",
-    "league": "3. Liga 2026/27",
-    "match": "FC Saarbrücken vs Würzburger Kickers",
+    "league": "Чемпионат Испании",
+    "match": "\"Атлетико\" vs \"Валенсия\"",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Sport 4 myTeamTV",
-        "country": "DE",
+        "channel": "Match!",
+        "country": "RU",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_6pr3vzh3",
-    "date": "2026-12-12",
-    "time": "19:45",
-    "sport": "SPORT",
-    "league": "3. Liga 2026/27",
-    "match": "Wehen Wiesbaden vs VfB Stuttgart II",
+    "id": "ev_dz4sbawk",
+    "date": "2026-12-13",
+    "time": "19:55",
+    "sport": "VOLLEYBALL",
+    "league": "Рольф Суперлига. Мужчины. Прямая трансляция",
+    "match": "Нова vs Енисей",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Sport 5 myTeamTV",
-        "country": "DE",
+        "channel": "Futbolnyy",
+        "country": "RU",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_g9d1q8dk",
-    "date": "2026-12-12",
+    "id": "ev_0zyeghgh",
+    "date": "2026-12-13",
     "time": "19:55",
     "sport": "SOCCER",
-    "league": "Piłka nożna - Liga hiszpańska - mecz",
-    "match": "UD Levante vs CD Alaves",
+    "league": "LaLiga 26/27",
+    "match": "A Madrid vs Valencia",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Canal+ Sport",
-        "country": "PL",
+        "channel": "SuperSport LaLiga",
+        "country": "ZA",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_swbj4epd",
-    "date": "2026-12-12",
+    "id": "ev_trbg6nmb",
+    "date": "2026-12-13",
     "time": "20:00",
-    "sport": "SPORT",
-    "league": "Ла лига",
-    "match": "\"Леванте\" vs \"Алавес\"",
+    "sport": "SOCCER",
+    "league": "Чемпионат Испании",
+    "match": "\"Атлетико Мадрид\" vs \"Валенсия\"",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -884,16 +1187,126 @@ const SCHEDULE_DATA = [
         "country": "BG",
         "app": "",
         "kind": "live"
+      },
+      {
+        "channel": "Setanta Sports 2",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_stq96cyz",
-    "date": "2026-12-12",
+    "id": "ev_5w4eqvyq",
+    "date": "2026-12-13",
+    "time": "20:00",
+    "sport": "SOCCER",
+    "league": "English Premier League",
+    "match": "PL:Sunderland vs Nott'm Forest",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Sky Sports+",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_t9nq0arn",
+    "date": "2026-12-13",
+    "time": "20:00",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "Slovan vs Široki",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 5",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Arena Sport 9",
+        "country": "RS",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_sye7zdvy",
+    "date": "2026-12-13",
+    "time": "20:00",
+    "sport": "SOCCER",
+    "league": "LALIGA EA SPORTS (T26/27)",
+    "match": "Atlético de Madrid vs Valencia CF",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "DAZN LaLiga",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_ta2vhfwm",
+    "date": "2026-12-13",
+    "time": "20:00",
+    "sport": "SOCCER",
+    "league": "⋗ Premier League 26/27",
+    "match": "Arsenal vs Bournemouth",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cytavision Sports 3",
+        "country": "CY",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sky Sports Main Event",
+        "country": "IE",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sky Sport 4K",
+        "country": "IT",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sky Sports 1",
+        "country": "MX",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "DAZN 1",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sky Sports Main Event",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_nnwca5tx",
+    "date": "2026-12-13",
     "time": "20:00",
     "sport": "SOCCER",
     "league": "LaLiga",
-    "match": "Levante vs Alavés",
+    "match": "Atlético Madrid vs Valencia",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -907,56 +1320,50 @@ const SCHEDULE_DATA = [
         "country": "QA",
         "app": "beIN SPORTS",
         "kind": "live"
-      },
-      {
-        "channel": "SuperSport LaLiga",
-        "country": "ZA",
-        "app": "",
-        "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_9bsfneht",
-    "date": "2026-12-12",
+    "id": "ev_61k74bxy",
+    "date": "2026-12-13",
     "time": "20:00",
-    "sport": "SOCCER",
-    "league": "LALIGA HYPERMOTION (T26/27)",
-    "match": "CD Leganés vs Ceuta FC",
+    "sport": "SPORT",
+    "league": "Admiral BL",
+    "match": "FC Red Bull Salzburg vs RZ Pellets WAC, 16",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "LaLiga Hypermotion",
-        "country": "ES",
+        "channel": "Sky Sport Austria 3",
+        "country": "AT",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_bkzb46k5",
-    "date": "2026-12-12",
-    "time": "20:20",
-    "sport": "SOCCER",
-    "league": "Labdarúgás - OTP Bank Liga",
-    "match": "Paksi FC vs Nyíregyháza Spartacus FC mérkőzés",
+    "id": "ev_gdahnefd",
+    "date": "2026-12-13",
+    "time": "20:00",
+    "sport": "SPORT",
+    "league": "Fudbal - Španska liga",
+    "match": "Levante vs Alaves",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Duna World",
-        "country": "HU",
+        "channel": "Prima Sport 2",
+        "country": "RO",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_nbmm43rt",
-    "date": "2026-12-12",
+    "id": "ev_0qvp4dwc",
+    "date": "2026-12-13",
     "time": "20:25",
-    "sport": "VOLLEYBALL",
-    "league": "Чемпионат Турции. Мужчины. Прямая трансляция",
-    "match": "Спор Тото vs Аланья",
+    "sport": "SOCCER",
+    "league": "Чемпионат Нидерландов. Прямая трансляция",
+    "match": "Гронинген vs Фейеноорд",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -968,431 +1375,62 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_vmp28rv0",
-    "date": "2026-12-12",
-    "time": "20:30",
+    "id": "ev_1mzzc8h8",
+    "date": "2026-12-13",
+    "time": "20:25",
     "sport": "SPORT",
     "league": "Biatlon",
-    "match": "Svetski kup vs Anesi_ Le Grand Bornand : Potera",
+    "match": "Svetski kup vs Anesi_ Le Grand Bornand : Grupni start",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Eurosport 2",
+        "channel": "Eurosport 1",
         "country": "FR",
         "app": "",
         "kind": "live"
+      },
+      {
+        "channel": "Eurosport",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_ty59e590",
-    "date": "2026-12-12",
+    "id": "ev_5c2nwzmh",
+    "date": "2026-12-13",
     "time": "20:40",
     "sport": "SOCCER",
-    "league": "Piłka nożna - PKO BP Ekstraklasa - mecz",
-    "match": "Wieczysta Kraków vs Radomiak Radom",
+    "league": "Чемпионат Польши. Экстракласа",
+    "match": "Краковия vs Лех",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Canal+ Sport 3",
-        "country": "PL",
+        "channel": "Sport 1 Baltic",
+        "country": "UA",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sport 1",
+        "country": "UA",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_94k19e4w",
-    "date": "2026-12-12",
+    "id": "ev_gzt5pdsp",
+    "date": "2026-12-13",
     "time": "20:45",
-    "sport": "SOCCER",
-    "league": "Siatkówka mężczyzn - TAURON Liga - mecz",
-    "match": "Jastrzębie Barkom vs Energa Indykpol AZS Olsztyn",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Polsat Sport 1",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_t713ph1n",
-    "date": "2026-12-12",
-    "time": "20:45",
-    "sport": "SOCCER",
-    "league": "Piłka nożna",
-    "match": "Liga niemiecka vs studio",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Eleven Sports 1",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Eleven Sports 1 4K",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_km6r7e7r",
-    "date": "2026-12-12",
-    "time": "20:55",
-    "sport": "VOLLEYBALL",
-    "league": "Суперлига. Женщины. Прямая трансляция",
-    "match": "Динамо-Ак Барс vs Минчанка",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Futbolnyy",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_k7ztam1k",
-    "date": "2026-12-12",
-    "time": "20:55",
-    "sport": "VOLLEYBALL",
-    "league": "Рольф Суперлига. Мужчины. Прямая трансляция",
-    "match": "Газпром-Югра vs Кузбасс",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sportivnyy",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_ed1y0836",
-    "date": "2026-12-12",
-    "time": "20:55",
-    "sport": "VOLLEYBALL",
-    "league": "Чемпионат России. Рольф Суперлига. Мужчины. Прямая трансляция",
-    "match": "\"Зенит\" vs \"Белогорье\"",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Match! Planeta",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Match! Strana",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_zr2b4d91",
-    "date": "2026-12-12",
-    "time": "20:55",
-    "sport": "ICE HOCKEY",
-    "league": "Чемпионат Швеции. Лига Аллсвенскан",
-    "match": "АИК vs Сёдертелье",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "viju+ Sport",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_43tf84j7",
-    "date": "2026-12-12",
-    "time": "20:55",
-    "sport": "SOCCER",
-    "league": "Liga włoska - mecz",
-    "match": "Cagliari Calcio vs Venezia FC",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Eleven Sports 3",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_vsc4ngcb",
-    "date": "2026-12-12",
-    "time": "21:00",
-    "sport": "SPORT",
-    "league": "ПРЯКО, Серия А",
-    "match": "Каляри vs Венеция",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Max Sport 3",
-        "country": "BG",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_kt54dzc6",
-    "date": "2026-12-12",
-    "time": "21:00",
-    "sport": "SOCCER",
-    "league": "Ποδόσφαιρο",
-    "match": "Κάλιαρι vs Βενέτσια",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Cosmote Sport 1",
-        "country": "GR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_57xh0d3q",
-    "date": "2026-12-12",
-    "time": "21:00",
-    "sport": "SPORT",
-    "league": "ILT20",
-    "match": "Vipers vs Abu Dhabi",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "TNT Sports 3",
-        "country": "GB",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_t264v6k7",
-    "date": "2026-12-12",
-    "time": "21:00",
-    "sport": "SPORT",
-    "league": "Rukomet - Evropsko prvenstvo (ž)",
-    "match": "Crna Gora vs Španija",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 9",
-        "country": "RS",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_jqcm8kgn",
-    "date": "2026-12-12",
-    "time": "21:00",
-    "sport": "SPORT",
-    "league": "⋗ BL",
-    "match": "BVB vs FCA: NEO.bet Countdown, 13",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sport Top Event",
-        "country": "DE",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_38d46cew",
-    "date": "2026-12-12",
-    "time": "21:15",
-    "sport": "SPORT",
-    "league": "⋗ BL",
-    "match": "Borussia Dortmund vs FC Augsburg, 13",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sport Top Event",
-        "country": "DE",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_bksqhvve",
-    "date": "2026-12-12",
-    "time": "21:20",
-    "sport": "SOCCER",
-    "league": "Liga niemiecka - mecz",
-    "match": "Borussia Dortmund vs FC Augsburg",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sport Arena",
-        "country": "IT",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Eleven Sports 1",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Eleven Sports 1 4K",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_fep2y162",
-    "date": "2026-12-12",
-    "time": "21:20",
-    "sport": "SOCCER",
-    "league": "Liga niemiecka - mecz",
-    "match": "FC Köln vs RB Lipsk",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Eleven Sports 2",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_r42fw856",
-    "date": "2026-12-12",
-    "time": "21:25",
-    "sport": "SPORT",
-    "league": "ILT20",
-    "match": "Desert Vipers vs AD Knight Riders",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Fox Sports 505",
-        "country": "AU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_smb79026",
-    "date": "2026-12-12",
-    "time": "21:27",
-    "sport": "SOCCER",
-    "league": "Fudbal - Nemačka liga",
-    "match": "Paderborn vs Elversberg",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 6",
-        "country": "RS",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_se3ewca5",
-    "date": "2026-12-12",
-    "time": "21:30",
-    "sport": "SPORT",
-    "league": ". ბუნდესლიგა",
-    "match": "კიოლნი vs ლაიპციგი",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Setanta Sports+ Georgia",
-        "country": "GE",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_8ez7sr0n",
-    "date": "2026-12-12",
-    "time": "21:30",
-    "sport": "SOCCER",
-    "league": "Football",
-    "match": "Borussia Dortmund vs Augsburg",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 2",
-        "country": "RS",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_t1dgs532",
-    "date": "2026-12-12",
-    "time": "21:30",
-    "sport": "SOCCER",
-    "league": "Bundesliga",
-    "match": "Köln vs Leipzig",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 4",
-        "country": "RS",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_w1twp58p",
-    "date": "2026-12-12",
-    "time": "21:30",
-    "sport": "SOCCER",
-    "league": "Fudbal - Nemačka liga",
-    "match": "Stuttgart vs Union Berlin",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 3",
-        "country": "RS",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_qv307se0",
-    "date": "2026-12-12",
-    "time": "21:45",
     "sport": "SOCCER",
     "league": "English Premier League",
-    "match": "Ipswich Town vs Newcastle United FC",
+    "match": "Arsenal FC vs Bournemouth",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Fubo Sports Network 3",
+        "channel": "Fubo Sports Network",
         "country": "US",
         "app": "",
         "kind": "live"
@@ -1400,12 +1438,29 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_kny193eh",
-    "date": "2026-12-12",
-    "time": "21:45",
+    "id": "ev_5v3ybehw",
+    "date": "2026-12-13",
+    "time": "20:45",
     "sport": "SOCCER",
     "league": "English Premier League",
-    "match": "Fulham vs Brentford-Premier League Soccer",
+    "match": "Brighton & Hove Albion vs Everton FC",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Fubo Sports Network 4",
+        "country": "US",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_na77jfyf",
+    "date": "2026-12-13",
+    "time": "20:45",
+    "sport": "SOCCER",
+    "league": "English Premier League",
+    "match": "Brighton & Hove Albion vs Everton-Premier League Soccer",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -1417,22 +1472,16 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_f62ak44n",
-    "date": "2026-12-12",
-    "time": "21:45",
+    "id": "ev_9kfex411",
+    "date": "2026-12-13",
+    "time": "20:45",
     "sport": "SOCCER",
-    "league": "⋗ Premier League 26/27",
-    "match": "Liverpool vs Leeds United",
+    "league": "Italian Serie A",
+    "match": "Internazionale vs Torino",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Sky Sport 4K",
-        "country": "IT",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Fubo Sports Network 4",
+        "channel": "Fubo Sports Network 3",
         "country": "US",
         "app": "",
         "kind": "live"
@@ -1440,29 +1489,46 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_9xscdrjm",
-    "date": "2026-12-12",
-    "time": "21:50",
+    "id": "ev_cpj8fx80",
+    "date": "2026-12-13",
+    "time": "20:45",
     "sport": "SOCCER",
-    "league": "English Premier League",
-    "match": "FC Fulham vs FC Brentford, 15",
+    "league": "Bundesliga 26/27",
+    "match": "FSV Mainz 05 vs SC Freiburg",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Sky Sport Mix",
-        "country": "DE",
+        "channel": "DAZN 1",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_94ydz9p9",
-    "date": "2026-12-12",
-    "time": "21:50",
+    "id": "ev_m5pgz26g",
+    "date": "2026-12-13",
+    "time": "20:50",
     "sport": "SOCCER",
     "league": "English Premier League",
-    "match": "Liverpool vs Leeds United-Premier League Soccer",
+    "match": "AFC Sunderland vs Nottingham Forest, 15",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Sky Sport Austria 4",
+        "country": "AT",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_g1msd8g2",
+    "date": "2026-12-13",
+    "time": "20:50",
+    "sport": "SOCCER",
+    "league": "English Premier League",
+    "match": "Arsenal vs Bournemouth-Premier League Soccer",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -1480,40 +1546,16 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_7mqz1m9v",
-    "date": "2026-12-12",
-    "time": "21:50",
+    "id": "ev_q5m79w5b",
+    "date": "2026-12-13",
+    "time": "20:50",
     "sport": "SOCCER",
     "league": "PL 26/27",
-    "match": "Fulham vs Brentford",
+    "match": "Sund'land vs N Forest",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Cytavision Sports 7",
-        "country": "CY",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Arena Sport 3",
-        "country": "HR",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "DAZN 3",
-        "country": "GB",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Fubo Sports Network 2",
-        "country": "US",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "SuperSport Variety 4",
+        "channel": "SuperSport PSL",
         "country": "ZA",
         "app": "",
         "kind": "live"
@@ -1521,63 +1563,63 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_d6cst32p",
-    "date": "2026-12-12",
-    "time": "22:00",
+    "id": "ev_m5w9gf46",
+    "date": "2026-12-13",
+    "time": "20:50",
     "sport": "SPORT",
-    "league": "Премьер Лига",
-    "match": "Фулхэм vs Брентфорд",
+    "league": "⋗ PL",
+    "match": "Brighton & Hove Albion vs FC Everton, 15",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Setanta Sports 2",
-        "country": "RU",
+        "channel": "Sky Sport Mix",
+        "country": "DE",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_t986emgp",
-    "date": "2026-12-12",
-    "time": "22:00",
-    "sport": "SOCCER",
-    "league": "Ποδόσφαιρο",
-    "match": "Τσάρλτον vs Σουόνσι",
+    "id": "ev_ha3wvxhc",
+    "date": "2026-12-13",
+    "time": "21:00",
+    "sport": "SPORT",
+    "league": "ПРЯКО, Волейбол - Таурон лига",
+    "match": "Шлепск vs Жешов",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Cosmote Sport 2",
-        "country": "GR",
+        "channel": "Max Sport 2",
+        "country": "BG",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_b99wmxfg",
-    "date": "2026-12-12",
-    "time": "22:00",
-    "sport": "SOCCER",
-    "league": "Ποδόσφαιρο",
-    "match": "Ίπσουιτς vs Νιούκαστλ",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Novasports Start",
-        "country": "GR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_r83xdr36",
-    "date": "2026-12-12",
-    "time": "22:00",
+    "id": "ev_xnd6n9bh",
+    "date": "2026-12-13",
+    "time": "21:00",
     "sport": "SPORT",
     "league": ". პრემიერ ლიგა",
-    "match": "ლივერპული vs ლიდსი",
+    "match": "ბრაიტონი vs ევერტონი",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Adjarasport 1",
+        "country": "GE",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_ttxawbem",
+    "date": "2026-12-13",
+    "time": "21:00",
+    "sport": "SPORT",
+    "league": ". პრემიერ ლიგა",
+    "match": "არსენალი vs ბორნმუთი",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -1595,12 +1637,216 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_p4fq2sw8",
-    "date": "2026-12-12",
-    "time": "22:00",
+    "id": "ev_j8px8nqe",
+    "date": "2026-12-13",
+    "time": "21:00",
+    "sport": "SOCCER",
+    "league": "Ποδόσφαιρο",
+    "match": "Ίντερ vs Τορίνο",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cosmote Sport 1",
+        "country": "GR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_y4hdde7g",
+    "date": "2026-12-13",
+    "time": "21:00",
+    "sport": "SOCCER",
+    "league": "Ποδόσφαιρο",
+    "match": "Ανόρθωση vs ΑΕΛ Λεμεσού",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cosmote Sport 3",
+        "country": "GR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_kwnz7m5c",
+    "date": "2026-12-13",
+    "time": "21:00",
+    "sport": "SOCCER",
+    "league": "Ποδόσφαιρο",
+    "match": "Μπράιτον vs Έβερτον",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Novasports Prime",
+        "country": "GR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_k64btpg4",
+    "date": "2026-12-13",
+    "time": "21:00",
     "sport": "SOCCER",
     "league": "Чемпионат Англии. Премьер-лига",
-    "match": "Ливерпуль vs Лидс Юнайтед",
+    "match": "Брайтон энд Хоув Альбион vs Эвертон",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Setanta Qazaqstan",
+        "country": "KZ",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_ep9nk3t2",
+    "date": "2026-12-13",
+    "time": "21:00",
+    "sport": "SOCCER",
+    "league": "English Premier League",
+    "match": "أرسنال vs بورنموث",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 1",
+        "country": "AE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "BH",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "DZ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "EG",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "IQ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "JO",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "KW",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "LB",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "LY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "MA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "OM",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "PS",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "SA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "SD",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "SY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "TN",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "YE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_2vfx64eh",
+    "date": "2026-12-13",
+    "time": "21:00",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "Željezničar vs Radnik",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 10",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_tct09hnt",
+    "date": "2026-12-13",
+    "time": "21:00",
+    "sport": "SPORT",
+    "league": "PL (Шууд)",
+    "match": "Арсенал vs Борнмут",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -1618,33 +1864,192 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_xf8y2tnk",
-    "date": "2026-12-12",
-    "time": "22:00",
+    "id": "ev_c0nc0m0a",
+    "date": "2026-12-13",
+    "time": "21:30",
     "sport": "SPORT",
-    "league": "Boks",
-    "match": "Mistrzostwa Polski vs Gdynia 2026",
+    "league": ". ბუნდესლიგა",
+    "match": "მაინცი vs ფრაიბურგი",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "TVP Sport",
-        "country": "PL",
+        "channel": "Setanta Sports+ Georgia",
+        "country": "GE",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_5607653f",
-    "date": "2026-12-12",
-    "time": "22:00",
-    "sport": "SPORT",
-    "league": "Champions Cup",
-    "match": "Leicester vs Clermont Auvergne",
+    "id": "ev_cy8ytxw8",
+    "date": "2026-12-13",
+    "time": "21:30",
+    "sport": "SOCCER",
+    "league": "Ποδόσφαιρο",
+    "match": "Μάιντς vs Φράιμπουργκ",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Premier Sports 1",
+        "channel": "Novasports Start",
+        "country": "GR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_ds066vgz",
+    "date": "2026-12-13",
+    "time": "21:30",
+    "sport": "SPORT",
+    "league": "ILT20",
+    "match": "Giants vs Vipers",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "TNT Sports 4",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "TNT Sports 6",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_k27fbrfn",
+    "date": "2026-12-13",
+    "time": "21:30",
+    "sport": "SOCCER",
+    "league": "Bundesliga 2026/27",
+    "match": "Mainz vs Freiburg",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 3",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_37y18xje",
+    "date": "2026-12-13",
+    "time": "21:30",
+    "sport": "SPORT",
+    "league": "Rukomet – Ep (ž)",
+    "match": "Hrvatska vs Poljska",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 1",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_y0w06hw5",
+    "date": "2026-12-13",
+    "time": "21:40",
+    "sport": "SOCCER",
+    "league": "Labdarúgás - OTP Bank Liga",
+    "match": "MTK Budapest vs DVSC mérkőzés",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "M4 Sport",
+        "country": "HU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_10n5f14t",
+    "date": "2026-12-13",
+    "time": "21:50",
+    "sport": "SOCCER",
+    "league": "Liga F (T26/27)",
+    "match": "RCD Espanyol vs Sevilla FC",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "DAZN 4",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_458hjzde",
+    "date": "2026-12-13",
+    "time": "21:55",
+    "sport": "VOLLEYBALL",
+    "league": "Рольф Суперлига. Мужчины. Прямая трансляция",
+    "match": "МГТУ vs Факел Ямал",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Sportivnyy",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_atxpxmnm",
+    "date": "2026-12-13",
+    "time": "22:00",
+    "sport": "SOCCER",
+    "league": "Ποδόσφαιρο",
+    "match": "Χιμπέρνιαν vs Ρέιντζερς",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cosmote Sport 2",
+        "country": "GR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_0t74bd8s",
+    "date": "2026-12-13",
+    "time": "22:00",
+    "sport": "SOCCER",
+    "league": "Košarka - Turska liga",
+    "match": "Besiktas vs Denizli",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 9",
+        "country": "RS",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_3zzxht2s",
+    "date": "2026-12-13",
+    "time": "22:05",
+    "sport": "SPORT",
+    "league": "Champions Cup",
+    "match": "Bordeaux Begles vs Stormers",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Premier Sports 2",
         "country": "IE",
         "app": "",
         "kind": "live"
@@ -1652,29 +2057,29 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_3s990krq",
-    "date": "2026-12-12",
+    "id": "ev_g0h1mdht",
+    "date": "2026-12-13",
     "time": "22:09",
     "sport": "SOCCER",
     "league": "LALIGA EA SPORTS (T26/27)",
-    "match": "Villarreal CF vs Rayo Vallecano",
+    "match": "RC Deportivo vs Athletic Club",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Canal+ Sport",
-        "country": "PL",
+        "channel": "Movistar Plus+",
+        "country": "ES",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_w92wrxc9",
-    "date": "2026-12-12",
+    "id": "ev_sf87g0y4",
+    "date": "2026-12-13",
     "time": "22:10",
     "sport": "SOCCER",
     "league": "LaLiga 26/27",
-    "match": "V'Real vs Rayo",
+    "match": "Deportivo vs Bilbao",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -1686,46 +2091,12 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_7e183ewz",
-    "date": "2026-12-12",
-    "time": "22:10",
-    "sport": "SOCCER",
-    "league": "LaLiga 26/27",
-    "match": "FC Villarreal vs Rayo Vallecano",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "DAZN 2",
-        "country": "GB",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_4k5p7enp",
-    "date": "2026-12-12",
-    "time": "22:10",
-    "sport": "SPORT",
-    "league": "Champions Cup",
-    "match": "Montpellier vs Bulls",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Premier Sports 2",
-        "country": "IE",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_xtmwxbzc",
-    "date": "2026-12-12",
+    "id": "ev_tajh5rpd",
+    "date": "2026-12-13",
     "time": "22:15",
     "sport": "SPORT",
     "league": "ПРЯКО, Ла Лига",
-    "match": "Виляреал vs Райо Валекано",
+    "match": "Депортиво ла Коруня vs Атлетик Билбао",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -1737,20 +2108,14 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_2y42etkc",
-    "date": "2026-12-12",
+    "id": "ev_14hrzsgt",
+    "date": "2026-12-13",
     "time": "22:15",
     "sport": "SOCCER",
-    "league": "LaLiga",
-    "match": "Villarreal vs Rayo Vallecano",
+    "league": "LaLiga 2026/27",
+    "match": "Deportivo vs Athletic Bilbao",
     "status": "UPCOMING",
     "broadcasts": [
-      {
-        "channel": "Cytavision Sports 8",
-        "country": "CY",
-        "app": "",
-        "kind": "live"
-      },
       {
         "channel": "beIN Sports",
         "country": "QA",
@@ -1760,12 +2125,12 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_xdv1gq84",
-    "date": "2026-12-12",
+    "id": "ev_62dcqprt",
+    "date": "2026-12-13",
     "time": "22:15",
     "sport": "SPORT",
     "league": "Próximo partido",
-    "match": "Cádiz CF vs CE Sabadell",
+    "match": "Granada CF vs Girona FC",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -1777,29 +2142,115 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_q5renxrm",
-    "date": "2026-12-12",
-    "time": "22:15",
+    "id": "ev_gbx1mz8r",
+    "date": "2026-12-13",
+    "time": "22:30",
     "sport": "SPORT",
-    "league": "3. Liga 2026/27",
-    "match": "Preußen Münster vs SV Meppen",
+    "league": "Admiral BL",
+    "match": "LASK vs FK Austria Wien, 16",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Sport 7 myTeamTV",
-        "country": "DE",
+        "channel": "Sky Sport Austria 1",
+        "country": "AT",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_fp7ejrez",
-    "date": "2026-12-12",
-    "time": "22:20",
+    "id": "ev_tvm8mm1q",
+    "date": "2026-12-13",
+    "time": "22:55",
+    "sport": "SPORT",
+    "league": "Super Lig 2026/27",
+    "match": "Fenerbahce vs Trabzonspor",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "ESPN2",
+        "country": "AU",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_escd396c",
+    "date": "2026-12-13",
+    "time": "23:00",
     "sport": "SOCCER",
-    "league": "Liga F (T26/27)",
-    "match": "Valencia vs Barcelona",
+    "league": "Чемпионат Норвегии. Элитсерия",
+    "match": "Будё-Глимт vs Сарпсборг",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Sport 1 Baltic",
+        "country": "UA",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sport 1",
+        "country": "UA",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_k8abyy7e",
+    "date": "2026-12-13",
+    "time": "23:00",
+    "sport": "SOCCER",
+    "league": "Чемпионат Норвегии. Элитсерия",
+    "match": "Викинг vs Хам-Кам",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Sport 2",
+        "country": "UA",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_rfrk9vqq",
+    "date": "2026-12-13",
+    "time": "23:00",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "Zadar vs Vienna",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 2",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Arena Sport 2",
+        "country": "RS",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_0ye8tjxs",
+    "date": "2026-12-13",
+    "time": "23:00",
+    "sport": "SOCCER",
+    "league": "French Ligue 1",
+    "match": "Stade Rennais vs AS Monaco",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -1811,52 +2262,12 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_tn8n82sw",
-    "date": "2026-12-12",
-    "time": "22:45",
-    "sport": "SOCCER",
-    "league": "Labdarúgás - OTP Bank Liga",
-    "match": "ETO FC vs Kisvárda Master Good mérkőzés",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Duna World",
-        "country": "HU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_nd734hmk",
-    "date": "2026-12-12",
-    "time": "22:45",
-    "sport": "SPORT",
-    "league": "Admiral BL",
-    "match": "WSG Tirol vs SCR Altach, 16",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sport Austria 1",
-        "country": "AT",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Sky Sport Austria 2",
-        "country": "AT",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_7f72sm04",
-    "date": "2026-12-12",
+    "id": "ev_hmd3fxz2",
+    "date": "2026-12-13",
     "time": "23:00",
     "sport": "SOCCER",
     "league": "French Ligue 1",
-    "match": "Paris Saint-Germain vs Paris FC-French Ligue 1 Soccer",
+    "match": "Stade Rennais vs AS Monaco-French Ligue 1 Soccer",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -1868,124 +2279,56 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_fq76q6aw",
-    "date": "2026-12-12",
-    "time": "23:00",
+    "id": "ev_addfewkz",
+    "date": "2026-12-13",
+    "time": "23:15",
     "sport": "SOCCER",
-    "league": "Ligue 1",
-    "match": "Paris Saint-Germain vs Paris FC",
+    "league": "PL 26/27",
+    "match": "Coventry vs A Villa",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Eleven Sports 3",
-        "country": "PL",
+        "channel": "SuperSport Variety 2",
+        "country": "ZA",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_ecvgedq0",
+    "date": "2026-12-13",
+    "time": "23:15",
+    "sport": "SOCCER",
+    "league": "⋗ Premier League 26/27",
+    "match": "Coventry City vs Aston Villa",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cytavision Sports 3",
+        "country": "CY",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_g7r419jv",
+    "date": "2026-12-13",
+    "time": "23:15",
+    "sport": "SOCCER",
+    "league": "Ligue 1",
+    "match": "Rennes vs Monaco",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 3",
+        "country": "HR",
         "app": "",
         "kind": "live"
       },
       {
-        "channel": "DAZN 1",
-        "country": "GB",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_qzsa0nq0",
-    "date": "2026-12-12",
-    "time": "23:20",
-    "sport": "SOCCER",
-    "league": "Siatkówka mężczyzn - TAURON Liga - mecz",
-    "match": "Podziemia Kredowe ChKS Chełm vs PGE GieK Skra Bełchatów",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Polsat Sport 1",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_9c8ck6g1",
-    "date": "2026-12-12",
-    "time": "23:25",
-    "sport": "HANDBALL",
-    "league": "Чемпионат Европы. Женщины",
-    "match": "Венгрия vs Румыния",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Match! Igra",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_8qn6krc1",
-    "date": "2026-12-12",
-    "time": "23:25",
-    "sport": "SOCCER",
-    "league": "Piłka nożna - PKO BP Ekstraklasa - mecz",
-    "match": "Motor Lublin vs Widzew Łódź",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Canal+ Sport 3",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_m2awe0cq",
-    "date": "2026-12-12",
-    "time": "23:25",
-    "sport": "SOCCER",
-    "league": "Koszykówka mężczyzn - PGE Basket Liga - mecz",
-    "match": "Enea Łaciate Astoria Bydgoszcz vs Anwil Włocławek",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Polsat Sport 2",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_gmhbgbm5",
-    "date": "2026-12-12",
-    "time": "23:25",
-    "sport": "SPORT",
-    "league": "Saudi Pro League",
-    "match": "Roshn Saudi League 26/27 MD15-Al Nassr vs Al Shabab",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "SPOTV 2",
-        "country": "ID",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_zjctgt45",
-    "date": "2026-12-12",
-    "time": "23:30",
-    "sport": "SPORT",
-    "league": "Rukomet - Evropsko prvenstvo (ž)",
-    "match": "Mađarska vs Rumunija",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 4",
+        "channel": "Arena Sport 1x2",
         "country": "RS",
         "app": "",
         "kind": "live"
@@ -1993,168 +2336,31 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_q8e60tzh",
-    "date": "2026-12-12",
-    "time": "23:55",
-    "sport": "SOCCER",
-    "league": "Футбол",
-    "match": "\"Лечче\" vs \"Сассуоло\"",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Match! Futbol 1",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_fp4f4h13",
-    "date": "2026-12-12",
-    "time": "23:55",
-    "sport": "SOCCER",
-    "league": "Liga włoska - mecz",
-    "match": "US Lecce vs US Sassuolo Calcio",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Eleven Sports 2",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_x607yxkk",
+    "id": "ev_sbzj2my4",
     "date": "2026-12-13",
-    "time": "00:00",
-    "sport": "SPORT",
-    "league": "ПРЯКО, Серия А",
-    "match": "Лече vs Сасуоло",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Max Sport 3",
-        "country": "BG",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_4x2g8awy",
-    "date": "2026-12-13",
-    "time": "00:00",
-    "sport": "SOCCER",
-    "league": "Ποδόσφαιρο",
-    "match": "Λέτσε vs Σασουόλο",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Cosmote Sport 1",
-        "country": "GR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_shbqbdsk",
-    "date": "2026-12-13",
-    "time": "00:00",
-    "sport": "SOCCER",
-    "league": "Ποδόσφαιρο",
-    "match": "ΑΠΟΕΛ vs ΑΕΚ Λάρνακας",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Cosmote Sport 3",
-        "country": "GR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_j6f8vyge",
-    "date": "2026-12-13",
-    "time": "00:15",
-    "sport": "SPORT",
-    "league": "Champions Cup",
-    "match": "Leinster vs Sale",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Premier Sports 1",
-        "country": "IE",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_6a1m716v",
-    "date": "2026-12-13",
-    "time": "00:15",
-    "sport": "SPORT",
-    "league": "Champions Cup",
-    "match": "Saracens vs La Rochelle",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Premier Sports 2",
-        "country": "IE",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_5dv8nr07",
-    "date": "2026-12-13",
-    "time": "00:20",
-    "sport": "SOCCER",
-    "league": "Чемпионат Испании. Прямая трансляция",
-    "match": "\"Малага\" vs \"Барселона\"",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Max Sport 4",
-        "country": "BG",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Setanta Sports 2",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Match!",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_6ceys1sn",
-    "date": "2026-12-13",
-    "time": "00:20",
+    "time": "23:20",
     "sport": "SOCCER",
     "league": "English Premier League",
-    "match": "Manchester City vs Chelsea-Premier League Soccer",
+    "match": "Coventry City vs Aston Villa, 15",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Star Sports 3",
-        "country": "IN",
+        "channel": "Sky Sport Austria 4",
+        "country": "AT",
         "app": "",
         "kind": "live"
-      },
+      }
+    ]
+  },
+  {
+    "id": "ev_1f4nssxt",
+    "date": "2026-12-13",
+    "time": "23:20",
+    "sport": "SOCCER",
+    "league": "English Premier League",
+    "match": "Coventry City vs Aston Villa-Premier League Soccer",
+    "status": "UPCOMING",
+    "broadcasts": [
       {
         "channel": "Star Sports Select 1",
         "country": "IN",
@@ -2170,60 +2376,14 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_h03weay4",
+    "id": "ev_36d6tn5n",
     "date": "2026-12-13",
-    "time": "00:20",
+    "time": "23:20",
     "sport": "SOCCER",
-    "league": "Liga niemiecka - mecz",
-    "match": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+    "league": "Liga F (T26/27)",
+    "match": "Costa Adeje Tenerife vs Eibar",
     "status": "UPCOMING",
     "broadcasts": [
-      {
-        "channel": "Eleven Sports 1",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Eleven Sports 1 4K",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_c0webywd",
-    "date": "2026-12-13",
-    "time": "00:20",
-    "sport": "SOCCER",
-    "league": "Bundesliga 2026/27",
-    "match": "Monchengladbach vs Frankfurt",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports 3",
-        "country": "QA",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_mw732npr",
-    "date": "2026-12-13",
-    "time": "00:24",
-    "sport": "SOCCER",
-    "league": "LALIGA EA SPORTS (T26/27)",
-    "match": "Málaga CF vs FC Barcelona",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Canal+ Sport",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      },
       {
         "channel": "DAZN 2",
         "country": "GB",
@@ -2233,12 +2393,12 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_hkjwjjfn",
+    "id": "ev_3c801abm",
     "date": "2026-12-13",
-    "time": "00:25",
+    "time": "23:25",
     "sport": "SOCCER",
     "league": "German Bundesliga",
-    "match": "Borussia M vs Eintracht Francoforte",
+    "match": "TSG 1899 Hoffenheim vs FC Bayern Monaco",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -2250,86 +2410,12 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_g0f9avpq",
+    "id": "ev_8rtjhzc9",
     "date": "2026-12-13",
-    "time": "00:25",
+    "time": "23:30",
     "sport": "SPORT",
-    "league": "Saudi Pro League",
-    "match": "Al-Nassr vs Al-Shabab, Saudi Pro League",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sportdigital FUSSBALL",
-        "country": "DE",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_grqapd7b",
-    "date": "2026-12-13",
-    "time": "00:30",
-    "sport": "SPORT",
-    "league": "Премьер-лига",
-    "match": "Манчестер Сити vs Челси",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Setanta Sports 1",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Setanta Sports Ukraine",
-        "country": "UA",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_rn73k3d9",
-    "date": "2026-12-13",
-    "time": "00:30",
-    "sport": "SPORT",
-    "league": "Μπάσκετ",
-    "match": "Γαλατασαράι vs Αναντολού Εφές",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Cosmote Sport 4",
-        "country": "GR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_j71821xy",
-    "date": "2026-12-13",
-    "time": "00:30",
-    "sport": "SOCCER",
-    "league": "Ποδόσφαιρο",
-    "match": "Γκλάντμπαχ vs Άιντραχτ Φρανκφούρτης",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Novasports Prime",
-        "country": "GR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_drfey5xv",
-    "date": "2026-12-13",
-    "time": "00:30",
-    "sport": "SPORT",
-    "league": ". საუდის პრო ლიგა",
-    "match": "ალ ნასრი vs ალ შაბაბი",
+    "league": ". ბუნდესლიგა",
+    "match": "ჰოფენჰაიმი vs ბაიერნი",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -2341,12 +2427,12 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_25zd7wa8",
+    "id": "ev_b96e39dh",
     "date": "2026-12-13",
-    "time": "00:30",
+    "time": "23:30",
     "sport": "SPORT",
     "league": ". პრემიერ ლიგა",
-    "match": "მანჩესტერ სიტი vs ჩელსი",
+    "match": "ქოვენთრი vs ასტონ ვილა",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -2364,84 +2450,16 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_r3ttqqrr",
+    "id": "ev_pkzqd02t",
     "date": "2026-12-13",
-    "time": "00:30",
-    "sport": "SPORT",
-    "league": "Uživo",
-    "match": "Galatasaray vs Efes",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 1",
-        "country": "RS",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_k2fjm9ht",
-    "date": "2026-12-13",
-    "time": "00:30",
-    "sport": "SPORT",
-    "league": "Uživo",
-    "match": "Zrinjski vs Sloga",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 9",
-        "country": "HR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_dx7bjh01",
-    "date": "2026-12-13",
-    "time": "00:30",
-    "sport": "SOCCER",
-    "league": "German Bundesliga",
-    "match": "Borussia Mönchengladbach vs Eintracht Frankfurt-Bundesliga",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Unite8 Sports 2",
-        "country": "IN",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_fh5hvrrx",
-    "date": "2026-12-13",
-    "time": "00:30",
-    "sport": "SPORT",
-    "league": "Próximo partido",
-    "match": "Real Oviedo vs Real Sociedad B",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "LaLiga Hypermotion",
-        "country": "ES",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_1hp6z837",
-    "date": "2026-12-13",
-    "time": "01:00",
+    "time": "23:30",
     "sport": "SOCCER",
     "league": "Ποδόσφαιρο",
-    "match": "Μαρίτιμο vs Ρίο Άβε",
+    "match": "Κόβεντρι vs Άστον Βίλα",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Cosmote Sport 2",
+        "channel": "Novasports Prime",
         "country": "GR",
         "app": "",
         "kind": "live"
@@ -2449,387 +2467,12 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_thj1stxm",
+    "id": "ev_8xhb7q83",
     "date": "2026-12-13",
-    "time": "01:00",
-    "sport": "HANDBALL",
-    "league": "Чемпіонат Німеччини. Бундесліга",
-    "match": "Айзенах vs Ганновер-Бургдорф",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sport 2",
-        "country": "UA",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_r7av7jzf",
-    "date": "2026-12-13",
-    "time": "01:00",
-    "sport": "SPORT",
-    "league": "Tenis",
-    "match": "Turniej Next Gen ATP Finals w Reggio Calabrii vs mecz półfinałowy gry pojedynczej",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Polsat Sport 2",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_bscdese4",
-    "date": "2026-12-13",
-    "time": "01:00",
-    "sport": "SPORT",
-    "league": "Admiral BL",
-    "match": "SK Rapid vs SV Oberbank Ried, 16",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sport Austria 1",
-        "country": "AT",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_b0zhgqg3",
-    "date": "2026-12-13",
-    "time": "01:15",
+    "time": "23:30",
     "sport": "SOCCER",
-    "league": "Labdarúgás - OTP Bank Liga",
-    "match": "Vasas FC vs Újpest FC mérkőzés",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Duna World",
-        "country": "HU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_3789kczr",
-    "date": "2026-12-13",
-    "time": "01:25",
-    "sport": "SOCCER",
-    "league": "Чемпионат Австрии. Прямая трансляция",
-    "match": "Рапид Вена vs Рид",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Start Triumf",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_wezq9m1x",
-    "date": "2026-12-13",
-    "time": "01:55",
-    "sport": "HANDBALL",
-    "league": "Чемпионат Европы. Женщины",
-    "match": "Дания vs Норвегия",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Match! Igra",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_q1he0j9x",
-    "date": "2026-12-13",
-    "time": "02:00",
-    "sport": "SOCCER",
-    "league": "Чемпіонат Швейцарії. Суперліга",
-    "match": "Янг Бойз vs Лозанна",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sport 1",
-        "country": "UA",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_6khbsbes",
-    "date": "2026-12-13",
-    "time": "02:00",
-    "sport": "SPORT",
-    "league": "Primera Federación (T26/27)",
-    "match": "Real Madrid Castilla vs Zaragoza",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Aragon TV",
-        "country": "ES",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_16xn8qad",
-    "date": "2026-12-13",
-    "time": "02:00",
-    "sport": "SOCCER",
-    "league": "Košarka - ABA liga",
-    "match": "FMP vs Cedevita Olimpija",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 10",
-        "country": "RS",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_xbnjy322",
-    "date": "2026-12-13",
-    "time": "02:10",
-    "sport": "SOCCER",
-    "league": "Piłka nożna - PKO BP Ekstraklasa - mecz",
-    "match": "Śląsk Wrocław vs Górnik Zabrze",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Canal+ 4K Ultra HD",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Canal+ Sport 3",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_9rarj9zc",
-    "date": "2026-12-13",
-    "time": "02:25",
-    "sport": "SOCCER",
-    "league": "Piłka nożna",
-    "match": "Liga włoska vs studio",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Eleven Sports 1",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Eleven Sports 1 4K",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_xhp5qh1a",
-    "date": "2026-12-13",
-    "time": "02:30",
-    "sport": "SOCCER",
-    "league": "Ποδόσφαιρο",
-    "match": "Ντινάμο Δρέσδης vs Κότμπους",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Novasports Start",
-        "country": "GR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_r31xbbda",
-    "date": "2026-12-13",
-    "time": "02:30",
-    "sport": "SPORT",
-    "league": "Uživo",
-    "match": "Young Boys vs Lausanne",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 1x2",
-        "country": "RS",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_483ya19w",
-    "date": "2026-12-13",
-    "time": "02:30",
-    "sport": "SPORT",
-    "league": "EFL",
-    "match": "Preston vs Middlesbrough",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Sky Sports+",
-        "country": "GB",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_qeazp45a",
-    "date": "2026-12-13",
-    "time": "02:30",
-    "sport": "SOCCER",
-    "league": "Fudbal - Nemačka 2. liga",
-    "match": "Dresden vs Cottbus",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 9",
-        "country": "RS",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_2frcweef",
-    "date": "2026-12-13",
-    "time": "02:30",
-    "sport": "SOCCER",
-    "league": "Vaterpolo - Regionalna liga",
-    "match": "Novi Beograd vs Šabac",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 6",
-        "country": "RS",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_8h5bxdbb",
-    "date": "2026-12-13",
-    "time": "02:35",
-    "sport": "SPORT",
-    "league": "Чемпионат Италии. Прямая трансляция",
-    "match": "\"Комо\" vs \"Болонья\"",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Match! Futbol 1",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Match!",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_kjc899mm",
-    "date": "2026-12-13",
-    "time": "02:40",
-    "sport": "SOCCER",
-    "league": "Liga francuska - mecz",
-    "match": "OGC Nice vs RC Lens",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Eleven Sports 2",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_8ez1rehg",
-    "date": "2026-12-13",
-    "time": "02:40",
-    "sport": "SOCCER",
-    "league": "Liga francuska - mecz",
-    "match": "Angers SCO vs RC Strasbourg",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Eleven Sports 4",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_n0z54sdj",
-    "date": "2026-12-13",
-    "time": "02:45",
-    "sport": "SPORT",
-    "league": "ПРЯКО, Серия А",
-    "match": "Комо vs Болоня",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Max Sport 3",
-        "country": "BG",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_zw8q9ayw",
-    "date": "2026-12-13",
-    "time": "02:45",
-    "sport": "SOCCER",
-    "league": "Ποδόσφαιρο",
-    "match": "Κόμο vs Μπολόνια",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Cosmote Sport 1",
-        "country": "GR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_vrs8hdm2",
-    "date": "2026-12-13",
-    "time": "02:45",
-    "sport": "SOCCER",
-    "league": "Чемпионат Франции",
-    "match": "Ницца vs РК Ланс",
+    "league": "Чемпионат Англии. Премьер-лига",
+    "match": "Ковентри Сити vs Астон Вилла",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -2841,29 +2484,252 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_gmeppjwr",
+    "id": "ev_j81h67wq",
     "date": "2026-12-13",
-    "time": "02:45",
+    "time": "23:30",
     "sport": "SOCCER",
-    "league": "Serie A",
-    "match": "Udinese vs Frosinone",
+    "league": "Чемпионат Германии",
+    "match": "Хоффенхайм vs Бавария Мюнхен",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Prima Sport 2",
-        "country": "RO",
+        "channel": "Setanta Qazaqstan",
+        "country": "KZ",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Setanta Sports Ukraine",
+        "country": "UA",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_rbr8yafg",
+    "id": "ev_hn2sbhxe",
     "date": "2026-12-13",
-    "time": "02:45",
+    "time": "23:30",
+    "sport": "SOCCER",
+    "league": "English Premier League",
+    "match": "كوفنتري سيتي vs أستون فيلا",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 1",
+        "country": "AE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "BH",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "DZ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "EG",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "IQ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "JO",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "KW",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "LB",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "LY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "MA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "OM",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "PS",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "SA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "SD",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "SY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "TN",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "YE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_3fcrqa6z",
+    "date": "2026-12-13",
+    "time": "23:30",
     "sport": "SPORT",
-    "league": "Ao Vivo",
-    "match": "Como vs Bologna",
+    "league": "Uživo",
+    "match": "Katowice vs Wisla Krakow",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 7",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_vy4m0xq7",
+    "date": "2026-12-13",
+    "time": "23:30",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "Sarajevo vs Čelik",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 10",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_y985qtzb",
+    "date": "2026-12-13",
+    "time": "23:30",
+    "sport": "UFC",
+    "league": "UFC 335",
+    "match": "Oliveira vs Lopes",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Sony Sports Ten 1",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sony Sports Ten 2",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sony Sports Ten 3 Hindi",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "TNT Sports 1",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "SuperSport Maximo 1",
+        "country": "ZA",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "SuperSport Variety 1",
+        "country": "ZA",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_na1my9g7",
+    "date": "2026-12-13",
+    "time": "23:55",
+    "sport": "HANDBALL",
+    "league": "Чемпионат Европы. Женщины",
+    "match": "Германия vs Франция",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Match! Igra",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_byqaybhw",
+    "date": "2026-12-13",
+    "time": "23:55",
+    "sport": "SOCCER",
+    "league": "Serie A",
+    "match": "Parma vs Fiorentina",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -2873,7 +2739,7 @@ const SCHEDULE_DATA = [
         "kind": "live"
       },
       {
-        "channel": "Arena Sport 1",
+        "channel": "Arena Sport 4",
         "country": "HR",
         "app": "",
         "kind": "live"
@@ -2887,6 +2753,826 @@ const SCHEDULE_DATA = [
       {
         "channel": "Sky Sport Calcio",
         "country": "IT",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Prima Sport 2",
+        "country": "RO",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Arena Sport 1",
+        "country": "RS",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "SuperSport Football",
+        "country": "ZA",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_y52db3vw",
+    "date": "2026-12-13",
+    "time": "23:55",
+    "sport": "SOCCER",
+    "league": "Serie A 26/27",
+    "match": "PAR vs FIO",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "SuperSport Maximo 1",
+        "country": "ZA",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_45hbghnx",
+    "date": "2026-12-14",
+    "time": "00:00",
+    "sport": "SPORT",
+    "league": "ПРЯКО, Серия А",
+    "match": "Парма vs Фиорентина",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Max Sport 3",
+        "country": "BG",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_gzvhpagw",
+    "date": "2026-12-14",
+    "time": "00:00",
+    "sport": "SOCCER",
+    "league": "Ποδόσφαιρο",
+    "match": "Πάρμα vs Φιορεντίνα",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cosmote Sport 1",
+        "country": "GR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_b1ery3zj",
+    "date": "2026-12-14",
+    "time": "00:00",
+    "sport": "SOCCER",
+    "league": "Ποδόσφαιρο",
+    "match": "Απόλλων Λεμεσού vs Άρης Λεμεσού",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cosmote Sport 3",
+        "country": "GR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_41cgm8cy",
+    "date": "2026-12-14",
+    "time": "00:00",
+    "sport": "SPORT",
+    "league": "Μπάσκετ",
+    "match": "Μανρέσα vs Βαλένθια",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cosmote Sport 4",
+        "country": "GR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_v1w56f83",
+    "date": "2026-12-14",
+    "time": "00:00",
+    "sport": "SOCCER",
+    "league": "Košarka - Španska liga",
+    "match": "Manresa vs Valencia",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 7",
+        "country": "RS",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_6121v0yh",
+    "date": "2026-12-14",
+    "time": "00:20",
+    "sport": "SPORT",
+    "league": "Чемпионат Испании",
+    "match": "\"Реал Сосьедад\" vs \"Хетафе\"",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Match!",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_r3n0fz5b",
+    "date": "2026-12-14",
+    "time": "00:20",
+    "sport": "SPORT",
+    "league": "Champions Cup",
+    "match": "Racing 92 vs Gloucester",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Premier Sports 2",
+        "country": "IE",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_42nceb9k",
+    "date": "2026-12-14",
+    "time": "00:25",
+    "sport": "SOCCER",
+    "league": "LaLiga 26/27",
+    "match": "Sociedad vs Getafe",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "SuperSport LaLiga",
+        "country": "ZA",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_n8s2dfd2",
+    "date": "2026-12-14",
+    "time": "00:30",
+    "sport": "SPORT",
+    "league": "ПРЯКО, Ла Лига",
+    "match": "Реал Сосиедад vs Хетафе",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Max Sport 4",
+        "country": "BG",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_d3mqnvss",
+    "date": "2026-12-14",
+    "time": "00:30",
+    "sport": "SPORT",
+    "league": "Próximo partido",
+    "match": "Córdoba CF vs CD Castellón",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "LaLiga Hypermotion",
+        "country": "ES",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_dthsb5ek",
+    "date": "2026-12-14",
+    "time": "00:45",
+    "sport": "SOCCER",
+    "league": "Bundesliga 26/27",
+    "match": "Werder Bremen vs Bayer Leverkusen",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "DAZN 1",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_k0g23a0v",
+    "date": "2026-12-14",
+    "time": "00:55",
+    "sport": "BASKETBALL",
+    "league": "Чемпионат Испании. Прямая трансляция",
+    "match": "Сан-Пабло Бургос vs Барселона",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Start Triumf",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_3c8nxnxd",
+    "date": "2026-12-14",
+    "time": "01:00",
+    "sport": "ICE HOCKEY",
+    "league": "ПРЯКО, NHL",
+    "match": "Каролина Хърикейнс vs Бостън Бруинс",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Max Sport 1",
+        "country": "BG",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_m8r9zebt",
+    "date": "2026-12-14",
+    "time": "01:00",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "Partizan vs Spartak",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 9",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_gyx4q5n6",
+    "date": "2026-12-14",
+    "time": "01:00",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "ASVEL vs Paris",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 2",
+        "country": "RS",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_sqf0ztwr",
+    "date": "2026-12-14",
+    "time": "01:00",
+    "sport": "AMERICAN FOOTBALL",
+    "league": "NFL",
+    "match": "Bengals vs Chiefs",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "ESPN",
+        "country": "AU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_553ss3g2",
+    "date": "2026-12-14",
+    "time": "01:00",
+    "sport": "AMERICAN FOOTBALL",
+    "league": "ПРЯКО, NFL",
+    "match": "Синсинати Бенгалс vs Канзас Сити Чийфс",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Max Sport 2",
+        "country": "BG",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_a4kwb7dg",
+    "date": "2026-12-14",
+    "time": "01:00",
+    "sport": "AMERICAN FOOTBALL",
+    "league": "NFL",
+    "match": "Commanders vs Texans",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "ESPN2",
+        "country": "AU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_wkst0me3",
+    "date": "2026-12-14",
+    "time": "01:00",
+    "sport": "SOCCER",
+    "league": "Liga Endesa (T26/27)",
+    "match": "San Pablo Burgos vs Barcelona",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Movistar Plus+",
+        "country": "ES",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Arena Sport 6",
+        "country": "RS",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_vm0sr3xj",
+    "date": "2026-12-14",
+    "time": "01:00",
+    "sport": "SOCCER",
+    "league": "LaLiga",
+    "match": "Real Sociedad vs Getafe",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cytavision Sports 7",
+        "country": "CY",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Premier Sports 1",
+        "country": "IE",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_8w2nwd7h",
+    "date": "2026-12-14",
+    "time": "01:25",
+    "sport": "SOCCER",
+    "league": "German Bundesliga",
+    "match": "Werder Brema vs Bayer Leverkusen",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Sky Sport Arena",
+        "country": "IT",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_fzqha4k8",
+    "date": "2026-12-14",
+    "time": "01:25",
+    "sport": "SOCCER",
+    "league": "Bundesliga 2026/27",
+    "match": "Werder Bremen vs Leverkusen",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 3",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_e6ep6618",
+    "date": "2026-12-14",
+    "time": "01:30",
+    "sport": "SPORT",
+    "league": ". ბუნდესლიგა",
+    "match": "ვერდერი vs ლევერკუზენი",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Setanta Sports+ Georgia",
+        "country": "GE",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_f2015dsk",
+    "date": "2026-12-14",
+    "time": "01:30",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "Rapid B vs UTA Arad",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 7",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_g1as5z0v",
+    "date": "2026-12-14",
+    "time": "01:30",
+    "sport": "SOCCER",
+    "league": "German Bundesliga",
+    "match": "Werder Bremen vs Bayer 04 Leverkusen-Bundesliga Soccer",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Unite8 Sports 2",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_mbp48bzq",
+    "date": "2026-12-14",
+    "time": "01:30",
+    "sport": "CRICKET",
+    "league": "3rd T20",
+    "match": "South Africa vs Bangladesh-T20 Cricket",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Eurosport",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_4xjm00sf",
+    "date": "2026-12-14",
+    "time": "01:50",
+    "sport": "SOCCER",
+    "league": "English Premier League",
+    "match": "Crystal Palace vs Manchester United, 15",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Sky Sport Austria 4",
+        "country": "AT",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_nn09stsq",
+    "date": "2026-12-14",
+    "time": "01:50",
+    "sport": "SOCCER",
+    "league": "English Premier League",
+    "match": "Crystal Palace vs Manchester United-Premier League Soccer",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Star Sports 3",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Star Sports Select 1",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_hw7r76jd",
+    "date": "2026-12-14",
+    "time": "01:50",
+    "sport": "SOCCER",
+    "league": "Match Hls 26/27",
+    "match": "Cry vs Mun",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "SuperSport Maximo 2",
+        "country": "ZA",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_9vqgnz8d",
+    "date": "2026-12-14",
+    "time": "02:00",
+    "sport": "SPORT",
+    "league": ". პრემიერ ლიგა",
+    "match": "კრისტალ პალასი vs მანჩესტერ იუნაიტედი",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Setanta Sports 3",
+        "country": "GE",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Setanta Sports Georgia",
+        "country": "GE",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_y5m4jnjs",
+    "date": "2026-12-14",
+    "time": "02:00",
+    "sport": "SOCCER",
+    "league": "Ποδόσφαιρο",
+    "match": "Άγιαξ vs Καμπούρ",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Novasports Start",
+        "country": "GR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_c62cgws7",
+    "date": "2026-12-14",
+    "time": "02:00",
+    "sport": "SOCCER",
+    "league": "Чемпионат Англии. Премьер-лига",
+    "match": "Кристал Пэлес vs Манчестер Юнайтед",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Setanta Sports 1",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Setanta Sports Ukraine",
+        "country": "UA",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_acn9avv2",
+    "date": "2026-12-14",
+    "time": "02:00",
+    "sport": "SOCCER",
+    "league": "English Premier League",
+    "match": "كريستال بالاس vs مانشستر يونايتد",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "beIN Sports 1",
+        "country": "AE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "BH",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "DZ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "EG",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "IQ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "JO",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "KW",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "LB",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "LY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "MA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "OM",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "PS",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "SA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "SD",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "SY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "TN",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 1",
+        "country": "YE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_5dje8jmf",
+    "date": "2026-12-14",
+    "time": "02:00",
+    "sport": "SOCCER",
+    "league": "⋗ Premier League 26/27",
+    "match": "Crystal Palace vs Manchester United",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Arena Sport 3",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Sky Sport 4K",
+        "country": "IT",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_d2ddjr0k",
+    "date": "2026-12-14",
+    "time": "02:25",
+    "sport": "HANDBALL",
+    "league": "Чемпионат Европы. Женщины",
+    "match": "Нидерланды vs Швеция",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Match! Igra",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_9tebg1ze",
+    "date": "2026-12-14",
+    "time": "02:30",
+    "sport": "SPORT",
+    "league": "Чемпионат Италии",
+    "match": "\"Наполи\" vs \"Милан\"",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Max Sport 3",
+        "country": "BG",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Match!",
+        "country": "RU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_4bded3ar",
+    "date": "2026-12-14",
+    "time": "02:30",
+    "sport": "SOCCER",
+    "league": "Serie A",
+    "match": "Napoli vs AC Milan",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "TNT Sports 2",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "DAZN 1",
+        "country": "GB",
         "app": "",
         "kind": "live"
       },
@@ -2905,12 +3591,92 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_w7vktt92",
-    "date": "2026-12-13",
+    "id": "ev_30c4zefs",
+    "date": "2026-12-14",
+    "time": "02:30",
+    "sport": "SPORT",
+    "league": "WSL",
+    "match": "Man Utd vs Brighton",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Sky Sports Mix",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_dbfgy41z",
+    "date": "2026-12-14",
+    "time": "02:30",
+    "sport": "SOCCER",
+    "league": "French Ligue 1",
+    "match": "Olympique Lyonnais vs Olympique de Marseille-French Ligue 1",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Star Sports Select 2",
+        "country": "IN",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_226z6z0r",
+    "date": "2026-12-14",
+    "time": "02:45",
+    "sport": "SOCCER",
+    "league": "Ποδόσφαιρο",
+    "match": "Νάπολι vs Μίλαν",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cosmote Sport 1",
+        "country": "GR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_qw0e7539",
+    "date": "2026-12-14",
+    "time": "02:45",
+    "sport": "SOCCER",
+    "league": "Ao Vivo",
+    "match": "Napoli vs Milan",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cytavision Sports 4",
+        "country": "CY",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Arena Sport 1",
+        "country": "HR",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Zona DAZN",
+        "country": "IT",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_jeve8s10",
+    "date": "2026-12-14",
     "time": "02:45",
     "sport": "SOCCER",
     "league": "Italian Serie A",
-    "match": "Como vs Bologna-Italian Serie A Soccer",
+    "match": "Napoli vs AC Milan-Italian Serie A Soccer",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -2922,69 +3688,12 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_73wc9694",
-    "date": "2026-12-13",
+    "id": "ev_gk1btft7",
+    "date": "2026-12-14",
     "time": "02:45",
     "sport": "SPORT",
-    "league": "Champions Cup",
-    "match": "Bristol vs Munster",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Premier Sports 1",
-        "country": "IE",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_rxt5sh3z",
-    "date": "2026-12-13",
-    "time": "02:45",
-    "sport": "SPORT",
-    "league": "Champions Cup",
-    "match": "Cardiff vs Bath",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Premier Sports 2",
-        "country": "IE",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_nrbyz7wp",
-    "date": "2026-12-13",
-    "time": "02:45",
-    "sport": "SOCCER",
-    "league": "Ligue 1",
-    "match": "Angers vs Strasbourg",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Arena Sport 5",
-        "country": "HR",
-        "app": "",
-        "kind": "live"
-      },
-      {
-        "channel": "Arena Sport 1",
-        "country": "RS",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_92f57cg4",
-    "date": "2026-12-13",
-    "time": "02:55",
-    "sport": "SOCCER",
-    "league": "LaLiga 26/27",
-    "match": "Real Betis Sevilla vs Racing Santander",
+    "league": "Próximo partido",
+    "match": "Real Madrid vs CA Osasuna",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -2992,101 +3701,22 @@ const SCHEDULE_DATA = [
         "country": "GB",
         "app": "",
         "kind": "live"
+      },
+      {
+        "channel": "DAZN LaLiga",
+        "country": "GB",
+        "app": "",
+        "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_snwg97rv",
-    "date": "2026-12-13",
+    "id": "ev_ednhpd3r",
+    "date": "2026-12-14",
     "time": "02:55",
     "sport": "SOCCER",
-    "league": "LaLiga 2026/27",
-    "match": "Real Betis vs Racing de Santander",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "beIN Sports",
-        "country": "QA",
-        "app": "beIN SPORTS",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_vs8yjhda",
-    "date": "2026-12-13",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "Футбол - Премьер Лига",
-    "match": "Брентфорд vs Манчестер Сити",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Setanta Sports 1",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_p38vre63",
-    "date": "2026-12-13",
-    "time": "03:00",
-    "sport": "SPORT",
-    "league": "Μπάσκετ",
-    "match": "Μπρέογκαν vs Ρεάλ Μαδρίτης",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Cosmote Sport 7",
-        "country": "GR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_v1ec3k9e",
-    "date": "2026-12-13",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "Чемпионат Испании",
-    "match": "Реал Бетис vs Реал Расинг",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Setanta Sports 2",
-        "country": "RU",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_f647fem8",
-    "date": "2026-12-13",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "Spanish LALIGA",
-    "match": "REAL BETIS vs RACING",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Cytavision Sports 8",
-        "country": "CY",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_a6wvhtyt",
-    "date": "2026-12-13",
-    "time": "03:00",
-    "sport": "SOCCER",
     "league": "LaLiga 26/27",
-    "match": "Betis vs Racing",
+    "match": "R Madrid vs Osasuna",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -3098,54 +3728,133 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_scybge6t",
-    "date": "2026-12-13",
+    "id": "ev_c4wh5y11",
+    "date": "2026-12-14",
     "time": "03:00",
     "sport": "SOCCER",
-    "league": "Koszykówka mężczyzn - Liga hiszpańska - mecz",
-    "match": "Rio Breogan vs Real Madryt",
+    "league": "Spanish LALIGA",
+    "match": "ريال مدريد vs أوساسونا",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Sport Klub",
-        "country": "PL",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_3x2syfvr",
-    "date": "2026-12-13",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "LaLiga",
-    "match": "Real Betis vs Racing Santander",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Zona DAZN",
-        "country": "IT",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_php38bfx",
-    "date": "2026-12-13",
-    "time": "03:00",
-    "sport": "SOCCER",
-    "league": "LALIGA HYPERMOTION (T26/27)",
-    "match": "UD Las Palmas vs RC Celta B",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Gol",
-        "country": "ES",
-        "app": "",
+        "channel": "beIN Sports 2",
+        "country": "AE",
+        "app": "beIN SPORTS",
         "kind": "live"
       },
+      {
+        "channel": "beIN Sports 2",
+        "country": "BH",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "DZ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "EG",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "IQ",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "JO",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "KW",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "LB",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "LY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "MA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "OM",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "PS",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "QA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "SA",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "SD",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "SY",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "TN",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      },
+      {
+        "channel": "beIN Sports 2",
+        "country": "YE",
+        "app": "beIN SPORTS",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_0x9dx9bq",
+    "date": "2026-12-14",
+    "time": "03:00",
+    "sport": "SPORT",
+    "league": "Próximo partido",
+    "match": "Real Valladolid CF vs CD Tenerife",
+    "status": "UPCOMING",
+    "broadcasts": [
       {
         "channel": "LaLiga Hypermotion",
         "country": "ES",
@@ -3155,12 +3864,12 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_3tz670g1",
-    "date": "2026-12-13",
+    "id": "ev_n1p8j7zy",
+    "date": "2026-12-14",
     "time": "03:25",
     "sport": "SOCCER",
     "league": "Чемпионат Португалии",
-    "match": "Жил Висенте vs Спортинг",
+    "match": "Порту vs Эштрела",
     "status": "UPCOMING",
     "broadcasts": [
       {
@@ -3172,16 +3881,16 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_1h73rtft",
-    "date": "2026-12-13",
+    "id": "ev_nn5yfnxf",
+    "date": "2026-12-14",
     "time": "03:30",
     "sport": "SOCCER",
     "league": "Ποδόσφαιρο",
-    "match": "Ζιλ Βισέντε vs Σπόρτινγκ Λισαβόνας",
+    "match": "Πόρτο vs Εστρέλα",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Cosmote Sport 3",
+        "channel": "Cosmote Sport 2",
         "country": "GR",
         "app": "",
         "kind": "live"
@@ -3189,16 +3898,61 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_4nn507hz",
-    "date": "2026-12-13",
+    "id": "ev_fvpreqze",
+    "date": "2026-12-14",
     "time": "03:30",
     "sport": "SPORT",
-    "league": "Uživo",
-    "match": "Gil Vincente vs Sporting",
+    "league": "Μπάσκετ",
+    "match": "Οκλαχόμα Σίτι Θάντερ vs Τορόντο Ράπτορς",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Arena Sport 4",
+        "channel": "Cosmote Sport 4",
+        "country": "GR",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_6btx5nf8",
+    "date": "2026-12-14",
+    "time": "03:30",
+    "sport": "NBA",
+    "league": ". NBA",
+    "match": "ოკლაჰომა vs ტორონტო",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "NBA League Pass",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Setanta Sports+ Georgia",
+        "country": "GE",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_5c7w5p2v",
+    "date": "2026-12-14",
+    "time": "03:30",
+    "sport": "SPORT",
+    "league": "Uživo",
+    "match": "Porto vs Estrela",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Cytavision Sports 6",
+        "country": "CY",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Arena Sport 2",
         "country": "RS",
         "app": "",
         "kind": "live"
@@ -3206,85 +3960,90 @@ const SCHEDULE_DATA = [
     ]
   },
   {
-    "id": "ev_77cxdnfk",
-    "date": "2026-12-13",
-    "time": "04:00",
-    "sport": "SNOOKER",
-    "league": "Snooker",
-    "match": "Turniej Shoot Out vs mecz ćwierćfinałowy",
+    "id": "ev_gx9nh3br",
+    "date": "2026-12-14",
+    "time": "03:30",
+    "sport": "NBA",
+    "league": "Košarka - NBA liga",
+    "match": "OKLAHOMA CITY vs TORONTO",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Eurosport 1",
-        "country": "FR",
+        "channel": "NBA League Pass",
+        "app": "",
+        "kind": "live"
+      },
+      {
+        "channel": "Cytavision Sports 7",
+        "country": "CY",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_jptzwrqs",
-    "date": "2026-12-13",
-    "time": "04:00",
-    "sport": "BASKETBALL",
-    "league": "NCAA Men's Basketball",
-    "match": "Kentucky vs Louisville",
+    "id": "ev_g4dmt3dx",
+    "date": "2026-12-14",
+    "time": "04:05",
+    "sport": "SOCCER",
+    "league": "Αμερικάνικο Ποδόσφαιρο",
+    "match": "Λας Βέγκας Ρέιντερς vs Λος Άντζελες Τσάρτζερς",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "ESPN2",
-        "country": "AU",
+        "channel": "Cosmote Sport 9",
+        "country": "GR",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_6bh91x5y",
-    "date": "2026-12-13",
-    "time": "05:00",
-    "sport": "SNOOKER",
-    "league": "Snooker",
-    "match": "Turniej Shoot Out vs mecz półfinałowy",
+    "id": "ev_77x7f38j",
+    "date": "2026-12-14",
+    "time": "04:20",
+    "sport": "AMERICAN FOOTBALL",
+    "league": "ПРЯКО, NFL",
+    "match": "Сиатъл Сийхоукс vs Ню Йорк Джайънтс",
     "status": "UPCOMING",
     "broadcasts": [
       {
-        "channel": "Eurosport 1",
-        "country": "FR",
+        "channel": "Max Sport 1",
+        "country": "BG",
         "app": "",
         "kind": "live"
       }
     ]
   },
   {
-    "id": "ev_n5smz3hk",
-    "date": "2026-12-13",
-    "time": "05:30",
-    "sport": "SNOOKER",
-    "league": "Snooker",
-    "match": "Turniej Shoot Out vs mecz finałowy",
-    "status": "UPCOMING",
-    "broadcasts": [
-      {
-        "channel": "Eurosport 1",
-        "country": "FR",
-        "app": "",
-        "kind": "live"
-      }
-    ]
-  },
-  {
-    "id": "ev_x790kb98",
-    "date": "2026-12-13",
-    "time": "05:30",
-    "sport": "BASKETBALL",
-    "league": "NCAA Men's Basketball",
-    "match": "Texas vs Miami",
+    "id": "ev_8s1c5spt",
+    "date": "2026-12-14",
+    "time": "04:25",
+    "sport": "AMERICAN FOOTBALL",
+    "league": "NFL",
+    "match": "49ers vs Rams",
     "status": "UPCOMING",
     "broadcasts": [
       {
         "channel": "ESPN",
         "country": "AU",
+        "app": "",
+        "kind": "live"
+      }
+    ]
+  },
+  {
+    "id": "ev_7v52qv9d",
+    "date": "2026-12-14",
+    "time": "04:55",
+    "sport": "SPORT",
+    "league": "WSL",
+    "match": "Birmingham vs Liverpool",
+    "status": "UPCOMING",
+    "broadcasts": [
+      {
+        "channel": "Sky Sports Mix",
+        "country": "GB",
         "app": "",
         "kind": "live"
       }
