@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kingsportsbar.com/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kingsportsbar.com/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://kingsportsbar.com/schedule/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://kingsportsbar.com/menu/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://kingsportsbar.com/ko/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://kingsportsbar.com/th/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://kingsportsbar.com/en/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kingsportsbar.com/en/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://kingsportsbar.com/ko/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://kingsportsbar.com/th/</loc><lastmod>2026-12-13</lastmod></url>
 </urlset>

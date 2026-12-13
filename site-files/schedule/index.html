@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pattaya Sports Schedule Today | Live Matches &amp; TV Channels</title>
+<meta name="description" content="See today's sports schedule in Pattaya, Thailand, with match times, sports, leagues and broadcast channels by country. Times are ICT (UTC+7).">
+<meta name="robots" content="index,follow"><link rel="canonical" href="https://kingsportsbar.com/schedule/">
+<link rel="alternate" hreflang="en" href="https://kingsportsbar.com/schedule/">
+<meta property="og:type" content="website"><meta property="og:title" content="Pattaya Sports Schedule Today | Live Matches &amp; TV Channels">
+<meta property="og:description" content="Browse today's live sports schedule, match times and broadcast channels at King Sports Bar in Pattaya.">
+<meta property="og:url" content="https://kingsportsbar.com/schedule/"><meta name="theme-color" content="#100d08">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b0907;color:#f8f5ee;font:16px/1.6 Arial,sans-serif}
+main{width:min(1200px,calc(100% - 32px));margin:auto;padding:22px 0 56px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid #493a18}
+a{color:#f9e29c}.brand{font-weight:800;letter-spacing:.1em;text-decoration:none}.navlinks{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+h1{color:#f9e29c;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:30px 0 10px}h2{font-size:1.35rem;color:#f9e29c;margin:0 0 8px}
+.lead{font-size:1.12rem;max-width:850px;color:#e9e1d0}.intro,.schedule{margin:22px 0;padding:20px;background:#15120d;border:1px solid #493a18;border-radius:16px}
+.meta{color:#c0b8a9;font-size:.95rem}.tools{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+input{min-width:240px;max-width:100%;padding:11px 13px;border-radius:9px;border:1px solid #70591f;background:#090806;color:#fff}
+.button{display:inline-block;padding:9px 14px;border-radius:999px;background:#d4af37;color:#100d08;text-decoration:none;font-weight:700}
+.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:760px}th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid #493a18}
+th{color:#d4af37;font-size:.82rem;text-transform:uppercase;letter-spacing:.07em}td{color:#f1eadb}.match{font-weight:700;color:#fff}.channels{color:#d8c898}
+footer{border-top:1px solid #493a18;margin-top:30px;padding-top:18px;color:#c0b8a9}@media(max-width:600px){main{width:calc(100% - 22px)}.intro,.schedule{padding:14px}.lead{font-size:1rem}}
+</style></head><body><main>
+<nav aria-label="Main navigation"><a class="brand" href="/">KING SPORTS BAR</a><div class="navlinks"><a href="/en/">About</a><a href="/ko/">한국어</a><a href="/th/">ไทย</a><a class="button" href="/#matchList">Live schedule board</a></div></nav>
+<section class="intro"><p class="meta">Pattaya · Jomtien · Thailand · Local time ICT (UTC+7)</p>
+<h1>Sports Schedule Today in Pattaya</h1>
+<p class="lead">Browse today's live sports schedule, upcoming matches and listed TV or streaming channels. The guide covers football, basketball, motorsports, combat sports and more. Channel country is shown with each listing so you can check where a broadcast is available.</p>
+<p class="meta">Schedules are refreshed from the latest available listings. Broadcasts can vary by country and rights; confirm local availability before you visit King Sports Bar.</p></section>
+<section class="schedule" aria-labelledby="scheduleTitle"><h2 id="scheduleTitle">Today's live matches and broadcast channels</h2>
+<p class="meta" id="scheduleWindow">Loading the latest schedule…</p>
+<div class="tools"><input type="search" id="scheduleSearch" placeholder="Search teams, sport, league or channel" aria-label="Search the sports schedule"><a class="button" href="/">Open full live schedule board</a></div>
+<div class="table-wrap"><table><thead><tr><th>Date</th><th>Time (ICT)</th><th>Sport &amp; league</th><th>Match</th><th>Channel · country</th></tr></thead><tbody id="scheduleRows"><tr><td colspan="5">Loading schedule data…</td></tr></tbody></table></div><p class="meta" id="scheduleCount"></p></section>
+<footer>King Sports Bar · Pattaya, Thailand · <a href="/">Home</a> · <a href="/menu/">Food &amp; drinks menu</a></footer></main>
+<script>document.write('<script src="/schedule-data.js?v=' + Date.now() + '"><\/script>');</script>
+<script>
+(function(){
+var body=document.getElementById("scheduleRows"),windowText=document.getElementById("scheduleWindow"),count=document.getElementById("scheduleCount"),search=document.getElementById("scheduleSearch"),records=[];
+function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function render(){var q=search.value.toLowerCase().replace(/^\s+|\s+$/g,""),shown=[];for(var i=0;i<records.length;i++)if(!q||records[i].search.indexOf(q)!==-1)shown.push(records[i]);
+if(!shown.length){body.innerHTML='<tr><td colspan="5">No matching listings in the current schedule.</td></tr>';count.textContent="0 match listings";return;}
+var html="";for(var j=0;j<shown.length;j++){var r=shown[j];html+='<tr><td>'+esc(r.date)+'</td><td>'+esc(r.time)+'</td><td>'+esc(r.sport)+(r.league?' · '+esc(r.league):'')+'</td><td class="match">'+esc(r.match)+'</td><td class="channels">'+esc(r.channels.join(" · "))+'</td></tr>';}
+body.innerHTML=html;count.textContent=shown.length+" match listings";}
+if(typeof SCHEDULE_CONFIG==="undefined"||typeof SCHEDULE_DATA==="undefined"){windowText.textContent="The schedule is temporarily unavailable. Open the live schedule board for current listings.";body.innerHTML='<tr><td colspan="5">Schedule data could not be loaded.</td></tr>';return;}
+windowText.textContent=(SCHEDULE_CONFIG.dateText||"Latest schedule")+" · Updated "+(SCHEDULE_CONFIG.generatedAt||"with the latest feed")+" · "+SCHEDULE_DATA.length+" broadcast listings";
+var groups={};for(var n=0;n<SCHEDULE_DATA.length;n++){var item=SCHEDULE_DATA[n],key=[item.date,item.time,item.sport,item.league,item.match].join("|"),r=groups[key];
+if(!r)r=groups[key]={date:item.date||"",time:item.time||"",sport:item.sport||"SPORT",league:item.league||"",match:item.match||"",channels:[],search:""};
+var bs=item.broadcasts||[];for(var k=0;k<bs.length;k++){var b=bs[k],label=b.channel||b.app||"Broadcast";if(b.app&&b.app!==label)label+=" · "+b.app;label+=" ("+(b.country||"country not listed")+")";if(r.channels.indexOf(label)===-1)r.channels.push(label);}}
+for(var key in groups)if(Object.prototype.hasOwnProperty.call(groups,key)){var g=groups[key];g.channels.sort();g.search=(g.date+" "+g.time+" "+g.sport+" "+g.league+" "+g.match+" "+g.channels.join(" ")).toLowerCase();records.push(g);}
+records.sort(function(a,b){return (a.date+" "+a.time).localeCompare(b.date+" "+b.time);});search.addEventListener("input",render);render();
+})();
+</script></body></html>
