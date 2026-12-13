@@ -12,7 +12,7 @@ const execFileAsync = promisify(execFile);
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const port = Number(process.env.PORT || 10000);
 const apiKey = process.env.TVG_KEY || "";
-const allowedOrigins = new Set(["https://kingsportsbar.com", "https://www.kingsportsbar.com"]);
+const allowedOrigins = new Set(["https://kingsportsbar.com", "https://www.kingsportsbar.com", "https://kingsportsbar-admin-api.onrender.com"]);
 const sessionSecret = process.env.SESSION_SECRET || "";
 const apiBase = "https://api.tvguideapi.com/v1";
 const menuSeeds = [
@@ -251,6 +251,10 @@ async function routes(req, res) {
   if (req.method === "OPTIONS") { res.writeHead(204); return res.end(); }
   const url = new URL(req.url, "http://localhost");
   const route = url.pathname;
+  if (req.method === "GET" && (route === "/admin" || route === "/admin/")) {
+    res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" });
+    return res.end(await fs.readFile(path.join(rootDir, "site-files", "admin", "index.html")));
+  }
   if (req.method === "GET" && route === "/health") return send(res, 200, { ok: true, database: !!pool });
   if (route.startsWith("/api/") && !pool) return send(res, 503, { error: "Database connection is not ready." });
   try {
