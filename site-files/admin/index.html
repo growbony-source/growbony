@@ -31,8 +31,7 @@ $("leagueList").onclick=e=>{const button=e.target.closest("[data-add-id]");if(!b
 $("selectedLeagueList").onclick=e=>{const button=e.target.closest("[data-remove-id]");if(!button)return;selected.delete(button.dataset.removeId);renderLeagues()};
 $("leagueSearch").oninput=renderLeagues;
 $("sportFilter").onchange=renderLeagues;$("countryFilter").onchange=renderLeagues;
-$("allLeagues").onclick=()=>{selected=new Set(leagues.map(x=>String(x.id)));renderLeagues()};
-$("noLeagues").onclick=()=>{selected.clear();renderLeagues()};
+
 $("saveLeagues").onclick=async()=>{try{const ids=selected.size===leagues.length?null:[...selected];const d=await api("/api/admin/leagues",{method:"PUT",body:JSON.stringify({selectedIds:ids})});showStatus("leagueCount","저장 완료 · "+d.selectedCount+" 리그")}catch(e){showStatus("leagueCount",e.message)}};
 $("refreshData").onclick=async()=>{try{await api("/api/admin/refresh",{method:"POST",body:"{}"});showStatus("refreshStatus","갱신 시작됨");pollRefresh()}catch(e){showStatus("refreshStatus",e.message)}};
 async function loadRefresh(){try{const s=await api("/api/admin/refresh-status");showStatus("refreshStatus",(s.message||s.state)+(s.finishedAt?" · "+new Date(s.finishedAt).toLocaleString():""));if(s.state==="running")pollRefresh()}catch(e){}}
