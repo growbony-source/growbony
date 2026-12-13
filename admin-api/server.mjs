@@ -192,18 +192,35 @@ async function tvgGet(endpoint) {
   return payload;
 }
 async function listLeagues() {
-  const all = [];
-  let cursor;
-  do {
-    const url = new URL(apiBase + "/leagues");
-    if (cursor) url.searchParams.set("cursor", cursor);
-    const response = await fetch(url, { headers: { Authorization: "Bearer " + apiKey, Accept: "application/json" } });
-    const page = await response.json().catch(() => ({}));
-    if (!response.ok) throw new Error("TV Guide API returned HTTP " + response.status);
-    all.push(...(Array.isArray(page.data) ? page.data : []));
-    cursor = page.meta?.next || "";
-  } while (cursor);
-  return all;
+  const headers = { Authorization: "Bearer " + apiKey, Accept: "application/json" };
+  async function fetchAllPages(endpoint) {
+    const items = [];
+    let cursor = "";
+    do {
+      const url = new URL(apiBase + endpoint);
+      if (cursor) url.searchParams.set("cursor", cursor);
+      const response = await fetch(url, { headers });
+      const page = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error("TV Guide API returned HTTP " + response.status);
+      items.push(...(Array.isArray(page.data) ? page.data : []));
+      cursor = page.meta?.next || "";
+    } while (cursor);
+    return items;
+  }
+
+  // The unfiltered league endpoint can omit sports. Read the API's current sport
+  // catalog first, then fetch every sport separately so leagues such as baseball
+  // are included in the refreshed admin catalog.
+  const sports = await fetchAllPages("/sports");
+  const sportNames = [...new Set(sports.map(item => String(item.sport || "").trim()).filter(Boolean))];
+  const leaguesById = new Map();
+  for (const sport of sportNames) {
+    const leagues = await fetchAllPages("/leagues?sport=" + encodeURIComponent(sport));
+    for (const league of leagues) {
+      if (league?.id) leaguesById.set(String(league.id), league);
+    }
+  }
+  return [...leaguesById.values()];
 }
 async function startRefresh(source) {
   if (refreshPromise) return false;
