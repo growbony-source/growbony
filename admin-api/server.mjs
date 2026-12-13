@@ -191,6 +191,10 @@ async function tvgGet(endpoint) {
   if (!response.ok) throw new Error("TV Guide API returned HTTP " + response.status);
   return payload;
 }
+async function listCountries() {
+  const payload = await tvgGet("/countries");
+  return Array.isArray(payload.data) ? payload.data : [];
+}
 async function listLeagues() {
   const headers = { Authorization: "Bearer " + apiKey, Accept: "application/json" };
   async function fetchAllPages(endpoint) {
@@ -220,7 +224,13 @@ async function listLeagues() {
       if (league?.id) leaguesById.set(String(league.id), league);
     }
   }
-  return [...leaguesById.values()];
+  let countries = [];
+  try { countries = await listCountries(); } catch (error) { console.warn("Could not load country names:", String(error.message || error)); }
+  const countryNames = new Map(countries.map(item => [String(item.code || "").toUpperCase(), item.name || ""]));
+  return [...leaguesById.values()].map(league => ({
+    ...league,
+    countryName: countryNames.get(String(league.country || "").toUpperCase()) || league.countryName || ""
+  }));
 }
 async function startRefresh(source) {
   if (refreshPromise) return false;
@@ -327,12 +337,20 @@ async function routes(req, res) {
     if (req.method === "GET" && route === "/api/admin/leagues") {
       await requireAdmin(req);
       const [cached, settings] = await Promise.all([getState("leagueCatalog"), getState("leagueSettings", { selectedIds: null })]);
-      const leagues = cached?.leagues || await listLeagues();
+      let leagues = cached?.leagues || await listLeagues();
+      if (cached && leagues.some(item => item.country && !item.countryName)) {
+        try {
+          const countries = await listCountries();
+          const countryNames = new Map(countries.map(item => [String(item.code || "").toUpperCase(), item.name || ""]));
+          leagues = leagues.map(item => ({ ...item, countryName: countryNames.get(String(item.country || "").toUpperCase()) || item.countryName || "" }));
+          await saveState("leagueCatalog", { ...cached, leagues });
+        } catch (error) { console.warn("Could not add country names to cached leagues:", String(error.message || error)); }
+      }
       return send(res, 200, { leagues, selectedIds: settings.selectedIds, fetchedAt: cached?.fetchedAt || null });
     }
     if (req.method === "POST" && route === "/api/admin/leagues/refresh") {
       assertOrigin(req); await requireAdmin(req);
-      const leagues = (await listLeagues()).map(item => ({ id: item.id, name: item.name, sport: item.sport, country: item.country }));
+      const leagues = (await listLeagues()).map(item => ({ id: item.id, name: item.name, sport: item.sport, country: item.country, countryName: item.countryName || "" }));
       const oldCatalog = await getState("leagueCatalog", { leagues: [] });
       const oldIds = new Set((oldCatalog.leagues || []).map(item => String(item.id)));
       const newIds = new Set(leagues.map(item => String(item.id)));
