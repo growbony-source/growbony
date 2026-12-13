@@ -32,7 +32,7 @@ footer{border-top:1px solid #493a18;margin-top:30px;padding-top:18px;color:#c0b8
 <div class="tools"><input type="search" id="scheduleSearch" placeholder="Search teams, sport, league or channel" aria-label="Search the sports schedule"><a class="button" href="/">Open full live schedule board</a></div>
 <div class="table-wrap"><table><thead><tr><th>Date</th><th>Time (ICT)</th><th>Sport &amp; league</th><th>Match</th><th>Channel · country</th></tr></thead><tbody id="scheduleRows"><tr><td colspan="5">Loading schedule data…</td></tr></tbody></table></div><p class="meta" id="scheduleCount"></p></section>
 <footer>King Sports Bar · Pattaya, Thailand · <a href="/">Home</a> · <a href="/menu/">Food &amp; drinks menu</a></footer></main>
-<script>document.write('<script src="/schedule-data.js?v=' + Date.now() + '"><\/script>');</script>
+<script>document.write('<script src="https://kingsportsbar-admin-api.onrender.com/schedule-data.js?v=' + Date.now() + '"><\/script>');</script>
 <script>
 (function(){
 var body=document.getElementById("scheduleRows"),windowText=document.getElementById("scheduleWindow"),count=document.getElementById("scheduleCount"),search=document.getElementById("scheduleSearch"),records=[];
