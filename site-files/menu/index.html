@@ -49,7 +49,7 @@
       <a class="brand" href="/" aria-label="King Sports Bar home">KING SPORTS BAR</a>
       <div class="top-actions">
         <button class="top-button" type="button" id="fullscreenButton">⛶ Full screen</button>
-        <a class="top-button primary" href="/">Live sports</a>
+        <a class="top-button primary" href="/">Live sports</a><a class="top-button" href="/admin/">Admin</a>
       </div>
     </header>
     <h1>Food &amp; Drinks</h1>
@@ -70,7 +70,7 @@
   </section>
 
   <script>
-    const menus = [
+    let menus = [
       {title:"Food Menu",file:"food.jpg",category:"Steak"},
       {title:"Premium Beef",file:"premium-beef.jpg",category:"Steak"},
       {title:"Cube Steak",file:"cube-steak.jpg",category:"Steak"},
@@ -102,6 +102,8 @@
       {title:"Whisky",file:"whisky.jpg",category:"Beer & Wine"},
       {title:"Tequila Rose",file:"tequila-rose.jpg",category:"Beer & Wine"}
     ];
+    const API_BASE="https://kingsportsbar-admin-api.onrender.com";
+    function escapeHtml(value){return String(value||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
     const categoryList=["All","Steak","Food","Thai Food","Drinks","Coffee","Beer & Wine"];
     const categories=document.getElementById("categories");
     const grid=document.getElementById("menuGrid");
@@ -130,9 +132,9 @@
     function renderMenus(){
       const visible=visibleMenus();
       grid.innerHTML=visible.map(({menu,index}) =>
-        '<button type="button" class="item" data-index="'+index+'" aria-label="Open '+menu.title+' menu">'+
-          '<img src="/menu/'+menu.file+'" alt="'+menu.title+' menu" decoding="async">'+
-          '<span>'+menu.title+'</span>'+
+        '<button type="button" class="item" data-index="'+index+'" aria-label="Open '+escapeHtml(menu.title)+' menu">'+
+          '<img src="'+(menu.imageUrl ? API_BASE+menu.imageUrl : "/menu/"+menu.file)+'" alt="'+escapeHtml(menu.title)+' menu" decoding="async">'+
+          '<span>'+escapeHtml(menu.title)+'</span>'+
         '</button>'
       ).join("");
       document.getElementById("emptyMessage").style.display=visible.length?"none":"block";
@@ -141,7 +143,7 @@
     function showMenu(index){
       currentIndex=(index+menus.length)%menus.length;
       const menu=menus[currentIndex];
-      viewerImage.src="/menu/"+menu.file;
+      viewerImage.src=menu.imageUrl?API_BASE+menu.imageUrl:"/menu/"+menu.file;
       viewerImage.alt=menu.title+" menu";
       viewerTitle.textContent=menu.title+" · "+(currentIndex+1)+" / "+menus.length;
       viewer.classList.add("open");
@@ -207,6 +209,13 @@
 
     renderCategories();
     renderMenus();
+    fetch(API_BASE+"/api/menus",{cache:"no-store"}).then(response=>{if(!response.ok)throw new Error("menu api unavailable");return response.json();}).then(items=>{
+      if(!Array.isArray(items)||!items.length)return;
+      menus=items.map(item=>({title:item.title,category:item.category,imageUrl:item.imageUrl}));
+      const known=new Set(categoryList);
+      menus.forEach(item=>{if(!known.has(item.category)){known.add(item.category);categoryList.push(item.category)}});
+      renderCategories();renderMenus();
+    }).catch(()=>{});
   </script>
 </body>
 </html>
