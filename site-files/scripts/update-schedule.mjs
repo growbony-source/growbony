@@ -181,8 +181,14 @@ const windowEnd = new Date(`${finalDate}T06:00:00+07:00`);
 if (windowStart >= windowEnd) {
   throw new Error("The scheduled run must occur before 06:00 Pattaya time.");
 }
-const allLeagues = await allEvents("/leagues");
-console.log(`Loaded ${allLeagues.length} leagues from TV Guide API.`);
+const allLeaguesFromApi = await allEvents("/leagues");
+const selectedIdsJson = process.env.SELECTED_LEAGUE_IDS_JSON;
+let allLeagues = allLeaguesFromApi;
+if (selectedIdsJson) {
+  const selectedIds = new Set(JSON.parse(selectedIdsJson).map(String));
+  allLeagues = allLeaguesFromApi.filter(league => selectedIds.has(String(league.id)));
+}
+console.log(`Loaded ${allLeagues.length} of ${allLeaguesFromApi.length} leagues from TV Guide API.`);
 const leagueEvents = await leagueEventsInWindow(
   allLeagues,
   windowStart.toISOString().replace(/\.\d{3}Z$/, "Z"),
@@ -288,4 +294,5 @@ const scheduleConfig = {
 
 const output = `// Generated automatically from worldwide live-broadcast listings. Do not edit by hand.\nconst SCHEDULE_CONFIG = ${JSON.stringify(scheduleConfig, null, 2)};\n\nconst SCHEDULE_DATA = ${JSON.stringify(schedule, null, 2)};\n`;
 await fs.writeFile(path.join(siteDir, "schedule-data.js"), output, "utf8");
+await fs.writeFile(path.join(siteDir, "schedule-data.json"), JSON.stringify({ config: scheduleConfig, data: schedule }, null, 2), "utf8");
 console.log(`Wrote ${schedule.length} live-broadcast events for ${today} through ${finalDate}.`);
