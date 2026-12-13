@@ -12,7 +12,7 @@ const execFileAsync = promisify(execFile);
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const port = Number(process.env.PORT || 10000);
 const apiKey = process.env.TVG_KEY || "";
-const allowedOrigins = new Set(["https://kingsportsbar.com", "https://www.kingsportsbar.com", "https://kingsportsbar-admin-api.onrender.com"]);
+const allowedOrigins = new Set(["https://kingsportsbar.com", "https://www.kingsportsbar.com", "https://kingsportsbar-admin-api.onrender.com", "https://adm.kingsportsbar.com"]);
 const sessionSecret = process.env.SESSION_SECRET || "";
 const apiBase = "https://api.tvguideapi.com/v1";
 const menuSeeds = [
@@ -251,7 +251,7 @@ async function routes(req, res) {
   if (req.method === "OPTIONS") { res.writeHead(204); return res.end(); }
   const url = new URL(req.url, "http://localhost");
   const route = url.pathname;
-  if (req.method === "GET" && (route === "/admin" || route === "/admin/")) {
+  if (req.method === "GET" && (route === "/" || route === "/admin" || route === "/admin/")) {
     res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" });
     return res.end(await fs.readFile(path.join(rootDir, "site-files", "admin", "index.html")));
   }
@@ -309,8 +309,24 @@ async function routes(req, res) {
     }
     if (req.method === "GET" && route === "/api/admin/leagues") {
       await requireAdmin(req);
-      const [leagues, settings] = await Promise.all([listLeagues(), getState("leagueSettings", { selectedIds: null })]);
-      return send(res, 200, { leagues: leagues.map(item => ({ id: item.id, name: item.name, sport: item.sport, country: item.country })), selectedIds: settings.selectedIds });
+      const [cached, settings] = await Promise.all([getState("leagueCatalog"), getState("leagueSettings", { selectedIds: null })]);
+      const leagues = cached?.leagues || await listLeagues();
+      return send(res, 200, { leagues, selectedIds: settings.selectedIds, fetchedAt: cached?.fetchedAt || null });
+    }
+    if (req.method === "POST" && route === "/api/admin/leagues/refresh") {
+      assertOrigin(req); await requireAdmin(req);
+      const leagues = (await listLeagues()).map(item => ({ id: item.id, name: item.name, sport: item.sport, country: item.country }));
+      const oldCatalog = await getState("leagueCatalog", { leagues: [] });
+      const oldIds = new Set((oldCatalog.leagues || []).map(item => String(item.id)));
+      const newIds = new Set(leagues.map(item => String(item.id)));
+      const settings = await getState("leagueSettings", { selectedIds: null });
+      const removedIds = [...oldIds].filter(id => !newIds.has(id));
+      const addedCount = [...newIds].filter(id => !oldIds.has(id)).length;
+      const selectedIds = settings.selectedIds === null ? null : settings.selectedIds.filter(id => newIds.has(String(id)));
+      const fetchedAt = new Date().toISOString();
+      await saveState("leagueCatalog", { leagues, fetchedAt });
+      await saveState("leagueSettings", { ...settings, selectedIds, updatedAt: fetchedAt });
+      return send(res, 200, { ok: true, leagues, selectedIds, addedCount, removedCount: removedIds.length, fetchedAt });
     }
     if (req.method === "PUT" && route === "/api/admin/leagues") {
       assertOrigin(req); await requireAdmin(req);
