@@ -195,6 +195,26 @@ async function listCountries() {
   const payload = await tvgGet("/countries");
   return Array.isArray(payload.data) ? payload.data : [];
 }
+async function listUpcomingEvents(country, hours) {
+  const events = [];
+  let cursor = "";
+  do {
+    const url = new URL(apiBase + "/events/upcoming");
+    url.searchParams.set("hours", String(hours));
+    if (country) url.searchParams.set("country", country);
+    if (cursor) url.searchParams.set("cursor", cursor);
+    const response = await fetch(url, { headers: { Authorization: "Bearer " + apiKey, Accept: "application/json" } });
+    const payload = await response.json().catch(() => ({}));
+    if (!response.ok) {
+      const error = new Error("TV Guide API returned HTTP " + response.status);
+      error.status = response.status === 429 ? 429 : 502;
+      throw error;
+    }
+    events.push(...(Array.isArray(payload.data) ? payload.data : []));
+    cursor = payload.meta?.next || "";
+  } while (cursor);
+  return events;
+}
 async function listLeagues() {
   const headers = { Authorization: "Bearer " + apiKey, Accept: "application/json" };
   async function fetchAllPages(endpoint) {
@@ -333,6 +353,20 @@ async function routes(req, res) {
       const data = pool ? await getState("schedule", { config: {}, data: [] }) : parseScheduleJs(await fs.readFile(path.join(rootDir, "site-files", "schedule-data.js"), "utf8"));
       res.writeHead(200, { "Content-Type": "application/javascript; charset=utf-8", "Cache-Control": "no-store", "Access-Control-Allow-Origin": "*" });
       return res.end("const SCHEDULE_CONFIG = " + JSON.stringify(data.config || {}) + ";\nconst SCHEDULE_DATA = " + JSON.stringify(data.data || []) + ";");
+    }
+    if (req.method === "GET" && route === "/api/admin/upcoming/countries") {
+      await requireAdmin(req);
+      const countries = await listCountries();
+      return send(res, 200, countries.map(item => ({ code: item.code, name: item.name })));
+    }
+    if (req.method === "GET" && route === "/api/admin/upcoming") {
+      await requireAdmin(req);
+      const hours = Number(url.searchParams.get("hours") || 48);
+      const country = String(url.searchParams.get("country") || "").trim().toUpperCase();
+      if (!Number.isInteger(hours) || hours < 1 || hours > 168) return send(res, 400, { error: "Hours must be between 1 and 168." });
+      if (country && !/^[A-Z]{2}$/.test(country)) return send(res, 400, { error: "Country must be a two-letter code." });
+      const events = await listUpcomingEvents(country, hours);
+      return send(res, 200, { country: country || null, hours, events, count: events.length });
     }
     if (req.method === "GET" && route === "/api/admin/leagues") {
       await requireAdmin(req);
